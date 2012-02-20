@@ -8,3 +8,4 @@ Use these demos to try out the available options.
 ##More demos
 
 * [php number format sort](http://jsfiddle.net/Mottie/Z9wdn/9/) - currency symbol follows the value (thanks to [locationRoura](http://wowmotty.blogspot.com/2011/06/jquery-tablesorter-missing-docs.html#bc_0_34B))
+* [Spacer widget](http://jsfiddle.net/Mottie/9sKwJ/9/) - Adds the "spacer" class to the last row with the same content (see this [StackOverflow question](http://stackoverflow.com/questions/9251256/jquery-tablesorter-possible-to-group-sorted-rows) for more details).
