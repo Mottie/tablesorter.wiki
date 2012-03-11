@@ -13,3 +13,4 @@ Use these demos to try out the available options.
 * Parse feet/inches &amp; fractions - [basic demo](http://jsfiddle.net/Mottie/9sKwJ/13/) &amp; [full demo](http://jsfiddle.net/Mottie/9sKwJ/15/) - these demos were made to answer this [StackOverflow question](http://stackoverflow.com/questions/9451777/jquery-tablesorter-parser-for-height-and-fractions).
 * [Block sort on variable number of columns](http://stackoverflow.com/a/9592289/145346)
 * [Spacer after groups of same content](http://jsfiddle.net/Mottie/9sKwJ/9/) - [StackOverflow](http://stackoverflow.com/questions/9251256/jquery-tablesorter-possible-to-group-sorted-rows/9355781#9355781).
+* [Dynamic checkbox sorting](http://jsfiddle.net/Mottie/vCTHw/18/)
