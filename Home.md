@@ -14,10 +14,9 @@ Use these demos to try out the available options.
 * [php number format sort](http://jsfiddle.net/Mottie/Z9wdn/9/) - currency symbol follows the value (thanks to [locationRoura](http://wowmotty.blogspot.com/2011/06/jquery-tablesorter-missing-docs.html#bc_0_34B))
 
 ### Widgets
-* [Row numbering](http://jsfiddle.net/Mottie/Zu46Z/1/)
-* [Spacer after groups of same content](http://jsfiddle.net/Mottie/9sKwJ/9/) - [StackOverflow](http://stackoverflow.com/questions/9251256/jquery-tablesorter-possible-to-group-sorted-rows/9355781#9355781).
+* [Automatic Row numbering](http://jsfiddle.net/Mottie/Zu46Z/1/)
+* [Add a spacer after groups of same content](http://jsfiddle.net/Mottie/9sKwJ/9/) - See [StackOverflow](http://stackoverflow.com/questions/9251256/jquery-tablesorter-possible-to-group-sorted-rows/9355781#9355781).
 
 ### Misc
-* [Block sort on variable number of columns](http://stackoverflow.com/a/9592289/145346)
-
+* Block sort (set sorter false) on a variable number of columns by [setting header class name](http://stackoverflow.com/a/9592289/145346) or [setting the `headers` option](http://jsfiddle.net/Mottie/UZsFz/8/).
 
