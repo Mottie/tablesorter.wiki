@@ -1,4 +1,6 @@
-##Tablesorter Playgrounds
+Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change)
+
+## Tablesorter Playgrounds
 Use these demos to try out the available options.
 
 * [tableSorter basic](http://jsfiddle.net/Mottie/vCTHw/24/) - test all options & widgets (except the uitheme widget).
