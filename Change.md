@@ -2,7 +2,7 @@ Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change)
 
 # Version 2.1.11 (4/12/2012)
 
-* Added `emptyToBottom` option which tells tablesorter how you want it to sort empty table cells. Enhancement from [issue #]().
+* Added `emptyToBottom` option which tells tablesorter how you want it to sort empty table cells. Enhancement from [issue #46](https://github.com/Mottie/tablesorter/issues/46).
   * `true` - sort empty table cells to the bottom.
   * `false` - sort empty table cells to the top.
   * `null` - sort empty table cells as if the cell has the lowest value (less than "a" and "0").
