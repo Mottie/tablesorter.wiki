@@ -189,11 +189,11 @@ Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change)
 * **Zebra** widget:
  * Added `zebra` options to the new `widgetOptions`.
 
-    ```javascript
-    widgetOptions : {
-      zebra : [ "even", "odd" ]
-    }
-    ```
+        ```javascript
+        widgetOptions : {
+            zebra : [ "even", "odd" ]
+        }
+        ```
 
  * This replaces `widgetZebra: { css: [ "even", "odd" ] }`, but if the `widgetZebra` option exists, it will over-ride this newer `widgetOptions.zebra` option in order to maintain backwards compatibility.
 
@@ -202,18 +202,18 @@ Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change)
  * Added "ui-state-default" to the table head columns. Thanks to [Raigen](https://github.com/Raigen) for [sharing the code](https://github.com/Mottie/tablesorter/pull/33)!
  * Moved `widgetUitheme` option into the new `widgetOptions`.
 
-    ```javascript
-    widgetOptions : {
-      // adding zebra striping, using content and default styles - the ui css removes the background from default
-      // even and odd class names included for this demo to allow switching themes
-      zebra   : ["ui-widget-content even", "ui-state-default odd"],
+        ```javascript
+        widgetOptions : {
+            // adding zebra striping, using content and default styles - the ui css removes the background from default
+            // even and odd class names included for this demo to allow switching themes
+            zebra   : ["ui-widget-content even", "ui-state-default odd"],
 
-      // change default uitheme icons - find the full list of icons here: http://jqueryui.com/themeroller/ (hover over them for their name)
-      // default icons: ["ui-icon-arrowthick-2-n-s", "ui-icon-arrowthick-1-s", "ui-icon-arrowthick-1-n"]
-      // ["up/down arrow (cssHeaders/unsorted)", "down arrow (cssDesc/descending)", "up arrow (cssAsc/ascending)" ]
-      uitheme : ["ui-icon-carat-2-n-s", "ui-icon-carat-1-s", "ui-icon-carat-1-n"]
-    }
-    ```
+            // change default uitheme icons - find the full list of icons here: http://jqueryui.com/themeroller/ (hover over them for their name)
+            // default icons: ["ui-icon-arrowthick-2-n-s", "ui-icon-arrowthick-1-s", "ui-icon-arrowthick-1-n"]
+            // ["up/down arrow (cssHeaders/unsorted)", "down arrow (cssDesc/descending)", "up arrow (cssAsc/ascending)" ]
+            uitheme : ["ui-icon-carat-2-n-s", "ui-icon-carat-1-s", "ui-icon-carat-1-n"]
+        }
+        ```
 
 * **Filter** widget changes:
  * Added a new filter widget specific option `widgetOptions.filter_fromStart` which makes the filter only work from the first letter.
@@ -316,7 +316,6 @@ Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change)
 
 * Fixed disabled column style for the ui theme widget. Thanks to [bbbco](https://github.com/bbbco) for the fix in [issue #17](https://github.com/Mottie/tablesorter/issues/17).
 
-
 # Version 2.0.25 (2011-12-14)
 
 * The ui theme and sticky header widgets now work together and update the arrow direction. Fix for [issue #15](https://github.com/Mottie/tablesorter/issues/15).
@@ -373,7 +372,9 @@ Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change)
   * Updated blue and green themes to work better with sticky headers.
   * If using the uitheme widget, make sure the 'uitheme' widget is applied before (left of) the 'stickyHeaders' widget, as follows:
 
+        ```javascript
         widgets: ['zebra', 'uitheme', 'stickyHeaders']
+        ```
 
 # Version 2.0.22 (2011-10-13)
 
@@ -381,19 +382,21 @@ Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change)
   * Fixed a problem that occurred when `removeRows` is set to false - fix for [issue #4](https://github.com/Mottie/tablesorter/issues/4).
   * Added "disable.pager" and "enable.pager" methods to the pager. These are useful if you want to delete a table row with the pager applied.
 
-    // Delete a row
-    // this function targets a button with a "remove" class name inside a table row
-    // *************
-    // Use delegate or live because `removeRows` is set to `true` in the demo - hidden rows don't exist
-    $('table').delegate('button.remove', 'click' ,function(){
-      var t = $('table');
-      // disabling the pager will restore all table rows
-      t.trigger('disable.pager');
-      // remove the chosen row
-      $(this).closest('tr').remove();
-      // restore pager
-      t.trigger('enable.pager');
-    });
+        ```javascript
+        // Delete a row
+        // this function targets a button with a "remove" class name inside a table row
+        // *************
+        // Use delegate or live because `removeRows` is set to `true` in the demo - hidden rows don't exist
+        $('table').delegate('button.remove', 'click' ,function(){
+          var t = $('table');
+          // disabling the pager will restore all table rows
+          t.trigger('disable.pager');
+          // remove the chosen row
+          $(this).closest('tr').remove();
+          // restore pager
+          t.trigger('enable.pager');
+        });
+        ```
 
   * Fixed the `positionFixed` option (which positions the pager below the table) to now include the `offset` option value.
   * Fixed the pager arrow buttons so that destroying and enabling the pager multiple times doesn't multiply the number of pages changed.
@@ -493,13 +496,15 @@ Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change)
    * Apparently the ability to define textExtraction on a per column basis was misinterpreted by me, so now I've added it.
    * Use the option as follows:
 
-     $("table").tablesorter({
-       textExtraction: {
-         0: function(node) { return $(node).find(selector1).text(); },
-         1: function(node) { return $(node).find(selector2).text(); },
-         // etc
-       }
-     });
+        ```javascript
+        $("table").tablesorter({
+            textExtraction: {
+                0: function(node) { return $(node).find(selector1).text(); },
+                1: function(node) { return $(node).find(selector2).text(); },
+                // etc
+            }
+        });
+        ```
 
    * Updated the [Dealing with markup inside cells](http://mottie.github.com/tablesorter/docs/example-option-text-extraction.html) demo.
    * Thanks to Eugene Ivakhiv for reporting this issue to my attention in my blog.
