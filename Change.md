@@ -1,5 +1,37 @@
 Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change)
 
+# Version 2.1.16 (4/20/2012)
+
+* Removed `emptyToBottom` option. It has been replaced with the `emptyTo` option.
+* Added `emptyTo` option:
+  * Setting it to `top` will always sort all empty table cells to the top of the table.
+  * `bottom` will always sort all empty cells to the bottom of the table.
+  * `none` or `zero` will treat empty cells as if their value was zero.
+  * Individual columns can be modified by adding the following, set in order of priority:
+      * metadata `class="{ empty: 'top' }"`. This requires the metadata plugin.
+      * headers option `headers : { 0 : { empty : 'top' } }`.
+      * header class name `class="empty-top"`.
+      * Overall `emptyTo` option.
+  * Updated the [sorting empty cells](http://mottie.github.com/tablesorter/docs/example-option-sort-empty.html) demo.
+  * Fix for [issue #48](https://github.com/Mottie/tablesorter/issues/48).
+
+* Add `stringTo` option in version 2.1.16. This options sets the string value for all of the numerical columns.
+* Modified the `string` option which is only applied to text within a numerical column; setting the value to:
+  * `max` will treat any text in that column as a value greater than the max (more positive) value. Same as the `max+` value, which was retained for backwards compatibility.
+  * `min` will treat any text in that column as a value greater than the min (more negative) value. Same as the `max-` value.
+  * `top` will always sort the text to the top of the column.
+  * `bottom` will always sort the text to the bottom of the column.
+  * `none` or `zero` will treat the text as if it has a value of zero.
+  * Individual columns can be modified by adding the following, set in order of priority:
+      * metadata `class="{ string: 'top' }"`. This requires the metadata plugin.
+      * headers option `headers : { 0 : { string : 'top' } }`.
+      * header class name `class="string-top"`.
+      * Overall `stringTo` option.
+  * Updated the [text strings in numerical sort](http://mottie.github.com/tablesorter/docs/example-options-headers-digits-strings.html).
+  * Fix for [issue #50](https://github.com/Mottie/tablesorter/issues/50).
+
+* Fixed sticky header widget to now include multiple rows. Fix for [issue #52](https://github.com/Mottie/tablesorter/issues/52).
+
 # Version 2.1.14 (4/17/2012)
 
 * Updated "shortDate" parser to include the time, if provided. I've also updated the [Changing the date format](http://mottie.github.com/tablesorter/docs/example-option-date-format.html) demo with a few times.
