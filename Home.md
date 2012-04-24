@@ -10,7 +10,8 @@ Use these demos to try out the available options.
 ## More demos
 
 ### Parsers
-* [Dynamic checkbox sorting](http://jsfiddle.net/Mottie/vCTHw/18/)
+* [Dynamic checkbox sorting](http://jsfiddle.net/Mottie/vCTHw/70/).
+* [Dynamic input value sorting](http://jsfiddle.net/Mottie/vCTHw/71/).
 * [Title parser](http://jsfiddle.net/Mottie/vCTHw/27/) - Ignore "The", "A" and "An" in book and movie titles.
 * Sort feet/inches &amp; fractions - [basic demo](http://jsfiddle.net/Mottie/9sKwJ/13/) &amp; [full demo](http://jsfiddle.net/Mottie/9sKwJ/15/) - these demos were made to answer this [StackOverflow question](http://stackoverflow.com/questions/9451777/jquery-tablesorter-parser-for-height-and-fractions).
 * [php number format sort](http://jsfiddle.net/Mottie/Z9wdn/9/) - currency symbol follows the value (thanks to [locationRoura](http://wowmotty.blogspot.com/2011/06/jquery-tablesorter-missing-docs.html#bc_0_34B))
