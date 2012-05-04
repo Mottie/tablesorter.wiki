@@ -1,5 +1,41 @@
 Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change)
 
+# Version 2.2 (5/3/2012)
+
+* Multiple tbody sorting:
+  * Each tbody within a table will now sort separately.
+  * To add in a non-sorting tbody, add the class "tablesorter-infoOnly", modifiable by the new `cssInfoBlock` option
+  * See the main document's [options table](http://mottie.github.com/tablesorter/docs/index.html#options) for an example.
+  * **NOTE** The pager plugin will only be applied to the first tbody as always. I may work on modifying this behavior in the future, if I can figure out the best implementation.
+* Added `ignoreCase` option:
+  * When `true` (default), text character case is ignored during sorting.
+  * If `false`, upper case characters will sort before lower case characters.
+* Added `textSorter` option:
+  * This option allows using a custom text sorter (e.g. naturalSort.js).
+  * Suggestion by [alisonatwork](https://github.com/alisonatwork) in [issue #58](https://github.com/Mottie/tablesorter/issues/58).
+  * [New demo](http://mottie.github.com/tablesorter/docs/example-option-custom-sort.html) added.
+* Modified `sortLocaleCompare` option:
+  * This option no longer switches the sort to use the `String.localeCompare` method.
+  * When this option is `true`, the text parsed from table cells will convert accented characters to their equivalent to allow the alphanumeric sort to properly sort.
+  * If `false` (default), any accented characters are treated as their value in the standard unicode order.
+  * The following characters are replaced for both upper and lower case (information obtained from [sugar.js sorting equivalents](http://sugarjs.com/sorting) table):
+     * `·‡‚„‰` replaced with `a`
+     * `Á` replaced with `c`
+     * `ÈËÍÎ` replaced with `e`
+     * `ÌÏIÓÔ` replaced with `i`
+     * `ÛÚÙıˆ` replaced with `o`
+     * `˙˘˚¸` replaced with `u`
+     * `ﬂ` replaced with `S`
+  * If you would like to continuing using the `String.localeCompare` method, then set the `sortLocaleCompare` option to `false` and use the new `textSorter` option as follows:
+
+     ```javascript
+     $('table').tablesorter({
+       textSorter: function(a,b) {
+        return a.localeCompare(b);
+       }
+     });
+     ```
+
 # Version 2.1.20 (4/28/2012)
 
 * Optimized table rebuilding after sort by using a document fragment instead of appending cells directly to the table. This results in about a 20% increase in sort speed (very roughly determined).
