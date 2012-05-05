@@ -1,5 +1,15 @@
 Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change)
 
+# Version 2.2.2 (5/4/2012)
+
+* Sorting algorithm replaced with naturalSort.js. Suggestion by [alisonatwork](https://github.com/alisonatwork) in [issue #58](https://github.com/Mottie/tablesorter/issues/58).
+* Non-sorting tbodies with "tablesorter-infoOnly" class name should no longer sort internal rows.
+* Added a [multiple tbodies sorting demo](http://mottie.github.com/tablesorter/docs/example-multiple-tbodies.html).
+
+# Version 2.2.1 (5/4/2012)
+
+* Widgets should now apply properly while the pager is active. Fix for [issue #60](https://github.com/Mottie/tablesorter/issues/60).
+
 # Version 2.2 (5/3/2012)
 
 * Multiple tbody sorting:
