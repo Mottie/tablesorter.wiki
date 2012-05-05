@@ -1,5 +1,15 @@
 Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change)
 
+# Version 2.2.2 (5/4/2012)
+
+* Sorting algorithm replaced with naturalSort.js. Suggestion by [alisonatwork](https://github.com/alisonatwork) in [issue #58](https://github.com/Mottie/tablesorter/issues/58).
+* Non-sorting tbodies with "tablesorter-infoOnly" class name should no longer sort internal rows.
+* Added a [multiple tbodies sorting demo](http://mottie.github.com/tablesorter/docs/example-multiple-tbodies.html).
+
+# Version 2.2.1 (5/4/2012)
+
+* Widgets should now apply properly while the pager is active. Fix for [issue #60](https://github.com/Mottie/tablesorter/issues/60).
+
 # Version 2.2 (5/3/2012)
 
 * Multiple tbody sorting:
@@ -19,13 +29,13 @@ Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change)
   * When this option is `true`, the text parsed from table cells will convert accented characters to their equivalent to allow the alphanumeric sort to properly sort.
   * If `false` (default), any accented characters are treated as their value in the standard unicode order.
   * The following characters are replaced for both upper and lower case (information obtained from [sugar.js sorting equivalents](http://sugarjs.com/sorting) table):
-     * `áàâãä` replaced with `a`
-     * `ç` replaced with `c`
-     * `éèêë` replaced with `e`
-     * `íìIîï` replaced with `i`
-     * `óòôõö` replaced with `o`
-     * `úùûü` replaced with `u`
-     * `ß` replaced with `S`
+     * `ï¿½ï¿½ï¿½ï¿½ï¿½` replaced with `a`
+     * `ï¿½` replaced with `c`
+     * `ï¿½ï¿½ï¿½ï¿½` replaced with `e`
+     * `ï¿½ï¿½Iï¿½ï¿½` replaced with `i`
+     * `ï¿½ï¿½ï¿½ï¿½ï¿½` replaced with `o`
+     * `ï¿½ï¿½ï¿½ï¿½` replaced with `u`
+     * `ï¿½` replaced with `S`
   * If you would like to continuing using the `String.localeCompare` method, then set the `sortLocaleCompare` option to `false` and use the new `textSorter` option as follows:
 
      ```javascript
