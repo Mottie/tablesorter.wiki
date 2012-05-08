@@ -1,5 +1,22 @@
 Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change)
 
+# Version 2.3 (5/8/2012)
+
+* Added ability to sort all columns under a header cell that spans multiple columns.
+  * Previously clicking on the header cell would only sort the left-most column.
+  * Added a [demo](http://mottie.github.com/tablesorter/docs/example-header-column-span.html).
+* Added support for "Content-type: application/xhtml+xml". Fix for [issue #62](https://github.com/Mottie/tablesorter/issues/62). Thanks to [MelTraX](https://github.com/MelTraX) for the fix!
+* Added `delayInit` option:
+  * This option delays parsing of all table cell data until the user initializes a sort.
+  * This speeds up the initialization process of very large tables, but the data still needs to be parsed, so the delay is still present upon initial sort.
+  * Enhancement suggested by [MelTraX](https://github.com/MelTraX) in [issue #66](https://github.com/Mottie/tablesorter/issues/66).
+* Column parsers & settings can now be set using jQuery data.
+  * This setting has a higher priority than metadata: jQuery data > metadata > headers option > header class name > overall setting.
+  * This applies to the [parsers](http://mottie.github.com/tablesorter/docs/index.html#parsers), [stringTo](http://mottie.github.com/tablesorter/docs/index.html#stringto) and [emptyTo](http://mottie.github.com/tablesorter/docs/index.html#emptyto) options.
+* Nested tables will no longer be targeted inappropriately. Fix for [issue #65](https://github.com/Mottie/tablesorter/issues/65). Thanks to [MelTraX](https://github.com/MelTraX) for sharing some code!
+* Reordered parsers to detect other numeric parsers before the general one. Fix for [issue #64](https://github.com/Mottie/tablesorter/issues/64).
+* Completed minor document corrections, general code cleanup, optimization and removal of a global variable.
+
 # Version 2.2.2 (5/4/2012)
 
 * Sorting algorithm replaced with naturalSort.js. Suggestion by [alisonatwork](https://github.com/alisonatwork) in [issue #58](https://github.com/Mottie/tablesorter/issues/58).
@@ -29,13 +46,13 @@ Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change)
   * When this option is `true`, the text parsed from table cells will convert accented characters to their equivalent to allow the alphanumeric sort to properly sort.
   * If `false` (default), any accented characters are treated as their value in the standard unicode order.
   * The following characters are replaced for both upper and lower case (information obtained from [sugar.js sorting equivalents](http://sugarjs.com/sorting) table):
-     * `�����` replaced with `a`
-     * `�` replaced with `c`
-     * `����` replaced with `e`
-     * `��I��` replaced with `i`
-     * `�����` replaced with `o`
-     * `����` replaced with `u`
-     * `�` replaced with `S`
+     * `áàâãä` replaced with `a`
+     * `ç` replaced with `c`
+     * `éèêë` replaced with `e`
+     * `íìİîï` replaced with `i`
+     * `óòôõö` replaced with `o`
+     * `úùûü` replaced with `u`
+     * `ß` replaced with `S`
   * If you would like to continuing using the `String.localeCompare` method, then set the `sortLocaleCompare` option to `false` and use the new `textSorter` option as follows:
 
      ```javascript
