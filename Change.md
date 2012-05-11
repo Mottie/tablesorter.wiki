@@ -1,5 +1,37 @@
 Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change)
 
+# Version 2.3.2 (5/11/2012)
+
+* Added a method to remove tablesorter from a table
+  * Use `$('table').trigger('destroy');` to remove it.
+  * Some classes applied by widgets will remain (zebra, columns, etc); but the functionality will be removed. I've been thinking about adding a "remove" function to each widget to specifically remove that widget.
+  * Rows hidden by the filter widget will not reappear. I may work on an option to fix that in the future.
+  * The "tablesorter" class is removed from the table; but if you want to leave this class, then use this example: `$('table').trigger('destroy', [false]);`.
+* Fixed percent parser to not be automatically applied to text columns. Fix for [issue #67](https://github.com/Mottie/tablesorter/issues/67).
+* Fixed filter widget not working in v2.3.1. It was actually a problem with getting jQuery data breaking the widget. 
+* The first tbody can now be an info block.
+  * Change suggested by [kristerkari](https://github.com/kristerkari) in [pull request #68](https://github.com/Mottie/tablesorter/pull/68).
+  * Updated [multiple tbodies demo](http://mottie.github.com/tablesorter/docs/example-multiple-tbodies.html).
+* The zebra and column widgets should now properly ignore info blocks (it was missing periods in the class selectors!).
+* Text extracted from table cells is now automatically trimmed of extra spaces, tabs and carriage returns. If these elements are important to you, then please refer to the [advanced use custom parser demo](http://mottie.github.com/tablesorter/docs/example-parsers-advanced.html) which allows you to access the table cell `$(cell)` directly.
+* Fixed and/or updated a bunch of demos:
+  * Demos that include jQuery UI seem to need jQuery v1.4+ now or script errors will completely break the plugin. Updated ui theme and sticky headers widget demos.
+  * Render headers demo now targets the div wrapping header cell contents. Previously it was a span.
+
+# Version 2.3.1 (5/8/2012)
+
+* Fixed an issue where header & metadata settings would ignore `sorter:false` inappropriately.
+* Fixed minified version:
+  * Apparently Dean Edwards packer now breaks the minified version, so I switched to using Uglify.
+  * I prefer Google Closure Complier but it completely removes the eval needed to get multi-column sorting to work unless the "Whitespace only" mode is used and results in a file 2k larger than the Uglify version.
+* Modified header settings to now check for settings with the following priority: jQuery data > metadata > headers option > header class name > overall option. Added:
+  * [`dateFormat`](http://mottie.github.com/tablesorter/docs/index.html#dateformat)
+  * [`lockedOrder`](http://mottie.github.com/tablesorter/docs/index.html#headers) - no demo.
+  * [`sortInitialOrder`](http://mottie.github.com/tablesorter/docs/index.html#sortinitialorder)
+  * [`filter`](http://mottie.github.com/tablesorter/docs/index.html#headers) widget - no demo.
+* Added the ability to set the `sortList` via jQuery data. See the updated [sortList](http://mottie.github.com/tablesorter/docs/index.html#sortlist) documents on how to use it 
+* Fixed date parsers (isoDate, usLongDate, shortDate and time) which did not handle empty cell data properly.
+
 # Version 2.3 (5/8/2012)
 
 * Added ability to sort all columns under a header cell that spans multiple columns.
