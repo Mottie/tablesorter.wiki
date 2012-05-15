@@ -1,4 +1,4 @@
-Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change)
+Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change) | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 
 # Version 2.3.2 (5/11/2012)
 
@@ -45,7 +45,7 @@ Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change)
 * Column parsers & settings can now be set using jQuery data.
   * This setting has a higher priority than metadata: jQuery data > metadata > headers option > header class name > overall setting.
   * This applies to the [parsers](http://mottie.github.com/tablesorter/docs/index.html#parsers), [stringTo](http://mottie.github.com/tablesorter/docs/index.html#stringto) and [emptyTo](http://mottie.github.com/tablesorter/docs/index.html#emptyto) options.
-* Nested tables will no longer be targeted inappropriately. Fix for [issue #65](https://github.com/Mottie/tablesorter/issues/65). Thanks to [MelTraX](https://github.com/MelTraX) for sharing some code!
+* Nested tables will no longer be targeted inappropriately - change value of `selectorHeaders` to `"> thead th"`. Fix for [issue #65](https://github.com/Mottie/tablesorter/issues/65). Thanks to [MelTraX](https://github.com/MelTraX) for sharing some code!
 * Reordered parsers to detect other numeric parsers before the general one. Fix for [issue #64](https://github.com/Mottie/tablesorter/issues/64).
 * Completed minor document corrections, general code cleanup, optimization and removal of a global variable.
 
@@ -226,7 +226,7 @@ Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change)
   * Updated pager css. It wasn't targeting the pager block correctly.
   * Moved pager into the thead and/or tfoot in the [pager ajax demo](http://mottie.github.com/tablesorter/docs/example-pager-ajax.html).
   * The pager plugin ajax method should now only target the header column text (not the pager) and first footer row when updating the header text.
-* Sticky Header widget &amp table css updated:
+* Sticky Header widget &amp; table css updated:
   * Modified styles to add a border instead of using the row background; `border-spacing` css set to zero.
   * Sticky header right edge should now align with the table.
   * Removed top margin from IE so it will stick to the top of the browser window.
@@ -545,6 +545,7 @@ Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change)
  * Changed the date separator to include any of the following: slash, dash, period, comma, space(s) or tab.
  * The date format parser will only work with a four digit year.
  * Added a [demo page](http://mottie.github.com/tablesorter/docs/example-option-date-format.html).
+* The parser format function is now passed the cell content, table, cell node and cell index: `format(s, table, cell, cellIndex){}`.
 
 # Version 2.0.22.1 (2011-10-15)
 
@@ -806,4 +807,4 @@ Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change)
  * zebra widget. (Thanks to James Dempster).
 
 ***
-Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change)
+Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change) | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
