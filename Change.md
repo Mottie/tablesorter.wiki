@@ -1,5 +1,24 @@
 Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change) | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 
+# Version 2.3.4 (5/20/2012)
+
+* Added selector change suggested by [AnthonyM1229](https://github.com/AnthonyM1229) in [issue #74](https://github.com/Mottie/tablesorter/issues/74#issuecomment-5806832) to fix IE8 ignoring class name parsers. Thanks again Anthony for all of your hard work and input!
+
+# Version 2.3.3 (5/19/2012)
+
+* Fixed the method used to get data from jQuery data, meta data, header options or header class names.
+  * This should fix the "filter-false" problem reported in [issue #73](https://github.com/Mottie/tablesorter/issues/73),
+  * and fix [issue #74](https://github.com/Mottie/tablesorter/issues/74) with setting parsers by class name.
+* Performance improvements:
+  * Modified the zebra and columns widget to use document fragments to modify changes to the table. I didn't log all of the times, but there was a speed increase in reported time when using the [triggered events](http://mottie.github.com/tablesorter/docs/example-triggers.html) demo (1022 rows).
+  * Changed the `shortDate` parser to cache header information.
+* Updated multiple demos to show how to set some options using jQuery data, class names, etc.
+  * [Date format](http://mottie.github.com/tablesorter/docs/example-option-date-format.html).
+  * [Lock sort order](http://mottie.github.com/tablesorter/docs/example-options-headers-locked.html).
+  * [Initial sort order](http://mottie.github.com/tablesorter/docs/example-options-headers-order.html).
+  * [Set parser by class name](http://mottie.github.com/tablesorter/docs/example-parsers-class-name.html).
+  * [Disable filter widget](http://mottie.github.com/tablesorter/docs/example-widget-filter.html). NOTE: this widget uses the `getData()` function that doesn't exist in the original tablesorter.
+
 # Version 2.3.2 (5/11/2012)
 
 * Added a method to remove tablesorter from a table
