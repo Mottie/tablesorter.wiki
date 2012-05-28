@@ -3,9 +3,9 @@ Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change)
 ## Tablesorter Playgrounds
 Use these demos to try out the available options.
 
-* [tableSorter basic](http://jsfiddle.net/Mottie/vCTHw/24/) - test all options & widgets (except the uitheme widget).
-* [tableSorter UI theme](http://jsfiddle.net/Mottie/vCTHw/25/) - test out the jQuery UI theme widget; separate because of the different stylesheets.
-* [tablsSorter with pager](http://jsfiddle.net/Mottie/aEL9t/14/) - test tablesorter with the pager plugin
+* [tableSorter basic](http://jsfiddle.net/Mottie/eY8uH/) - test all options & widgets (except the uitheme widget).
+* [tableSorter UI theme](http://jsfiddle.net/Mottie/eY8uH/1/) - test out the jQuery UI theme widget; separate because of the different stylesheets.
+* [tablsSorter with pager](http://jsfiddle.net/Mottie/eY8uH/2/) - test tablesorter with the pager plugin
 
 ## More demos
 

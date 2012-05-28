@@ -1,5 +1,29 @@
 Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change) | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 
+# Version 2.3.5 (5/28/2012)
+
+* Added more optimizations to speed up IE (except IE7):
+  * Hide tbody during manipulation - added "tablesorter-hidden" css definition.
+  * Parsing of the table contents using `textContent` for modern browsers (including IE9); see [this jsperf](http://jsperf.com/read-innerhtml-vs-innertext-vs-nodevalue-vs-textcontent).
+  * Columns widget.
+  * Filter widget.
+  * Zebra widget.
+* Updated the shortDate detection regex to look for two or four grouped digits instead of two through four digits. Fix for [issue #76](https://github.com/Mottie/tablesorter/issues/76).
+* Widget updates:
+  * Added `initWidgets` option
+     * If `true`, all selected widgets (from the `widgets` option) will be applied after the table has initialized.
+     * when `false`, selected widgets `init` function will be called, but not the `format` function. So none of the widget formating will be applied to the table. Note: almost all included widgets do not use the `init` function to keep backward compatibility, except for the `saveSort` widget in which the `init` function immediately calls the `format` function. This information is only important if you are writing a custom widget.
+     * It would be useful to set this option to false if using the pager plugin along with a very large table, say 1000+ rows. The table will be initialized, but no widgets are applied. Then the pager plugin is called and the table is modified and all of the widgets are applied when completed. So essentially this saves time by only running the widgets once.
+     * Modified the pager plugin to make sure it doesn't apply widgets more than once.
+  * Added filter widget option `filter_ignoreCase`:
+     * The default setting is `true` and all searches will be case insensitive.
+     * Set this option to `false` to make the searches case sensitive.
+  * Added filter widget option `filter_searchDelay`:
+     * Default set to 300 milliseconds.
+     * This is the delay before the filter widget starts searching.
+     * This option prevents searching for every character while typing and should make searching large tables faster.
+  * Resizable widget will no longer initialize a sort after releasing the mouse.
+
 # Version 2.3.4 (5/20/2012)
 
 * Added selector change suggested by [AnthonyM1229](https://github.com/AnthonyM1229) in [issue #74](https://github.com/Mottie/tablesorter/issues/74#issuecomment-5806832) to fix IE8 ignoring class name parsers. Thanks again Anthony for all of your hard work and input!
