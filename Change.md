@@ -1,5 +1,16 @@
 Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change) | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 
+# Version 2.3.6 (6/1/2012)
+
+* Made the following enhancements to the filter widget:
+  * Include placeholder text in the filter input boxes by adding `data-placeholder` with the text to the header cell; e.g. `data-placeholder="First Name"`. See the examples in the [filter widget demo](http://mottie.github.com/tablesorter/docs/example-widget-filter.html).
+  * Exact match added. Add a quote (single or double) to the end of the string to find an exact match. In the first column enter `Clark"` to only find "Clark" and not "Brandon Clark".
+  * Wild cards added:
+     * `?` (question mark) finds any single non-space character.<br>In the discount column, adding `1?%` in the filter will find all percentages between "10%" and "19%". In the last column, `J?n` will find "Jun" and "Jan".
+     * `*` (asterisk) finds multiple non-space characters.<br>In the first column below Enter `Br*` will find multiple names starting with "Br". Now add a space at the end, and "Bruce" will not be included in the results.
+  * Regex added. Search columns using regex. For example enter `/20[^0]\d/` in the last column to find all date greater than 2009.
+  * Added `filter_functions` option which allows you to add a select dropdown to the specified column that either gathers the options from the column contents or obtains options from custom function settings. Additionally, you can use this option to apply a custom filter function to the column. For more details, see the new [custom filter widget demo](http://mottie.github.com/tablesorter/docs/example-widget-filter-custom.html).
+
 # Version 2.3.5 (5/28/2012)
 
 * Added more optimizations to speed up IE (except IE7):

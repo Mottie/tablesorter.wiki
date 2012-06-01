@@ -78,6 +78,7 @@
 
 ### Widget options
 
+* Added `initWidgets` option that by default (`true`) all selected widgets (contained in the `widgets` option) will be applied after the table has initialized. Added in v2.3.5.
 * Multiple widgets added in a separate file `jquery.tablesorter.widgets.js` (added in v2.0.17). It includes:
   * `uitheme` widget - allows applying jQuery UI's themes to the table. Added in v2.0.17.
   * `columns` widget - adds css to the sorted primary, secondary, tertiary, etc columns to style them with different colors. Added in v2.0.17.
