@@ -1,5 +1,13 @@
 Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change) | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 
+# Version 2.3.7 (6/3/2012)
+
+* Updated `$.tablesorter.replaceAccents()` function to be independent of the table.
+  * It was originally table dependent to allow making tables with different languages. I'll have to add another table option to allow this, if the need arises.
+  * Modified as suggested in [issue #81](https://github.com/Mottie/tablesorter/issues/81).
+* Fixed the `url` parser `is` function to properly detect complete urls.
+* Fixed an issue with the `updateCell` method incorrectly targeting the cell when there was more than one row in the header. Fix for [issue #83](https://github.com/Mottie/tablesorter/issues/83).
+
 # Version 2.3.6 (6/1/2012)
 
 * Made the following enhancements to the filter widget:
