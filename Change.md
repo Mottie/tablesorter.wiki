@@ -1,4 +1,11 @@
-Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change) | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
+Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change) | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
+
+# Version 2.3.8 (6/5/2012)
+
+* Filter widget search will now update on table updates. Fix for [issue #86](https://github.com/Mottie/tablesorter/issues/86).
+* Fixed errors when entering invalid regex into the filter widget search input. Fix for [issue #87](https://github.com/Mottie/tablesorter/issues/87).
+* Removed unnecessary semi-colons from the unicode characters in the [sorting accented characters demo](http://mottie.github.com/tablesorter/docs/example-locale-sort.html).
+* Added a [Language](https://github.com/Mottie/tablesorter/wiki/Language) wiki page which contains the character equivalent code for different languages (well only for Polish so far).
 
 # Version 2.3.7 (6/3/2012)
 

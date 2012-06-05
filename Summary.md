@@ -1,4 +1,4 @@
-﻿Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change) | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
+﻿Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change) | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 
 ## Overall changes between v2.0.5 and the latest version.
 

@@ -1,4 +1,4 @@
-Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change) | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
+Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change) | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 
 ## Tablesorter Playgrounds
 Use these demos to try out the available options.
