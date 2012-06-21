@@ -1,5 +1,44 @@
 Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change) | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 
+# Version 2.3.9 (6/21/2012)
+
+* Theme updates:
+  * Modified the blue & green themes to make the column colors better match the header.
+  * Added row hovered styling.
+  * Added a `theme.less` file which is set up to allow you to set a one color to create a palette of colors for even and odd rows, columns widget styling and row hovered colors.
+* Modified `update`, `updateCell` and `addRows` methods:
+  * An `updateComplete` event is now fired after each method has completed.
+  * Added a callback to each method. Used as follows:
+
+    ```javascript
+    var resort = true, // resort table using the current sort
+        callback = function(table){
+            alert('new sort applied');
+        };
+    $("table").trigger("update", [resort, callback]);
+    ```
+
+* Added a callback to the `sorton` method. It is used as follows:
+
+    ```javascript
+    var sort = [[0,0],[2,0]],
+        callback = function(table){
+            alert('new sort applied to ' + table.id);
+        };
+    // Note that the sort value below is inside of another array (inside another set of square brackets) 
+    // A callback method was added in 2.3.9. 
+    $("table").trigger("sorton", [sort, callback]);
+    ```
+
+* Fixed isDigit function returning true on an empty string. Fix for [issue #88](https://github.com/Mottie/tablesorter/issues/88).
+* Fixed filter widget:
+  * Filter inputs in multiple thead rows now correctly correspond to the column.
+  * Fixed filtering of child rows to use the `filter_ignoreCase` option.
+  * Fixed child rows displaying incorrectly when not filtered. Fix for [issue #89](https://github.com/Mottie/tablesorter/issues/89).
+  * The default filter select will now properly update after an update event. Fix for [issue #91](https://github.com/Mottie/tablesorter/issues/91).
+* Fixed `sortList` to prevent errors. Fix for [issue #92](https://github.com/Mottie/tablesorter/issues/92).
+* Fixed `onRenderHeader` option missing the last column. Fix for [issue #93](https://github.com/Mottie/tablesorter/issues/93), and thanks to [OBCENEIKON](https://github.com/OBCENEIKON) for the fix!
+
 # Version 2.3.8 (6/5/2012)
 
 * Filter widget search will now update on table updates. Fix for [issue #86](https://github.com/Mottie/tablesorter/issues/86).
