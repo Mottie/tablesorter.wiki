@@ -26,3 +26,4 @@ Use these demos to try out the available options.
 * Block sort (set sorter false) on a variable number of columns by [setting header class name](http://stackoverflow.com/a/9592289/145346) or [setting the `headers` option](http://jsfiddle.net/Mottie/UZsFz/9/).
 * [A basic demo](http://jsfiddle.net/Mottie/vCTHw/99/) that totals up columns and rows - it utilizes multiple tbodies in the table
 * [Handling rowspans](http://jsfiddle.net/2CBMW/1/) in the data area of the table by replacing them with single cells
+* Dealing with [anchors inside of a table with stickyHeaders](http://jsfiddle.net/Mottie/eY8uH/147/).
