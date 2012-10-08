@@ -21,6 +21,7 @@ Use these demos to try out the available options.
 * [Add a spacer after groups of same content](http://jsfiddle.net/Mottie/abkNM/10/) (updated 6/2/2012) - See [StackOverflow](http://stackoverflow.com/questions/9251256/jquery-tablesorter-possible-to-group-sorted-rows/9355781#9355781).
 * [Control the filter widget select externally](http://jsfiddle.net/Mottie/abkNM/11/)
 * [Filter widget - date range select](http://jsfiddle.net/Mottie/abkNM/12/)
+* [Filter widget - save filters on reload](http://jsfiddle.net/Mottie/abkNM/17/) - see [issue #146](https://github.com/Mottie/tablesorter/issues/146).
 
 ### Misc
 * Block sort (set sorter false) on a variable number of columns by [setting header class name](http://stackoverflow.com/a/9592289/145346) or [setting the `headers` option](http://jsfiddle.net/Mottie/abkNM/13/).
