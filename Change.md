@@ -1,5 +1,29 @@
 Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change) | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 
+#### Version 2.4.2 (10/13/2012)
+
+* Updated the Bootstrap theme:
+  * Bootstrap demo version updated to v2.1.1.
+  * Darkened header gradient - see [issue #142](https://github.com/Mottie/tablesorter/issues/142#issuecomment-9011306).
+  * Made some other tweaks to clean up the theme - bold header text, select box sizes (pager), etc.
+* Updated LESS theme to include filter widget styling, column widget footer styling and themes.
+* Updated `updateCell` method to not use jQuery's `closest()` function which is not supported by jQuery v1.2.6.
+* Changed tablesorter `selectorRemove` option default to `".remove-me"` (see the pager plugin ajax change below).
+* Fixed sticky headers not scrolling horizontally. Fixes [issue #](https://github.com/Mottie/tablesorter/issues/143).
+* Fixed pager plugin Ajax:
+  * Ajax loaded tables will no longer hide pages other than the first. Fixes [issue #151](https://github.com/Mottie/tablesorter/issues/151).
+  * Ajax header data now properly replaces the header text.
+  * The error message row is now added with the class name from the `selectorRemove` option.
+
+#### Version 2.4.1 (9/29/2012)
+
+* Fixed uitheme widget:
+  * A second div is now wrapped around the table cell contents.
+  * This allows using relative &amp; absolute positioning on the content as Firefox does not support this directly on table cells.
+* Fixed support for jQuery v1.2.6
+  * Core modified to not use `closest()` function.
+  * Resizable widget modified to not use `closest()` &amp `isEmptyObject` functions.
+
 #### Version 2.4 (9/27/2012)
 
 * Core changes:
