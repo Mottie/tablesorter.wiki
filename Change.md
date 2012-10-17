@@ -1,5 +1,25 @@
 Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change) | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 
+#### Version 2.4.5 (10/17/2012)
+
+* The filter widget no longer builds the filter row when all columns have `filter-false` set. Fixes [issue #156](https://github.com/Mottie/tablesorter/issues/156).
+* Pager plugin updates:
+    * Added an optional ajax url parameter to include the current sort per column
+      * Add the `{sortList:col}` parameter, where `col` is the actual parameter added to the URL.
+      * So this parameter `{sortList:sort}` with a sortList value of `[[2,0],[3,0]]` becomes `&sort[2]=0&sort[3]=0` in the URL.
+      * Thanks to [trevorbernard](https://github.com/trevorbernard) for the enhancement request from [issue #155](https://github.com/Mottie/tablesorter/issues/155).
+    * Fixed an issue with the `cssPageSize` and `cssGoto` not becoming disabled when multiple elements exist. Fixes [issue #157](https://github.com/Mottie/tablesorter/issues/157).
+
+#### Version 2.4.4 (10/15/2012)
+
+* Updated pager plugin:
+  * Added `pagerInitialized` event which is triggered after the pager has completed initialization.
+  * Added `pageMoved` event which may fire before the `pagerComplete` event when ajax processing is involved, or after the `pagerComplete` on normal use. See [issue #153](https://github.com/Mottie/tablesorter/pull/153).
+
+#### Version 2.4.3 (10/13/2012)
+
+* Fixed an error with the filter widget using parsed data. Fixes [issue #149](https://github.com/Mottie/tablesorter/issues/149).
+
 #### Version 2.4.2 (10/13/2012)
 
 * Updated the Bootstrap theme:

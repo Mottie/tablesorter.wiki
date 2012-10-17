@@ -1,6 +1,6 @@
 ﻿Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change) | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 
-## Overall changes between v2.0.5 and the latest version.
+## Overall changes between v2.0.5 and the latest version (currently v2.4.5).
 
 #### Appearance:
 * Updated documents to include more detailed instructions, more examples and include missing documentation from v2.0.5.
@@ -10,6 +10,7 @@
 * Strings within a numerical column can now be treated as a max, min or zero value; or set to always sort to the top or bottom. Added in v2.0.10, updated in v2.1.16.
 * Clicking on a header that spans several columns will now sort all columns within it. Modified in v2.3.
 * Nested tables are now completely independent from their parent table (v2.3).
+* Added a theme option in v2.4. This also included updating the uitheme widget to include both the jQuery UI theme and Bootstrap themes.
 
 ### Functionality:
 * Added a basic alphanumeric sort in v2.0.6, then replaced with a natural sort algorithm in v2.2.2.
@@ -31,11 +32,13 @@
 * Fixed currency & digit parsers numerous times to better work with international formatting.
 * Modified `shortDate` parser to use the `dateFormat` option to allow setting m-d-y, d-m-y or y-m-d formats in v2.0.23. The cell data can also include the time (modified in v2.1.14).
 * Modified various parsers to better work with empty cells and text within a numerical column (v2.1.5).
+* Access to parsers was made public (available via the API) in v2.4.
 
 ### Widget updates:
 * Added `init` function which is called when tablesorter has almost completed initialization, but before initial sort (if any) in v2.0.28. Not commonly used by the included widgets to keep them backwards compatible with the original v2.0.5.
 * A storage function is included with the widget file to allow for saving sort (saveSort) and column widths (resizable) widgets. It is also available for any custom widget use. Added in v2.1.
 * Numerous widgets included in a separate file... more details below.
+* Access to widgets was made public (available via the API) in v2.4.
 
 ### Pager updates:
 * Modified to allow setting custom output.
@@ -46,6 +49,10 @@
 * Added `enable.pager` and `disable.pager` methods.
 * Removed `positionFixed` and `offset` options, replaced by `fixedHeight` in v2.1.
 * Added ajax methods to allow better interaction between the pager plugin and server side databases in v2.1.
+* Added `{filteredRows}` and `{filteredPages}` parameters to the `output` option in v2.4.
+* Added `cssGoto` option which should point to a page select dropdown in v2.4.
+* Added `pagerInitialized` and `pageMoved` events in v2.4.4.
+* Added a sort variable to the ajax methods which can pass the current sort order to the server in v2.4.5.
 
 ## Changes by option
 
@@ -54,6 +61,10 @@
 * Blue theme - Arrows will now vertically align within the header cell, no matter the cell height (v2.0.25.2). Arrow images now use a URI (v2.1.17).
 * Green theme - Modified arrow icons (v2.1.18) and fixed issues with variable width tables & multiple lines of text within a header cell (v2.0.17).
 * UI theme - Added a widget to apply the appropriate classes (v2.0.17).
+* Updated all themes and added a bunch of new themes, thanks to thezoggy (v2.4).
+* Updated `widthFixed` option to use percentage widths instead of fixed pixel widths (v2.4).
+* Added an `<i>` element (copied from Twitter Bootstrap) to the header when the new `cssIcon` option was not an empty string (v2.4).
+* Added a `cssProcessing` option which when true would show an icon within the header to indicate when a sort or filter search was processing (v2.4).
 
 ### Functionality
 
@@ -75,6 +86,7 @@
 * `emptyTo` - sort empty cell to bottom, top, none, zero. Added as `emptyToBottom` in v2.1.11, then renamed in v2.1.16 and improved in v2.3 (can be set by jQuery data, metadata, headers option or class name).
 * `stringTo` - sort strings in numerical column as max, min, top, bottom, zero. Added in v2.1.16 and improved in v2.3 (can be set by jQuery data, metadata, headers option or class name).
 * `textSorter` - use custom text sorter. Added in v2.2.
+* `selectorSort` - allows you to target the header or any element within the header on which to trigger a sort (v2.4).
 
 ### Widget options
 
@@ -87,6 +99,7 @@
   * `resizable` widget - allows resizing of the column widths. Changes are saved. Added in v2.0.23.2.
   * `saveSort` widget - saves the last sort and reapplies it when returning to that page. Added in v2.0.28.
 * Removed `widgetZebra` and other included widget options. Replaced by `widgetOptions` in v2.1.
+* Added a `remove` function to widgets which contains code needed to remove a particular widget from a table in v2.4.
 
 ### Methods
 
@@ -94,6 +107,7 @@
 * `destroy` - use this method to remove tablesorter from the table. Added in v2.3.2.
 * `update` - Update the stored tablesorter data and the table. Modified to automatically resort the table using the current sort (v2.0.14), unless false is passed as a parameter (v2.1.19).
 * `updateCell` - Update a table cell in the tablesorter data. Modified to automatically resort the table using the current sort (v2.0.14), unless false is passed as a parameter (v2.1.19).
+* `refreshWidgets` - A method which can refresh or reapply all currently selected widgets, and remove non-current widgets. Added in v2.4.
 
 ### Callbacks
 
@@ -105,6 +119,7 @@
 * `pagerChange` - This event fires when the pager plugin begins to render the table on the currently selected page. Added in v2.0.7.
 * `pagerComplete` - This event fires when the pager plugin has completed its render of the table on the currently selected page. Added in v2.0.7.
 * `sortBegin` - This event fires immediately before tablesorter begins resorting the table. Added in v2.0.21.
+* `filterInit`, `filterStart` and `filterEnd` events added to the filter widget in v2.4.
 
 ### CSS Class names
 
@@ -117,7 +132,7 @@
 
 ### Selectors
 
-* `selectorHeaders` - jQuery selector used to find the table head cells. Value change to `"> thead th"` in v2.3.
+* `selectorHeaders` - jQuery selector used to find the table head cells. Value change to `"> thead th"` in v2.3. Default changed to `"> thead th, > thead td"` in v2.4.
 * `selectorRemove` - class applied to table rows that are to be removed before updating the table contents. Value set to "tr.remove-me". Added in v2.1.
 
 ### Other
@@ -132,7 +147,7 @@
 * `applyWidgetId` - Apply the selected widget to the table, but the widget will not continue to be applied after each sort.
 * `applyWidgets` - Apply the set widgets to the table.
 * `cancelSelection` - prevent text selection in the header.
-* `cssChildRow` - class to apply to child rows (non-sorted rows attached to the parent row). Value set to "expand-child".
+* `cssChildRow` - class to apply to child rows (non-sorted rows attached to the parent row). Value set to "expand-child". Default value changed to "tablesorter-childRow" in v2.4.
 * `debug` - enable debug mode; report important information to the console log.
 * `headerList` - internal list of header cells.
 * `sortEnd` - This event fires when tablesorter has completed resorting the table.
