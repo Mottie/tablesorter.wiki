@@ -1,6 +1,9 @@
 Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change) | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 
-#### Version 2.4.5 (10/17/2012)
+Milestones: <a href="#v2.4">v2.4</a> | <a href="#v2.3">v2.3</a> | <a href="#v2.2">v2.2</a> | <a href="#v2.1">v2.1</a> | <a href="#v2.0.6">v2.0.6 (fork created)</a>
+
+<a name="v2.4.5"></a>
+# Version 2.4.5 (10/17/2012)
 
 * The filter widget no longer builds the filter row when all columns have `filter-false` set. Fixes [issue #156](https://github.com/Mottie/tablesorter/issues/156).
 * Pager plugin updates:
@@ -10,17 +13,20 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
       * Thanks to [trevorbernard](https://github.com/trevorbernard) for the enhancement request from [issue #155](https://github.com/Mottie/tablesorter/issues/155).
     * Fixed an issue with the `cssPageSize` and `cssGoto` not becoming disabled when multiple elements exist. Fixes [issue #157](https://github.com/Mottie/tablesorter/issues/157).
 
-#### Version 2.4.4 (10/15/2012)
+<a name="v2.4.4"></a>
+# Version 2.4.4 (10/15/2012)
 
 * Updated pager plugin:
   * Added `pagerInitialized` event which is triggered after the pager has completed initialization.
   * Added `pageMoved` event which may fire before the `pagerComplete` event when ajax processing is involved, or after the `pagerComplete` on normal use. See [issue #153](https://github.com/Mottie/tablesorter/pull/153).
 
-#### Version 2.4.3 (10/13/2012)
+<a name="v2.4.3"></a>
+# Version 2.4.3 (10/13/2012)
 
 * Fixed an error with the filter widget using parsed data. Fixes [issue #149](https://github.com/Mottie/tablesorter/issues/149).
 
-#### Version 2.4.2 (10/13/2012)
+<a name="v2.4.2"></a>
+# Version 2.4.2 (10/13/2012)
 
 * Updated the Bootstrap theme:
   * Bootstrap demo version updated to v2.1.1.
@@ -35,7 +41,8 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
   * Ajax header data now properly replaces the header text.
   * The error message row is now added with the class name from the `selectorRemove` option.
 
-#### Version 2.4.1 (9/29/2012)
+<a name="v2.4.1"></a>
+# Version 2.4.1 (9/29/2012)
 
 * Fixed uitheme widget:
   * A second div is now wrapped around the table cell contents.
@@ -44,7 +51,8 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
   * Core modified to not use `closest()` function.
   * Resizable widget modified to not use `closest()` &amp `isEmptyObject` functions.
 
-#### Version 2.4 (9/27/2012)
+<a name="v2.4"></a>
+# Version 2.4 (9/27/2012)
 
 * Core changes:
   * Table bodies are now detached before processing the contents. There is a noticable speed increase when sorting large tables, especially in IE. Fix for [issue #72](https://github.com/Mottie/tablesorter/issues/72) and possibly [issue #75](https://github.com/Mottie/tablesorter/issues/75).
@@ -226,16 +234,19 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
 
 * Updated the `jquery.metadata.js` file to the latest version and modified the code to better work with JSHint.
 
-#### Version 2.3.11 (7/12/2012)
+<a name="v2.3.11"></a>
+# Version 2.3.11 (7/12/2012)
 
 * Merged in [mmeisel](https://github.com/mmeisel)'s `ipAddress` parser fix. Optimized the format code.
 * Merged in two fixes from [wwalser](https://github.com/wwalser). Thanks for finding and fixes this issue!
 * Made the sort functions public. This is in anticipation of using the natural sort function in the filter widget to sort select options.
 
+<a name="v2.3.10"></a>
 # Version 2.3.10 (6/21/2012)
 
 * Fixed the filter widget causing an error when initialized on an empty table. Fixes [issue #95](https://github.com/Mottie/tablesorter/issues/95). Thanks to [Raigen](https://github.com/Raigen) for all of the diligent testing!
 
+<a name="v2.3.9"></a>
 # Version 2.3.9 (6/21/2012)
 
 * Theme updates:
@@ -275,6 +286,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
 * Fixed `sortList` to prevent errors. Fix for [issue #92](https://github.com/Mottie/tablesorter/issues/92).
 * Fixed `onRenderHeader` option missing the last column. Fix for [issue #93](https://github.com/Mottie/tablesorter/issues/93), and thanks to [OBCENEIKON](https://github.com/OBCENEIKON) for the fix!
 
+<a name="v2.3.8"></a>
 # Version 2.3.8 (6/5/2012)
 
 * Filter widget search will now update on table updates. Fix for [issue #86](https://github.com/Mottie/tablesorter/issues/86).
@@ -282,6 +294,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
 * Removed unnecessary semi-colons from the unicode characters in the [sorting accented characters demo](http://mottie.github.com/tablesorter/docs/example-locale-sort.html).
 * Added a [Language](https://github.com/Mottie/tablesorter/wiki/Language) wiki page which contains the character equivalent code for different languages (well only for Polish so far).
 
+<a name="v2.3.7"></a>
 # Version 2.3.7 (6/3/2012)
 
 * Updated `$.tablesorter.replaceAccents()` function to be independent of the table.
@@ -290,6 +303,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
 * Fixed the `url` parser `is` function to properly detect complete urls.
 * Fixed an issue with the `updateCell` method incorrectly targeting the cell when there was more than one row in the header. Fix for [issue #83](https://github.com/Mottie/tablesorter/issues/83).
 
+<a name="v2.3.6"></a>
 # Version 2.3.6 (6/1/2012)
 
 * Made the following enhancements to the filter widget:
@@ -301,6 +315,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
   * Regex added. Search columns using regex. For example enter `/20[^0]\d/` in the last column to find all date greater than 2009.
   * Added `filter_functions` option which allows you to add a select dropdown to the specified column that either gathers the options from the column contents or obtains options from custom function settings. Additionally, you can use this option to apply a custom filter function to the column. For more details, see the new [custom filter widget demo](http://mottie.github.com/tablesorter/docs/example-widget-filter-custom.html).
 
+<a name="v2.3.5"></a>
 # Version 2.3.5 (5/28/2012)
 
 * Added more optimizations to speed up IE (except IE7):
@@ -325,10 +340,12 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
      * This option prevents searching for every character while typing and should make searching large tables faster.
   * Resizable widget will no longer initialize a sort after releasing the mouse.
 
+<a name="v2.3.4"></a>
 # Version 2.3.4 (5/20/2012)
 
 * Added selector change suggested by [AnthonyM1229](https://github.com/AnthonyM1229) in [issue #74](https://github.com/Mottie/tablesorter/issues/74#issuecomment-5806832) to fix IE8 ignoring class name parsers. Thanks again Anthony for all of your hard work and input!
 
+<a name="v2.3.3"></a>
 # Version 2.3.3 (5/19/2012)
 
 * Fixed the method used to get data from jQuery data, meta data, header options or header class names.
@@ -344,6 +361,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
   * [Set parser by class name](http://mottie.github.com/tablesorter/docs/example-parsers-class-name.html).
   * [Disable filter widget](http://mottie.github.com/tablesorter/docs/example-widget-filter.html). NOTE: this widget uses the `getData()` function that doesn't exist in the original tablesorter.
 
+<a name="v2.3.2"></a>
 # Version 2.3.2 (5/11/2012)
 
 * Added a method to remove tablesorter from a table
@@ -362,6 +380,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
   * Demos that include jQuery UI seem to need jQuery v1.4+ now or script errors will completely break the plugin. Updated ui theme and sticky headers widget demos.
   * Render headers demo now targets the div wrapping header cell contents. Previously it was a span.
 
+<a name="v2.3.1"></a>
 # Version 2.3.1 (5/8/2012)
 
 * Fixed an issue where header & metadata settings would ignore `sorter:false` inappropriately.
@@ -376,6 +395,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
 * Added the ability to set the `sortList` via jQuery data. See the updated [sortList](http://mottie.github.com/tablesorter/docs/index.html#sortlist) documents on how to use it 
 * Fixed date parsers (isoDate, usLongDate, shortDate and time) which did not handle empty cell data properly.
 
+<a name="v2.3"></a>
 # Version 2.3 (5/8/2012)
 
 * Added ability to sort all columns under a header cell that spans multiple columns.
@@ -393,16 +413,19 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
 * Reordered parsers to detect other numeric parsers before the general one. Fix for [issue #64](https://github.com/Mottie/tablesorter/issues/64).
 * Completed minor document corrections, general code cleanup, optimization and removal of a global variable.
 
+<a name="v2.2.2"></a>
 # Version 2.2.2 (5/4/2012)
 
 * Sorting algorithm replaced with naturalSort.js. Suggestion by [alisonatwork](https://github.com/alisonatwork) in [issue #58](https://github.com/Mottie/tablesorter/issues/58).
 * Non-sorting tbodies with "tablesorter-infoOnly" class name should no longer sort internal rows.
 * Added a [multiple tbodies sorting demo](http://mottie.github.com/tablesorter/docs/example-multiple-tbodies.html).
 
+<a name="v2.2.1"></a>
 # Version 2.2.1 (5/4/2012)
 
 * Widgets should now apply properly while the pager is active. Fix for [issue #60](https://github.com/Mottie/tablesorter/issues/60).
 
+<a name="v2.2"></a>
 # Version 2.2 (5/3/2012)
 
 * Multiple tbody sorting:
@@ -439,11 +462,13 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
      });
      ```
 
+<a name="v2.1.20"></a>
 # Version 2.1.20 (4/28/2012)
 
 * Optimized table rebuilding after sort by using a document fragment instead of appending cells directly to the table. This results in about a 20% increase in sort speed (very roughly determined).
 * Optimized pager table rebuilding to also use document fragments, and by removing two extra calls that reapplied the current widgets.
 
+<a name="v2.1.19"></a>
 # Version 2.1.19 (4/23/2012)
 
 * The filter widget will now ignore leading spaces so when the `filter_startsWith` is `true` it will match the text. Fix from [issue #55](https://github.com/Mottie/tablesorter/issues/55). Thanks to [aarkay18](https://github.com/aarkay18) for the code!
@@ -453,12 +478,14 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
   * *updateCell*: `$('table').trigger('updateCell', [ this, false ]);` - see the [updating a table cell](http://mottie.github.com/tablesorter/docs/example-update-cell.html) demo.
   * *addRows*: `$('table').trigger('addRows', [$row, false]);` - see the [adding table rows](http://mottie.github.com/tablesorter/docs/example-add-rows.html) demo.
 
+<a name="v2.1.18"></a>
 # Version 2.1.18 (4/23/2012)
 
 * When the sticky headers widget is applied to a table with multiple header rows, adding the class name `sticky-false` to any header row will prevent it from becoming sticky. Thanks to [megatom](https://github.com/megatom) for the suggestion in [issue #52](https://github.com/Mottie/tablesorter/issues/52#issuecomment-5261303)!
 * Updated filter widget css to better work with twitter's bootstrap. Fix per [issue #54](https://github.com/Mottie/tablesorter/issues/54). Thanks [thezoggy](https://github.com/thezoggy)!
 * Modified the green theme arrows; see the [columns style widget](http://mottie.github.com/tablesorter/docs/example-widget-columns.html) demo and choose the green theme to see the change. I've included the PSD files as well.
 
+<a name="v2.1.17"></a>
 # Version 2.1.17 (4/21/2012)
 
 * Fixed an error reported in [issue #52](https://github.com/Mottie/tablesorter/issues/52) which occurrs when using the metadata plugin after the last update.
@@ -471,6 +498,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
   * Replaced the black arrow background image gifs with data uri. Included comments with white arrow data uri.
 * Updated filter widget to more accurately count the number of columns. There was an issue with multiple header rows.
 
+<a name="v2.1.16"></a>
 # Version 2.1.16 (4/20/2012)
 
 * Removed `emptyToBottom` option. It has been replaced with the `emptyTo` option.
@@ -503,20 +531,24 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
 
 * Fixed sticky header widget to now include multiple rows. Fix for [issue #52](https://github.com/Mottie/tablesorter/issues/52).
 
+<a name="v2.1.15"></a>
 # Version 2.1.15 (4/18/2012)
 
 * Modified the `emptyToBottom` option:
   * Clarified that setting this option to `null` will treat empty cells as if they had a value of zero. Fix for [issue #48](https://github.com/Mottie/tablesorter/issues/48).
   * Modified the script so that empty cells do not call their respective parser to keep the `emptyAtBottom` functionality working properly. Fix for [issue #49](https://github.com/Mottie/tablesorter/issues/49).
 
+<a name="v2.1.14"></a>
 # Version 2.1.14 (4/17/2012)
 
 * Updated "shortDate" parser to include the time, if provided. I've also updated the [Changing the date format](http://mottie.github.com/tablesorter/docs/example-option-date-format.html) demo with a few times.
 
+<a name="v2.1.13"></a>
 # Version 2.1.13 (4/17/2012)
 
 * Modified "digit" parser to not remove alphabetical characters as it was breaking the [text strings in numerical sort](http://mottie.github.com/tablesorter/docs/example-options-headers-digits-strings.html) functionality.
 
+<a name="v2.1.12"></a>
 # Version 2.1.12 (4/16/2012)
 
 * Modified digit parser to assume numbers wrapped in parenthesis are negative numbers.
@@ -525,6 +557,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
 * Updated "digit" parser to remove extraneous characters before parsing. This change makes the "digit" parser essentially work the same as the "currency" parser.
 * Updated some regex to increase parsing speed. See [this jsperf](http://jsperf.com/replace-string-vs-regex/6).
 
+<a name="v2.1.11"></a>
 # Version 2.1.11 (4/12/2012)
 
 * Added `emptyToBottom` option which tells tablesorter how you want it to sort empty table cells. Enhancement from [issue #46](https://github.com/Mottie/tablesorter/issues/46).
@@ -533,20 +566,24 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
   * `null` - sort empty table cells as if the cell has the lowest value (less than "a" and "0").
 * Moved change log from a text file in the repository into the repository [wiki pages](https://github.com/Mottie/tablesorter/wiki/Change).
 
+<a name="v2.1.10"></a>
 # Version 2.1.10 (4/2/2012)
 
 * Widget data should now save multiple tables on a single page properly. Fix for [issue #41](https://github.com/Mottie/tablesorter/issues/41).
 
+<a name="v2.1.9"></a>
 # Version 2.1.9 (3/31/2012)
 
 * Empty cells in a numerical column should now sort properly.
 * Setting an initial `sortList` should now set the header sort correctly; so, clicking on the header will properly change the sort direction. Fix for [issue #43](https://github.com/Mottie/tablesorter/issues/43).
 
+<a name="v2.1.8"></a>
 # Version 2.1.8 (3/27/2012)
 
 * Modified blue &amp; green themes by lowering css specificity. The arrows weren't being applied to the header.
 * Updated Sticky Header widget demo page to include a tablesorter theme switcher.
 
+<a name="v2.1.7"></a>
 # Version 2.1.7 (3/26/2012)
 
 * Changed default css options to use more unique names:
@@ -564,6 +601,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
   * Modified the "stickHeaders" widget to now set the width of the content instead of the table cell. It seems to work better. Fix for [issue #37](https://github.com/Mottie/tablesorter/issues/37)
   * Fixed the "uitheme" widget code to update the sorting icon correctly.
 
+<a name="v2.1.6"></a>
 # Version 2.1.6 (3/22/2012)
 
 * Pager updates
@@ -576,21 +614,25 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
   * Removed top margin from IE so it will stick to the top of the browser window.
 * Removed `setTimeout` functions. More details on why they were removed are [described here](http://wowmotty.blogspot.com/2011/06/jquery-tablesorter-missing-docs.html?showComment=1331768792441#c2353159245237432035).
 
+<a name="v2.1.5"></a>
 # Version 2.1.5 (3/20/2012)
 
 * The `isoDate` parser should now allow sorting of empty cells at the bottom. Fix for [issue #38](https://github.com/Mottie/tablesorter/issues/38).
 
+<a name="v2.1.4"></a>
 # Version 2.1.4 (3/18/2012)
 
 * Modified widget scripts to not cause errors when older versions of jQuery are loaded.
 * Updated widget demos to include notes on minimum required jQuery verison.
 * Added `$.tablesorter.version` function which returns the current version number.
 
+<a name="v2.1.3.1"></a>
 # Version 2.1.3.1 (3/17/2012)
 
 * Merged in bug fixes contributed by [Rozwell](https://github.com/rozwell). Thanks!
 * Updated pager minified version, along with version numbers.
 
+<a name="v2.1.3"></a>
 # Version 2.1.3 (3/12/2012)
 
 * Added `usNumberFormat` option.
@@ -629,6 +671,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
      * Disable the pager so the pager counter won't show zero total rows.
      * Fix for issue dicussed within [issue #31](https://github.com/Mottie/tablesorter/issues/31#issuecomment-4390379).
 
+<a name="v2.1.2"></a>
 # Version 2.1.2 (3/11/2012)
 
 * Added `table` and `cellIndex` variables to the `textExtraction` function to allow using a more general function for text extraction.
@@ -636,6 +679,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
  * This was only an issue on table cells with no text.
  * Added a demo to the [demos wiki page](https://github.com/Mottie/tablesorter/wiki) whichs allows [dynamic sorting of checkboxes](http://jsfiddle.net/Mottie/vCTHw/18/).
 
+<a name="v2.1.1"></a>
 # Version 2.1.1 (3/8/2012)
 
 * Renamed `filter_fromStart` to `filter_startsWith`.
@@ -646,6 +690,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
   * Resolves [issue #30](https://github.com/Mottie/tablesorter/issues/29).
 * Updated pager plugin to better work with the sticky header widget.
 
+<a name="v2.1"></a>
 # Version 2.1 (3/7/2012)
 
 * Added `selectorRemove` option
@@ -758,6 +803,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
 
 * Updated all docs demos to use jQuery 1.7+.
 
+<a name="v2.0.31"></a>
 # Version 2.0.31 (2012-2-27)
 
 * Added `sortRestart` option:
@@ -773,23 +819,28 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
 * Updated `sortLocaleCompare` documentation since it was explained incorrectly.
 * Did some general code cleanup and some optimization.
 
+<a name="v2.0.30.1"></a>
 # Version 2.0.30.1 (2012-2-20)
 
 * Modified the "filter" widget to disable the input window instead of setting it with display none. Now the input is disabled and a "disabled" class is applied to allow for further styling.
 
+<a name="v2.0.30"></a>
 # Version 2.0.30 (2012-2-20)
 
 * Fixed the total mess I just made with the addWidget init functionality... I need a vacation :P
 
+<a name="v2.0.29"></a>
 # Version 2.0.29 (2012-2-20)
 
 * Fixed a problem with the addWidget init function which apparently was always being called, even if you didn't want it! Fix for [issue #28](https://github.com/Mottie/tablesorter/issues/28). Thanks to thezoggy for helping with troubleshooting!
 * Minor cleanup of sorting class names code.
 
+<a name="v2.0.28.1"></a>
 # Version 2.0.28.1 (2012-2-16)
 
 * Modified the plugin pager to ignore child rows. Fix for [issue #27](https://github.com/Mottie/tablesorter/issues/27).
 
+<a name="v2.0.28"></a>
 # Version 2.0.28 (2012-2-1)
 
 * Added a new function to widgets called "init" which is called upon initialization, before any of the widgets are applied.
@@ -814,6 +865,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
         });
         ```
 
+<a name="v2.0.27"></a>
 # Version 2.0.27 (2012-1-31)
 
 * Added `sortReset` option
@@ -824,6 +876,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
   * The widget does use the `JSON.stringify` function which is [not fully supported](http://caniuse.com/#search=json) (IE7), so if you plan to support it and use this widget, please include this [JSON library](https://github.com/douglascrockford/JSON-js).
 * Fixed pager page size not sticking. Fix for [issue #24](https://github.com/Mottie/tablesorter/issues/24).
 
+<a name="v2.0.26"></a>
 # Version 2.0.26 (2012-1-30)
 
 * Widgets should no longer be applied twice when an initial sort direction is added. Fix for [issue #21](https://github.com/Mottie/tablesorter/issues/21).
@@ -832,33 +885,40 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
   * Essentially to fix [this demo](http://mottie.github.com/tablesorter/docs/example-widget-ui-theme.html) which allows switching between all of the themes.
 * Modified the UI theme to now add a div that wraps all of the header cell content to allow positioning of the sort direction icon.
 
+<a name="v2.0.25.2"></a>
 # Version 2.0.25.2 (2012-1-27)
 
 * Changed Blue theme to vertically align arrows. Fix for [issue #12](https://github.com/Mottie/tablesorter/issues/12).
 * Fixed sticky header widget so varing width columns now update when the pager plugin changes pages. Thanks to locationRoura for reporting this issue.
 
+<a name="v2.0.25.1"></a>
 # Version 2.0.25.1 (2011-12-15)
 
 * Fixed disabled column style for the ui theme widget. Thanks to [bbbco](https://github.com/bbbco) for the fix in [issue #17](https://github.com/Mottie/tablesorter/issues/17).
 
+<a name="v2.0.25"></a>
 # Version 2.0.25 (2011-12-14)
 
 * The ui theme and sticky header widgets now work together and update the arrow direction. Fix for [issue #15](https://github.com/Mottie/tablesorter/issues/15).
 * Empty cells with only a tab or space will now sort at the bottom. Thanks to [pursual](https://github.com/pursual) for the fix for [issue #16](https://github.com/Mottie/tablesorter/issues/16).
 
+<a name="v2.0.24"></a>
 # Version 2.0.24 (2011-12-12)
 
 * Modified empty cell sorting to always sort at the bottom. Fix for [issue #14](https://github.com/Mottie/tablesorter/issues/14).
 * Updated the sticky header widget to line up properly with the UI theme. Fix for [issue #13](https://github.com/Mottie/tablesorter/issues/13).
 
+<a name="v2.0.23.5"></a>
 # Version 2.0.23.5 (2011-12-6)
 
 * Updated the sticky header widget again to not interfere with the filter widget. Fix for [issue #10](https://github.com/Mottie/tablesorter/issues/10).
 
+<a name="v2.0.23.4"></a>
 # Version 2.0.23.4 (2011-12-6)
 
 * Updated the sticky header widget to reposition the sticky header when scrolling left. Fix for [issue #9](https://github.com/Mottie/tablesorter/issues/9).
 
+<a name="v2.0.23.3"></a>
 # Version 2.0.23.3 (2011-11-7)
 
 * Updated the filter widget:
@@ -869,10 +929,12 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
 * Added a note to the filter demo bringing up [issue #6](https://github.com/Mottie/tablesorter/issues/6).
 * Miscellaneous updates to the documents.
 
+<a name="v2.0.23.2"></a>
 # Version 2.0.23.2 (2011-10-28)
 
 * Fixed pager size & total pages not being retained after destroying, then restoring the pager. Thanks to crush123 for reporting the problem!
 
+<a name="v2.0.23.1"></a>
 # Version 2.0.23.1 (2011-10-26)
 
 * Fixed the pager plugin to prevent errors when initialized on an empty table. Fix for [issue #5](https://github.com/Mottie/tablesorter/issues/5).
@@ -882,6 +944,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
   * [Demo page](http://mottie.github.com/tablesorter/docs/example-widget-resizable.html) added.
 * Reorganized the next demo links, located at the bottom of every demo page, to match the order on the main document page.
 
+<a name="v2.0.23"></a>
 # Version 2.0.23 (2011-10-18)
 
 * Changed the `dateFormat` option:
@@ -891,6 +954,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
  * Added a [demo page](http://mottie.github.com/tablesorter/docs/example-option-date-format.html).
 * The parser format function is now passed the cell content, table, cell node and cell index: `format(s, table, cell, cellIndex){}`.
 
+<a name="v2.0.22.1"></a>
 # Version 2.0.22.1 (2011-10-15)
 
 * Updated the stickyHeaders widget
@@ -902,6 +966,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
         widgets: ['zebra', 'uitheme', 'stickyHeaders']
         ```
 
+<a name="v2.0.22"></a>
 # Version 2.0.22 (2011-10-13)
 
 * Updated the pager plugin:
@@ -930,6 +995,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
   * General cleanup and added lots of comments in the plugin and demo page on what each pager option does.
 * Made one minor change to the tablesorter plugin to accomidate the pager plugin using the `removeRows` option.
 
+<a name="v2.0.21.1"></a>
 # Version 2.0.21.1 (2011-10-11)
 
 * Added "stickyHeader" widget to the "jquery.tablesorter.widgets.js" file.
@@ -939,6 +1005,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
   * Thanks to Chris Coyier and his post on [persistent headers](http://css-tricks.com/13465-persistent-headers/).
 * Added a compressed widget file named "jquery.tablesorter.widgets.min.js".
 
+<a name="v2.0.21"></a>
 # Version 2.0.21 (2011-09-22)
 
 * Added `sortBegin` event
@@ -948,10 +1015,12 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
   * When `true`, the default value, the pager plugin removes all non-active rows from the table. This greatly increases the sort speed of large tables.
   * When `false`, the pager plugin merely hides the non-active rows so they all continue to exist in the table. This should allow for better access to data within the table (i.e. submitting form elements)
 
+<a name="v2.0.20.1"></a>
 # Version 2.0.20.1 (2011-09-16)
 
 * Oops fixed currency sorting
 
+<a name="v2.0.20"></a>
 # Version 2.0.20 (2011-09-16)
 
 * Filter Widget
@@ -960,6 +1029,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
   * Updated the headers docs and the filter widget demo.
 * Updated the currency parser to use unicode characters to better work in different document formats.
 
+<a name="v2.0.19"></a>
 # Version 2.0.19 (2011-09-16)
 
 * Added code in attempt to clear the table headers between multiple tables - fix for [issue #2](https://github.com/Mottie/tablesorter/issues/2).
@@ -971,10 +1041,12 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
   * Added `widgetUitheme` option - used by the widget, but not included in the core. See the demo for a better example.
   * Example added to the [uitheme widget demo](http://mottie.github.com/tablesorter/docs/example-widget-columns.html).
 
+<a name="v2.0.18.1"></a>
 # Version 2.0.18.1 (2011-09-14)
 
 * Updated the "uitheme" widget with method to add zebra striping and hovered header classes.
 
+<a name="v2.0.18"></a>
 # Version 2.0.18 (2011-09-13)
 
 * Fixed a bug in the column widget, it would cause an error if no initial sort was set.
@@ -982,6 +1054,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
 * Updated pager widget to allow restoring the pager plugin & updated demo.
 * Added column filter widget. It is designed so that each column has an filter.
 
+<a name="v2.0.17"></a>
 # Version 2.0.17 (2011-09-11)
 
 * Added a jquery.tablesorter.widget.js file:
@@ -992,6 +1065,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
 * Added notes to the pager plugin demo page to better specify when a change was added.
 * The green theme header images have been modified to better work with variable width tables.
 
+<a name="v2.0.16"></a>
 # Version 2.0.16 (2011-09-08)
 
 * Added notes to demo pages to indicate if the original (version 2.0.5, at [tablesorter.com](http://tablesorter.com/docs/)) does have that option or method.
@@ -1000,10 +1074,12 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
   * Use this new method to add rows to a table with the pager plugin applied. Using the "update" method on a table with the pager plugin will remove all hidden rows from the cache.
 * Added a "destroy.pager" method to remove the pager from the table - pager demo updated.
 
+<a name="v2.0.15"></a>
 # Version 2.0.15 (2011-08-23)
 
 * Fixed a problem that caused a javascript error when a table header cell doesn't have a class name.
 
+<a name="v2.0.14"></a>
 # Version 2.0.14 (2011-08-22)
 
 * Reverted the changes made in 2.0.13 and added checks to prevent errors.
@@ -1011,10 +1087,12 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
 * Modified "Update" and "UpdateCell" methods to automatically resort the table using the existing sort.
 * Updated the [Initializing tablesorter on an empty table](http://mottie.github.com/tablesorter/docs/example-empty-table.html) demo and [Updating a table cell](http://mottie.github.com/tablesorter/docs/example-update-cell.html).
 
+<a name="v2.0.13"></a>
 # Version 2.0.13 (2011-08-19)
 
 * Fixed a problem where a javascript error would occur when initializing a multi sort on an empty table. Thanks again to Eugene Ivakhiv!
 
+<a name="v2.0.12"></a>
 # Version 2.0.12 (2011-08-19)
 
 * Updated the `textExtraction` functionality
@@ -1036,6 +1114,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
    * Thanks to Eugene Ivakhiv for reporting this issue to my attention in my blog.
 
 
+<a name="v2.0.11"></a>
 # Version 2.0.11 (2011-08-04)
 
 * Added the ability to set a column parser using a class name
@@ -1044,6 +1123,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
    * [Demo page](http://mottie.github.com/tablesorter/docs/example-parsers-class-name.html) included.
    * Custom parsers can also be used - see the updated [writing custom parsers demo](http://mottie.github.com/tablesorter/docs/example-parsers.html).
 
+<a name="v2.0.10"></a>
 # Version 2.0.10 (2011-07-31)
 
 * Modified the numeric sort with a new method to deal with non-numeric content:
@@ -1054,6 +1134,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
 * Changed UI theme widget code to use "ui-widget-header" instead of "ui-widget-default" to better match the themes.
 * Renamed changelog.markdown to changelog.txt to prevent downloading when clicking on the link
 
+<a name="v2.0.9"></a>
 # Version 2.0.9 (2011-07-27)
 
 * Added a jQuery UI theme and widget example. To apply the jQuery UI theme:
@@ -1077,6 +1158,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
       * If false (the default setting), the pager arrows class names will not change.
       * Please see the updated [pager demo](http://mottie.github.com/tablesorter/docs/example-pager.html) to see this working.
 
+<a name="v2.0.8"></a>
 # Version 2.0.8 (2011-07-21)
 
 * Fixed parsers for currency and digits to work with number values separated by commas. Thanks to Josh Renaud for the information!
@@ -1084,6 +1166,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
 * Made the sort order "desc" only trigger off of the first letter, so any word/abbreviation starting with "d" will set the descending sort order, all other letters will set the order to ascending (shhh, because I'm a bad speller :P)
 * Modified the "sortInitialOrder" option so it can also be set in the headers option.
 
+<a name="v2.0.7"></a>
 # Version 2.0.7 (2011-07-17)
 
 * Added "pagerChange" and "pagerComplete" events to the pager plugin which trigger on the table. See the [pager demo](http://mottie.github.com/tablesorter/docs/example-pager.html) for an example on how to bind to them.
@@ -1094,6 +1177,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
 * Fixed the minified version. Apparently sorting functions called by the eval were removed by the Google Closure Compiler. Resolved by using "Whitespace only" optimization.
 * Fixed syntax highlighting; updated Chili.
 
+<a name="v2.0.6"></a>
 # Version 2.0.6 (2011-06-22)
 
 * Forked original files and docs from [tablesorter.com](http://tablesorter.com) to GitHub.
@@ -1109,6 +1193,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
  * Although, this might just be extra markup with the advent of multiple background images and gradient backgrounds available in CSS3.
 * Reformatted the code to make jSLint "happier".
 
+<a name="v2.0.5b"></a>
 # Version 2.0.5b (?)
 
 * General
@@ -1118,10 +1203,12 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
  * Added "selectorHeaders" option to target the the header cells.
  * Changed multisort function
 
+<a name="v2.0.3"></a>
 # Version 2.0.3 (2008-03-17)
 
 * Bug fixes - Missing semicolon, broke the minified version.
 
+<a name="v2.0.2"></a>
 # Version 2.0.2 (2008-03-14)
 
 * General
@@ -1134,6 +1221,7 @@ Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesort
 * Bug fixes
  * Sort force (Thanks to David Lynch).
 
+<a name="v2.0.1"></a>
 # Version 2.0.1 (2007-09-17)
 
 * General
