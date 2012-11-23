@@ -11,6 +11,7 @@
 * Clicking on a header that spans several columns will now sort all columns within it. Modified in v2.3.
 * Nested tables are now completely independent from their parent table (v2.3).
 * Added a theme option in v2.4. This also included updating the uitheme widget to include both the jQuery UI theme and Bootstrap themes.
+* Fixed inconsistencies in using sort up and sort down (v 2.5).
 
 ### Functionality:
 * Added a basic alphanumeric sort in v2.0.6, then replaced with a natural sort algorithm in v2.2.2.
@@ -27,6 +28,7 @@
 * Table cell data parser can be delayed, useful for very large tables, until the initial sort. This speeds up initialization (v2.3).
 * The `sortList` option can be set using jQuery data (v2.3.1). Previously it was set only by the `sortList` option or table metadata.
 * A destroy method will now remove tablesorter functionality (v2.3.2).
+* Thanks to Nick Craver for removing the `eval()` function from multisorts thus improving performance of the sort across all browsers. (v2.5).
 
 ### Parser updates:
 * Fixed currency & digit parsers numerous times to better work with international formatting.
@@ -52,7 +54,7 @@
 * Added `{filteredRows}` and `{filteredPages}` parameters to the `output` option in v2.4.
 * Added `cssGoto` option which should point to a page select dropdown in v2.4.
 * Added `pagerInitialized` and `pageMoved` events in v2.4.4.
-* Added a sort variable to the ajax methods which can pass the current sort order to the server in v2.4.5.
+* Added a sort variable `{sortList:col}` to the ajax methods which can pass the current sort order to the server in v2.4.5.
 
 ## Changes by option
 
@@ -108,6 +110,7 @@
 * `update` - Update the stored tablesorter data and the table. Modified to automatically resort the table using the current sort (v2.0.14), unless false is passed as a parameter (v2.1.19).
 * `updateCell` - Update a table cell in the tablesorter data. Modified to automatically resort the table using the current sort (v2.0.14), unless false is passed as a parameter (v2.1.19).
 * `refreshWidgets` - A method which can refresh or reapply all currently selected widgets, and remove non-current widgets. Added in v2.4.
+* `sortReset` - An event that is triggered on the table to reset all sorts.
 
 ### Callbacks
 

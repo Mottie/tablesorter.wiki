@@ -1,6 +1,62 @@
 Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change) | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 
-Milestones: <a href="#v2.4">v2.4</a> | <a href="#v2.3">v2.3</a> | <a href="#v2.2">v2.2</a> | <a href="#v2.1">v2.1</a> | <a href="#v2.0.6">v2.0.6 (fork created)</a>
+Milestones: <a href="#v2.5">v2.5</a> | <a href="#v2.4">v2.4</a> | <a href="#v2.3">v2.3</a> | <a href="#v2.2">v2.2</a> | <a href="#v2.1">v2.1</a> | <a href="#v2.0.6">v2.0.6 (fork created)</a>
+
+<a name="v2.5"></a>
+# Version 2.5 (11/22/2012)
+
+* Improved multi-column sorting
+  * Huge thanks to [Nick Craver](https://github.com/NickCraver) for making multicolumn sorting no longer uses an `eval()` during the sort!
+  * This change improves performance of the sort across all browsers.
+  * It also allows use of numerous minifier scripts.
+  * See [pull request #177](https://github.com/Mottie/tablesorter/pull/177) for more details.
+* Fixed using `addRows` on an empty table, [issue #179](https://github.com/Mottie/tablesorter/issues/179).
+* Fixed inconsistencies in the usage of sort up (ascending) and sort down (descending) in the javascript and css.
+  * Updated the `cssAsc` default value to `tablesorter-headerAsc`.
+  * Updated the `cssDesc` default value to `tablesorter-headerDesc`.
+  * All css themes now include these new class names. References to older class names were not removed, but they will be removed in version 3.
+  * Renamed image files and switched data URIs to match these changes.
+  * This fixes [issue #173](https://github.com/Mottie/tablesorter/issues/173). Thanks [bitti](https://github.com/bitti)!
+* Updated all theme css files to use image data URIs instead of the images.
+  * The images are all still contained in the `css/images` directory.
+  * References to the image files have been commented out instead of removed.
+
+<a name="v2.4.8"></a>
+# Version 2.4.8 (11/15/2012)
+
+* Fixed a few issues:
+  * The pager plugin will no longer cause a javascript error when initialized on a table that doesn't have tablesorter applied.
+  * The sticky header widget will now add the cloned table with the sticky header AFTER the table, in case the table has an ID applied.
+  * See [issue #175](https://github.com/Mottie/tablesorter/issues/175) for more details.
+
+<a name="v2.4.7"></a>
+# Version 2.4.7 (11/14/2012)
+
+* Added `sortReset` method.
+  * This event can be triggered on the table and it will reset all sorts.
+  * Added a [demo](http://mottie.github.com/tablesorter/docs/example-method-sortreset.html).
+  * Fullfills enhancement request from [issue #](https://github.com/Mottie/tablesorter/issues/163).
+* Added a live LESS theme demo at [codepen.io](http://codepen.io/Mottie/pen/eqBbn).
+* Fixed QtWebkit browsers (includes Safari &amp; Arora) error when running jQuery v1.8+:
+  * The problem was with a selector which worked without any problems until jQuery v1.8+.
+  * Fixes [issue #132](https://github.com/Mottie/tablesorter/issues/132) &amp; [#174](https://github.com/Mottie/tablesorter/issues/174).
+* Fixed sticky header issues
+  * Sticky header bug when the sticky header contained a `sticky-false` row - see [issue #172](https://github.com/Mottie/tablesorter/issues/172).
+  * Javascript error fixed in IE8 - see [issue #](https://github.com/Mottie/tablesorter/issues/170).
+  * Sticky header breaking when first rows hidden - see [issue #168](https://github.com/Mottie/tablesorter/issues/168).
+
+<a name="v2.4.6"></a>
+# Version 2.4.6 (10/25/2012)
+
+* Filter widget select dropdowns will now trim extra spaces before adding them as an option. Fixes [issue #161](https://github.com/Mottie/tablesorter/issues/161).
+* Fixed pager addon page size selector. There is an order of priority:
+  * If an option has `selected="selected"` as an attribute, it will override the pager `size` option.
+  * Pager `size` option is no longer ignored even if no option in the page size select is selected.
+  * Fixes an problem brought up in [issue #122](https://github.com/Mottie/tablesorter/issues/122#issuecomment-9791538).
+* The pager plugin will now update when an `updateComplete` or `filterEnd` event is triggered on the table. 
+  * Added to make the pager plugin work with this [quicksearch](https://github.com/riklomas/quicksearch) plugin.
+  * To make them work together, filtered rows need to get a class name of `filtered` before triggering the updateComplete event.
+  * See [issue #160](https://github.com/Mottie/tablesorter/issues/160) for more details.
 
 <a name="v2.4.5"></a>
 # Version 2.4.5 (10/17/2012)
