@@ -24,6 +24,7 @@ Use these demos to try out the available options.
 * [Control the filter widget select externally](http://jsfiddle.net/Mottie/abkNM/11/)
 * [Filter widget - date range select](http://jsfiddle.net/Mottie/abkNM/12/)
 * [Filter widget - save filters on reload](http://jsfiddle.net/Mottie/abkNM/17/) - see [issue #146](https://github.com/Mottie/tablesorter/issues/146).
+* [Filter widget - filter toggle buttons](http://jsfiddle.net/abkNM/112/embedded/result/) - allows multiple filters.
 
 ### Misc
 * Block sort (set sorter false) on a variable number of columns by [setting header class name](http://stackoverflow.com/a/9592289/145346) or [setting the `headers` option](http://jsfiddle.net/Mottie/abkNM/13/).
