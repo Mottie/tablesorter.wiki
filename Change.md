@@ -1,5 +1,3 @@
-Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change) | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
-
 Milestones: <a href="#v2.5">v2.5</a> | <a href="#v2.4">v2.4</a> | <a href="#v2.3">v2.3</a> | <a href="#v2.2">v2.2</a> | <a href="#v2.1">v2.1</a> | <a href="#v2.0.6">v2.0.6 (fork created)</a>
 
 <a name="v2.5"></a>
@@ -1293,6 +1291,3 @@ Milestones: <a href="#v2.5">v2.5</a> | <a href="#v2.4">v2.4</a> | <a href="#v2.3
 * Speed improvements:
  * appendToTable, setting innerHTML to "" before appending new content to table body.
  * zebra widget. (Thanks to James Dempster).
-
-***
-Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change) | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)

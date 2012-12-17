@@ -1,5 +1,3 @@
-﻿Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change) | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
-
 ## Overall changes between v2.0.5 and the latest version (currently v2.4.5).
 
 #### Appearance:
@@ -166,6 +164,3 @@
 
 * `widgetZebra` - set the css class names applied to odd and even rows for zebra striping. Replaced by widgetOptions.zebra in v2.1, but is still backwards compatible.
 * `decimal` - option is v2.0.5 that was not used by anything. It might have been intended to be used by the `digit` parser.
-
-***
-Wiki: [[Home]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change) | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)

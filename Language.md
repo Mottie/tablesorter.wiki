@@ -1,5 +1,3 @@
-﻿Wiki: [[Home]] | [[Language]] | [Change Log](https://github.com/Mottie/tablesorter/wiki/Change) | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
-
 Languages: <a href="#polish">Polish</a>
 
 ## Language Character Equivalents
