@@ -1,0 +1,134 @@
+Milestones: <a href="#2.5">2.5</a> | <a href="#2.4">2.4</a> | <a href="#2.2">2.2</a> | <a href="#2.1">2.1</a> | <a href="#2.0">2.0.5+</a>
+
+# Pager Change Log
+
+## <a name="2.5">Version 2.5</a>
+
+### Version 2.5.2 (11/27/2012)
+
+* Fixed an issue with the pager making recursive ajax calls. Fixes [issue #182](https://github.com/Mottie/tablesorter/issues/182).
+
+## <a name="2.4">Version 2.4</a>
+
+### Version 2.4.8 (11/15/2012)
+
+* Fixed a few issues:
+  * The pager plugin will no longer cause a javascript error when initialized on a table that doesn't have tablesorter applied.
+  * The sticky header widget will now add the cloned table with the sticky header AFTER the table, in case the table has an ID applied.
+  * See [issue #175](https://github.com/Mottie/tablesorter/issues/175) for more details.
+* Fixed an issue with the `cssPageSize` and `cssGoto` not becoming disabled when multiple elements exist. Fixes [issue #157](https://github.com/Mottie/tablesorter/issues/157).
+
+### Version 2.4.6 (10/25/2012)
+
+* Filter widget select dropdowns will now trim extra spaces before adding them as an option. Fixes [issue #161](https://github.com/Mottie/tablesorter/issues/161).
+* Fixed pager addon page size selector. There is an order of priority:
+  * If an option has `selected="selected"` as an attribute, it will override the pager `size` option.
+  * Pager `size` option is no longer ignored even if no option in the page size select is selected.
+  * Fixes an problem brought up in [issue #122](https://github.com/Mottie/tablesorter/issues/122#issuecomment-9791538).
+* The pager plugin will now update when an `updateComplete` or `filterEnd` event is triggered on the table.
+  * Added to make the pager plugin work with this [quicksearch](https://github.com/riklomas/quicksearch) plugin.
+  * To make them work together, filtered rows need to get a class name of `filtered` before triggering the updateComplete event.
+  * See [issue #160](https://github.com/Mottie/tablesorter/issues/160) for more details.
+
+### Version 2.4.5 (10/17/2012)
+
+* Added an optional ajax url parameter to include the current sort per column:
+  * Add the `{sortList:col}` parameter, where `col` is the actual parameter added to the URL.
+  * So this parameter `{sortList:sort}` with a sortList value of `[[2,0],[3,0]]` becomes `&sort[2]=0&sort[3]=0` in the URL.
+  * Thanks to [trevorbernard](https://github.com/trevorbernard) for the enhancement request from [issue #155](https://github.com/Mottie/tablesorter/issues/155).
+* Fixed an issue with the `cssPageSize` and `cssGoto` not becoming disabled when multiple elements exist. Fixes [issue #157](https://github.com/Mottie/tablesorter/issues/157).
+
+### Version 2.4.4 (10/15/2012)
+
+* Updated pager plugin:
+  * Added `pagerInitialized` event which is triggered after the pager has completed initialization.
+  * Added `pageMoved` event which may fire before the `pagerComplete` event when ajax processing is involved, or after the `pagerComplete` on normal use. See [issue #153](https://github.com/Mottie/tablesorter/pull/153).
+
+### Version 2.4.2 (10/17/2012)
+
+* Ajax loaded tables will no longer hide pages other than the first. Fixes [issue #151](https://github.com/Mottie/tablesorter/issues/151).
+* Ajax header data now properly replaces the header text.
+* The error message row is now added with the class name from the `selectorRemove` option.
+
+### Version 2.4 (8/19/2012)
+
+* The pager plugin now plays nice with the filter widget. Fixes [issue #6](https://github.com/Mottie/tablesorter/issues/6).
+* Added `cssGoto` option which contains a jQuery selector pointing to a page select dropdown. Updated the pager demo with an example.
+* Updated pager addong to now work with the filter and advanced filter widgets.
+* Added `{filteredRows}` and `{filteredPages}` parameters to the `output` option. They contain the number of rows and pages that result from the filter widget search.
+
+## <a name="2.2">Version 2.2</a>
+
+### Version 2.2.1 (5/4/2012)
+
+* Widgets should now apply properly while the pager is active. Fix for [issue #60](https://github.com/Mottie/tablesorter/issues/60).
+
+## <a name="2.1">Version 2.1</a>
+
+### Version 2.1.20 (4/28/2012)
+
+* Optimized pager table rebuilding to also use document fragments, and by removing two extra calls that reapplied the current widgets.
+
+### Version 2.1.6 (3/22/2012)
+
+* Updated pager css. It wasn't targeting the pager block correctly.
+* Moved pager into the thead and/or tfoot in the [pager ajax demo](example-pager-ajax.html).
+* The pager plugin ajax method should now only target the header column text (not the pager) and first footer row when updating the header text.
+
+### Version 2.1.3.1 (3/17/2012)
+
+* [Rozwell](https://github.com/rozwell) contributed some [bug fixes](https://github.com/Mottie/tablesorter/pull/35) that occur when `cssPageSize` is not set. Thanks for sharing!
+
+### Version 2.1
+
+* Ajax:
+  * The pager plugin will now interact with a database via JSON. See [demo](example-pager-ajax.html) here.
+  * Added `ajaxUrl` option which contains the variables `{page}` and `{size}` which will be replaced by the plugin to obtain that data.
+
+    ```javascript
+    ajaxUrl : "http:/mydatabase.com?page={page}&size={size}"
+    ```
+
+  * Another option named `ajaxProcessing` was included to process the data before returning it to the pager plugin. Basically the JSON needs to contain the data to match the example below. An additional required variable is the total number of records or rows needs to be returned.
+
+    ```javascript
+    // process ajax so that the data object is returned along with the total number of rows
+    // example: { "data" : [{ "ID": 1, "Name": "Foo", "Last": "Bar" }], "total_rows" : 100 }
+    ajaxProcessing: function(ajax){
+      if (ajax && ajax.hasOwnProperty('data')) {
+        // return [ "data", "total_rows" ];
+        return [ ajax.data, ajax.total_rows ];
+      }
+    }
+    ```
+
+  * I tried to make the plugin interact with a database as flexible as possible, but I'm sure I haven't covered every situation. So any and all feedback is welcome!
+  * Also, much thanks to [kachar](https://github.com/kachar) for the [enhancement request](https://github.com/Mottie/tablesorter/issues/31) and willingness to help test it!
+* Removed `positionFixed` and `offset` options.
+* Added `fixedHeight` option which replaces the `positionFixed` and `offset` options.
+  * If true, it should maintain the height of the table, even when viewing fewer than the set number of records (go to the last page to see this in action).
+  * It works by adding an empty row to make up the differences in height.
+  * There were some **issues** of the height being incorrect when this option is true. The problems occurred if you add/remove rows + change pager size, or just destroy/enable the pager. I think I fixed it, but if you should find a problem, please [report the issue](https://github.com/Mottie/tablesorter/issues) and steps on how to duplicate it.
+* The pager `container` option will now accept class names. So you can add multiple container blocks to control the pager, just as this page now has two, one above and one below.
+* The pager now adds all of its options to the table configuration options within an object named "pager". Basically what this means is that instead of add all of the pager options to be mixed in with the tablesorter options, the pager options have been isolated and can be found by typing this into the browser console: `$('table')[0].config.pager`.
+
+## <a name="2.0">Version 2.0.5+</a>
+
+### Version 2.0.21.2
+
+* Added `"disable.pager"` and `"enable.pager"` methods added to make it easier to add or delete rows from the table.
+
+### Version 2.0.16
+
+* Reduced the number of rows in the demo from 1022 to 50, so you don't have to scroll forever (when the pager is destroyed) to see the code below the table.
+* Added `"destroy.pager"` method will reveal the entire table, remove the pager functionality, and hide the actual pager.
+* Added a new `addRows` method to allow adding new rows while the pager is applied to a table. Using `"update"` would remove all non-visible rows.
+
+### Version 2.0.9
+
+* Added `cssDisabled` and `pagerArrows` options which controls the look of the pager and arrows when the pager is on the first or last page.
+* Updated pager functions, removed "separator" option, and added output string formatting (e.g. "1 to 10 (50)").
+
+### Version 2.0.7
+
+* Added `"pagerChange"` and `"pagerComplete"` events in version 2.0.7.
