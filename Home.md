@@ -12,7 +12,7 @@ Use these demos to try out the available options.
 * [Dynamic checkbox sorting](http://jsfiddle.net/Mottie/abkNM/78/).
 * [Dynamic input value sorting](http://jsfiddle.net/Mottie/abkNM/4/).
 * [Title parser](http://jsfiddle.net/Mottie/abkNM/5/) - Ignore "The", "A" and "An" in book and movie titles.
-* Sort feet/inches &amp; fractions - [basic demo](http://jsfiddle.net/Mottie/abkNM/6/) &amp; [full demo](http://jsfiddle.net/Mottie/abkNM/7/) - these demos were made to answer this [StackOverflow question](http://stackoverflow.com/questions/9451777/jquery-tablesorter-parser-for-height-and-fractions).
+* Sort feet/inches &amp; fractions - [basic demo](http://jsfiddle.net/Mottie/abkNM/6/) &amp; [full demo](http://jsfiddle.net/Mottie/abkNM/154/) - these demos were made to answer this [StackOverflow question](http://stackoverflow.com/questions/9451777/jquery-tablesorter-parser-for-height-and-fractions).
 * [php number format sort](http://jsfiddle.net/Mottie/abkNM/8/) (updated 6/2/2012) - currency symbol follows the value (thanks to [locationRoura](http://wowmotty.blogspot.com/2011/06/jquery-tablesorter-missing-docs.html#bc_0_34B))
 * [Parse two digit years](http://jsfiddle.net/Mottie/abkNM/25/) (using "ddmmyy" format)
 
