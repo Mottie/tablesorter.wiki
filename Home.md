@@ -10,6 +10,7 @@ Use these demos to try out the available options.
 
 ### Parsers
 * [Dynamic checkbox sorting](http://jsfiddle.net/Mottie/abkNM/163/) - Updated 12/25/2012.
+* [Dynamic checkbox sorting w/pager plugin](http://jsfiddle.net/Mottie/abkNM/165/).
 * [Dynamic input value sorting](http://jsfiddle.net/Mottie/abkNM/4/).
 * [Title parser](http://jsfiddle.net/Mottie/abkNM/5/) - Ignore "The", "A" and "An" in book and movie titles.
 * Sort feet/inches &amp; fractions - [basic demo](http://jsfiddle.net/Mottie/abkNM/6/) &amp; [full demo](http://jsfiddle.net/Mottie/abkNM/154/) - these demos were made to answer this [StackOverflow question](http://stackoverflow.com/questions/9451777/jquery-tablesorter-parser-for-height-and-fractions).
