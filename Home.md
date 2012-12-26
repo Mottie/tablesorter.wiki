@@ -9,10 +9,11 @@ Use these demos to try out the available options.
 ## More demos
 
 ### Parsers
-* [Dynamic checkbox sorting](http://jsfiddle.net/Mottie/abkNM/78/).
+* [Dynamic checkbox sorting](http://jsfiddle.net/Mottie/abkNM/163/) - Updated 12/25/2012.
+* [Dynamic checkbox sorting w/pager plugin](http://jsfiddle.net/Mottie/abkNM/165/).
 * [Dynamic input value sorting](http://jsfiddle.net/Mottie/abkNM/4/).
 * [Title parser](http://jsfiddle.net/Mottie/abkNM/5/) - Ignore "The", "A" and "An" in book and movie titles.
-* Sort feet/inches &amp; fractions - [basic demo](http://jsfiddle.net/Mottie/abkNM/6/) &amp; [full demo](http://jsfiddle.net/Mottie/abkNM/7/) - these demos were made to answer this [StackOverflow question](http://stackoverflow.com/questions/9451777/jquery-tablesorter-parser-for-height-and-fractions).
+* Sort feet/inches &amp; fractions - [basic demo](http://jsfiddle.net/Mottie/abkNM/6/) &amp; [full demo](http://jsfiddle.net/Mottie/abkNM/154/) - these demos were made to answer this [StackOverflow question](http://stackoverflow.com/questions/9451777/jquery-tablesorter-parser-for-height-and-fractions).
 * [php number format sort](http://jsfiddle.net/Mottie/abkNM/8/) (updated 6/2/2012) - currency symbol follows the value (thanks to [locationRoura](http://wowmotty.blogspot.com/2011/06/jquery-tablesorter-missing-docs.html#bc_0_34B))
 * [Parse two digit years](http://jsfiddle.net/Mottie/abkNM/25/) (using "ddmmyy" format)
 
@@ -24,9 +25,12 @@ Use these demos to try out the available options.
 * [Filter widget - save filters on reload](http://jsfiddle.net/Mottie/abkNM/17/) - see [issue #146](https://github.com/Mottie/tablesorter/issues/146).
 * [Filter widget - filter toggle buttons](http://jsfiddle.net/abkNM/112/embedded/result/) - allows multiple filters.
 
+### Sorting
+* Block sort (set sorter false) on a variable number of columns by [setting header class name](http://stackoverflow.com/a/9592289/145346) or [setting the `headers` option](http://jsfiddle.net/Mottie/abkNM/13/); see [issue #205](https://github.com/Mottie/tablesorter/issues/205).
+* [External links that toggle sort direction](http://jsfiddle.net/Mottie/abkNM/109/)
+* [Sort table using a dropdown list](http://jsfiddle.net/Mottie/abkNM/166/) - from [this StackOverflow](http://stackoverflow.com/a/9440400/145346) question; but updated to allow toggling of the sort.
+
 ### Misc
-* Block sort (set sorter false) on a variable number of columns by [setting header class name](http://stackoverflow.com/a/9592289/145346) or [setting the `headers` option](http://jsfiddle.net/Mottie/abkNM/13/).
 * [A basic demo](http://jsfiddle.net/Mottie/vCTHw/417/) that totals up columns and rows - it utilizes multiple tbodies in the table
 * [Handling rowspans](http://jsfiddle.net/Mottie/abkNM/14/) in the data area of the table by replacing them with single cells
 * Dealing with [anchors inside of a table with stickyHeaders](http://jsfiddle.net/Mottie/abkNM/15/) (Updated for version 2.4).
-* [External links that toggle sort direction](http://jsfiddle.net/Mottie/abkNM/109/)
