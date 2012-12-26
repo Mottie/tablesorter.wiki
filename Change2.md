@@ -1,6 +1,35 @@
-Milestones: <a href="#2.5">2.5</a> | <a href="#2.4">2.4</a> | <a href="#2.2">2.2</a> | <a href="#2.1">2.1</a> | <a href="#2.0">2.0.5+</a>
+Milestones: <a href="#2.7">2.7</a> | <a href="#2.6">2.6</a> | <a href="#2.5">2.5</a> | <a href="#2.4">2.4</a> | <a href="#2.2">2.2</a> | <a href="#2.1">2.1</a> | <a href="#2.0">2.0.5+</a>
 
 # Pager Change Log
+
+## <a name="2.7">Version 2.7</a>
+
+#### Version 2.7 (12/26/2012)
+
+* Fixed an issue with the pager resetting to the first page after every sort.
+
+## <a name="2.6">Version 2.6</a>
+
+#### Version 2.6.2 (12/20/2012)
+
+* Fixed pager ajax. It no longer load the initial page twice. Fixes [issue #202](https://github.com/Mottie/tablesorter/issues/202).
+
+#### Version 2.6.1 (12/19/2012)
+
+* Updated the pager
+  * Added an event named `pagerBeforeInitialized` which is triggered after all of the controls have been set up, but before rendering of the table or ajax data is obtained.
+  * Cleaned up pager code.
+* Fixed pager size result incorrect with nested tables. Fixes [issue #196](https://github.com/Mottie/tablesorter/issues/196).
+
+#### Version 2.6 (12/18/2012)
+
+* Improved pager AJAX support:
+  * Added `serverSideSorting` option (default is `false`) to the plugin core which when `true` will disable client-side sorting.
+  * Added `filter_serversideFiltering` filter widget option (default is `false`) which when `true` will disable client-side filter widget processing.
+  * Added a `filterList` (`{filterList:fcol}`) ajax parameter to the pager's `ajaxUrl` option.
+  * Added `cssErrorRow` option to the pager options, allowing you to style the ajax error row which only appears with ajax errors.
+  * This update also fixes an issue with page size changing. See [issue #198](https://github.com/Mottie/tablesorter/issues/198).
+  * Thanks to [dhamma](https://github.com/dhamma) for [this enhancement](https://github.com/Mottie/tablesorter/pull/183)!
 
 ## <a name="2.5">Version 2.5</a>
 

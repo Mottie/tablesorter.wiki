@@ -1,4 +1,4 @@
-## Overall changes between v2.0.5 and the latest version (currently v2.4.5).
+## Overall changes between v2.0.5 and the latest version (currently v2.7).
 
 #### Appearance:
 * Updated documents to include more detailed instructions, more examples and include missing documentation from v2.0.5.
@@ -9,7 +9,9 @@
 * Clicking on a header that spans several columns will now sort all columns within it. Modified in v2.3.
 * Nested tables are now completely independent from their parent table (v2.3).
 * Added a theme option in v2.4. This also included updating the uitheme widget to include both the jQuery UI theme and Bootstrap themes.
+* Sorted columns classes will also be applied to the tfoot by the columns widget (v2.4).
 * Fixed inconsistencies in using sort up and sort down (v 2.5).
+* Added `headerTemplate` and `onRenderTemplate` options allowing to fully customize the header content in v2.7.
 
 ### Functionality:
 * Added a basic alphanumeric sort in v2.0.6, then replaced with a natural sort algorithm in v2.2.2.
@@ -27,12 +29,14 @@
 * The `sortList` option can be set using jQuery data (v2.3.1). Previously it was set only by the `sortList` option or table metadata.
 * A destroy method will now remove tablesorter functionality (v2.3.2).
 * Thanks to Nick Craver for removing the `eval()` function from multisorts thus improving performance of the sort across all browsers. (v2.5).
+* Added `sortReset` method in v2.4.7 & added `sortResetKey` option in v2.6.
 
 ### Parser updates:
 * Fixed currency & digit parsers numerous times to better work with international formatting.
 * Modified `shortDate` parser to use the `dateFormat` option to allow setting m-d-y, d-m-y or y-m-d formats in v2.0.23. The cell data can also include the time (modified in v2.1.14).
 * Modified various parsers to better work with empty cells and text within a numerical column (v2.1.5).
 * Access to parsers was made public (available via the API) in v2.4.
+* Modified various parsers when adding unit testing in v2.6.
 
 ### Widget updates:
 * Added `init` function which is called when tablesorter has almost completed initialization, but before initial sort (if any) in v2.0.28. Not commonly used by the included widgets to keep them backwards compatible with the original v2.0.5.
@@ -53,6 +57,7 @@
 * Added `cssGoto` option which should point to a page select dropdown in v2.4.
 * Added `pagerInitialized` and `pageMoved` events in v2.4.4.
 * Added a sort variable `{sortList:col}` to the ajax methods which can pass the current sort order to the server in v2.4.5.
+* Added a filter varibale `{filter:fcol}` to the ajax methods to pass the current filter to the server in v2.6.
 
 ## Changes by option
 
@@ -65,12 +70,14 @@
 * Updated `widthFixed` option to use percentage widths instead of fixed pixel widths (v2.4).
 * Added an `<i>` element (copied from Twitter Bootstrap) to the header when the new `cssIcon` option was not an empty string (v2.4).
 * Added a `cssProcessing` option which when true would show an icon within the header to indicate when a sort or filter search was processing (v2.4).
+* Added `headerTemplate` and `onRenderTemplate` options allowing to fully customize the header content in v2.7.
 
 ### Functionality
 
 * `dateFormat` - changed to accept "mmddyyyy", "ddmmyyy" or "yyyymmdd". Modified in v2.0.23.
 * `usNumberFormat` - set to false for German "1.234.567,89" or French "1 234 567,89". Added in v2.1.3.
 * `delayInit` - if false, the parsed table contents will not update until the first sort. Added in v2.3.
+* `serverSideSorting` - if true, server-side sorting should be performed because client-side sorting will be disabled, but the ui and events will still be used. Added in v2.6.
 
 ### Sort Options
 
@@ -82,6 +89,7 @@
 
 * `ignoreCase` - ignore case while sorting. Added in v2.2.
 * `sortReset` - a third click on the header will reset column to default - unsorted. Added in v2.0.27, improved in v2.1.1.
+* `sortResetKey` - allow setting a mod key to reset the sort. Default is the ctrl key. Added in v2.6.
 * `sortRestart` - restart a sort to "sortInitialOrder" when clicking on previously unsorted columns. Added in v2.0.31, improved in v2.1.1.
 * `emptyTo` - sort empty cell to bottom, top, none, zero. Added as `emptyToBottom` in v2.1.11, then renamed in v2.1.16 and improved in v2.3 (can be set by jQuery data, metadata, headers option or class name).
 * `stringTo` - sort strings in numerical column as max, min, top, bottom, zero. Added in v2.1.16 and improved in v2.3 (can be set by jQuery data, metadata, headers option or class name).
@@ -108,7 +116,7 @@
 * `update` - Update the stored tablesorter data and the table. Modified to automatically resort the table using the current sort (v2.0.14), unless false is passed as a parameter (v2.1.19).
 * `updateCell` - Update a table cell in the tablesorter data. Modified to automatically resort the table using the current sort (v2.0.14), unless false is passed as a parameter (v2.1.19).
 * `refreshWidgets` - A method which can refresh or reapply all currently selected widgets, and remove non-current widgets. Added in v2.4.
-* `sortReset` - An event that is triggered on the table to reset all sorts.
+* `sortReset` - An event that is triggered on the table to reset all sorts. Added in v2.4.7.
 
 ### Callbacks
 
