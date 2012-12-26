@@ -1,14 +1,14 @@
-Milestones: <a href="#2.7">2.7</a> | <a href="#2.6">2.6</a> | <a href="#2.5">2.5</a> | <a href="#2.4">2.4</a> | <a href="#2.2">2.2</a> | <a href="#2.1">2.1</a> | <a href="#2.0">2.0.5+</a>
+Milestones: <a href="#v2.7">2.7</a> | <a href="#v2.6">2.6</a> | <a href="#v2.5">2.5</a> | <a href="#v2.4">2.4</a> | <a href="#v2.2">2.2</a> | <a href="#v2.1">2.1</a> | <a href="#v2.0">2.0.5+</a>
 
 # Pager Change Log
 
-## <a name="2.7">Version 2.7</a>
+## <a name="v2.7">Version 2.7</a>
 
 #### Version 2.7 (12/26/2012)
 
 * Fixed an issue with the pager resetting to the first page after every sort.
 
-## <a name="2.6">Version 2.6</a>
+## <a name="v2.6">Version 2.6</a>
 
 #### Version 2.6.2 (12/20/2012)
 
@@ -31,13 +31,13 @@ Milestones: <a href="#2.7">2.7</a> | <a href="#2.6">2.6</a> | <a href="#2.5">2.5
   * This update also fixes an issue with page size changing. See [issue #198](https://github.com/Mottie/tablesorter/issues/198).
   * Thanks to [dhamma](https://github.com/dhamma) for [this enhancement](https://github.com/Mottie/tablesorter/pull/183)!
 
-## <a name="2.5">Version 2.5</a>
+## <a name="v2.5">Version 2.5</a>
 
 ### Version 2.5.2 (11/27/2012)
 
 * Fixed an issue with the pager making recursive ajax calls. Fixes [issue #182](https://github.com/Mottie/tablesorter/issues/182).
 
-## <a name="2.4">Version 2.4</a>
+## <a name="v2.4">Version 2.4</a>
 
 ### Version 2.4.8 (11/15/2012)
 
@@ -86,13 +86,13 @@ Milestones: <a href="#2.7">2.7</a> | <a href="#2.6">2.6</a> | <a href="#2.5">2.5
 * Updated pager addong to now work with the filter and advanced filter widgets.
 * Added `{filteredRows}` and `{filteredPages}` parameters to the `output` option. They contain the number of rows and pages that result from the filter widget search.
 
-## <a name="2.2">Version 2.2</a>
+## <a name="v2.2">Version 2.2</a>
 
 ### Version 2.2.1 (5/4/2012)
 
 * Widgets should now apply properly while the pager is active. Fix for [issue #60](https://github.com/Mottie/tablesorter/issues/60).
 
-## <a name="2.1">Version 2.1</a>
+## <a name="v2.1">Version 2.1</a>
 
 ### Version 2.1.20 (4/28/2012)
 
@@ -141,7 +141,7 @@ Milestones: <a href="#2.7">2.7</a> | <a href="#2.6">2.6</a> | <a href="#2.5">2.5
 * The pager `container` option will now accept class names. So you can add multiple container blocks to control the pager, just as this page now has two, one above and one below.
 * The pager now adds all of its options to the table configuration options within an object named "pager". Basically what this means is that instead of add all of the pager options to be mixed in with the tablesorter options, the pager options have been isolated and can be found by typing this into the browser console: `$('table')[0].config.pager`.
 
-## <a name="2.0">Version 2.0.5+</a>
+## <a name="v2.0">Version 2.0.5+</a>
 
 ### Version 2.0.21.2
 

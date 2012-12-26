@@ -1,6 +1,6 @@
-Milestones: <a href="#2.7">2.7</a> | <a href="#v2.6">v2.6</a> | <a href="#v2.5">v2.5</a> | <a href="#v2.4">v2.4</a> | <a href="#v2.3">v2.3</a> | <a href="#v2.2">v2.2</a> | <a href="#v2.1">v2.1</a> | <a href="#v2.0.6">v2.0.6 (fork created)</a>
+Milestones: <a href="#v2.7">v2.7</a> | <a href="#v2.6">v2.6</a> | <a href="#v2.5">v2.5</a> | <a href="#v2.4">v2.4</a> | <a href="#v2.3">v2.3</a> | <a href="#v2.2">v2.2</a> | <a href="#v2.1">v2.1</a> | <a href="#v2.0.6">v2.0.6 (fork created)</a>
 
-## <a name="2.7">Version 2.7</a>
+## <a name="v2.7">Version 2.7</a>
 
 #### Version 2.7 (12/26/2012)
 
@@ -25,7 +25,7 @@ Milestones: <a href="#2.7">2.7</a> | <a href="#v2.6">v2.6</a> | <a href="#v2.5">
 * Fixed an issue with the pager resetting to the first page after every sort.
 * Fixed javascript errors popping up when initializing the plugin on an empty table. Fixes [issue #206](https://github.com/Mottie/tablesorter/issues/206).
 
-## <a name="2.6">Version 2.6</a>
+## <a name="v2.6">Version 2.6</a>
 
 #### Version 2.6.2 (12/20/2012)
 
