@@ -1,7 +1,24 @@
-Milestones: <a href="#v2.7">v2.7</a> | <a href="#v2.6">v2.6</a> | <a href="#v2.5">v2.5</a> | <a href="#v2.4">v2.4</a> | <a href="#v2.3">v2.3</a> | <a href="#v2.2">v2.2</a> | <a href="#v2.1">v2.1</a> | <a href="#v2.0.6">v2.0.6 (fork created)</a>
+Milestones: <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.3">2.3</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0.6">2.0.6+ (fork created)</a> | <a href="#m2.0.5">2.0.5 (original)</a>
 
-## <a name="v2.7">Version 2.7</a>
+## <a name="m2.7">Version 2.7</a>
 
+<a name="v2.7.1"></a>
+#### Version 2.7.1 (1/4/2013)
+
+* Added two internal parameters to always make sure we're targeting the correct elements.
+ * Added `table.config.$table` which is a jQuery object of the table.
+ * Added `table.config.$tbodies` which is a jQuery object of sortable tbodies; the ones without the class name in the `cssInfoBlock` option.
+* Fixed removal methods:
+ * Tablesorter destroy will now properly restore the header and remove all bindings.
+ * Widgets should now again be removed properly.
+ * Updated the storage utility to allow setting a property to an empty string, previously it was just ignored.
+* Fixed pager issues:
+ * Pager status will now update properly while filtering rows.
+ * Pager status will also update properly after sorting filtered rows.
+ * The above issues were fixes for [issue #207](https://github.com/Mottie/tablesorter/issues/207).
+ * Fixed the pager's `fixedHeight` option to again properly pad the table to maintain the height.
+
+<a name="v2.7"></a>
 #### Version 2.7 (12/26/2012)
 
 * Added `headerTemplate` option:
@@ -25,8 +42,9 @@ Milestones: <a href="#v2.7">v2.7</a> | <a href="#v2.6">v2.6</a> | <a href="#v2.5
 * Fixed an issue with the pager resetting to the first page after every sort.
 * Fixed javascript errors popping up when initializing the plugin on an empty table. Fixes [issue #206](https://github.com/Mottie/tablesorter/issues/206).
 
-## <a name="v2.6">Version 2.6</a>
+## <a name="m2.6">Version 2.6</a>
 
+<a name="v2.6.2"></a>
 #### Version 2.6.2 (12/20/2012)
 
 * Fixed sort breaking when `tfoot` contained a table. Fixes problem mentioned in [issue #196](https://github.com/Mottie/tablesorter/issues/196).
@@ -34,6 +52,7 @@ Milestones: <a href="#v2.7">v2.7</a> | <a href="#v2.6">v2.6</a> | <a href="#v2.5
 * Fixed the reformatted minified widget file. Fixes [issue #201](https://github.com/Mottie/tablesorter/issues/201).
 * Fixed pager ajax. It no longer load the initial page twice. Fixes [issue #202](https://github.com/Mottie/tablesorter/issues/202).
 
+<a name="v2.6.1"></a>
 #### Version 2.6.1 (12/19/2012)
 
 * Updated the pager
@@ -58,6 +77,7 @@ Milestones: <a href="#v2.7">v2.7</a> | <a href="#v2.6">v2.6</a> | <a href="#v2.5
 * Fixed parser javascript error when clearing tr's from table. Fixes [issue #199](https://github.com/Mottie/tablesorter/issues/199).
 * Fixed themes so that the `sorter-false` class now restores the header padding. Mentioned in [issue #](188).
 
+<a name="v2.6"></a>
 #### Version 2.6 (12/18/2012)
 
 * Added `sortResetKey`:
@@ -81,6 +101,8 @@ Milestones: <a href="#v2.7">v2.7</a> | <a href="#v2.6">v2.6</a> | <a href="#v2.5
   * This allows styling of the footer in the bootstrap and jQuery UI themes.
   * Used by the `uitheme` widget.
 
+## <a name="m2.5">Version 2.5</a>
+
 <a name="v2.5"></a>
 # Version 2.5 (11/22/2012)
 
@@ -99,6 +121,8 @@ Milestones: <a href="#v2.7">v2.7</a> | <a href="#v2.6">v2.6</a> | <a href="#v2.5
 * Updated all theme css files to use image data URIs instead of the images.
   * The images are all still contained in the `css/images` directory.
   * References to the image files have been commented out instead of removed.
+
+## <a name="m2.4">Version 2.4</a>
 
 <a name="v2.4.8"></a>
 # Version 2.4.8 (11/15/2012)
@@ -369,6 +393,8 @@ Milestones: <a href="#v2.7">v2.7</a> | <a href="#v2.6">v2.6</a> | <a href="#v2.5
 
 * Updated the `jquery.metadata.js` file to the latest version and modified the code to better work with JSHint.
 
+## <a name="m2.3">Version 2.3</a>
+
 <a name="v2.3.11"></a>
 # Version 2.3.11 (7/12/2012)
 
@@ -548,6 +574,8 @@ Milestones: <a href="#v2.7">v2.7</a> | <a href="#v2.6">v2.6</a> | <a href="#v2.5
 * Reordered parsers to detect other numeric parsers before the general one. Fix for [issue #64](https://github.com/Mottie/tablesorter/issues/64).
 * Completed minor document corrections, general code cleanup, optimization and removal of a global variable.
 
+## <a name="m2.2">Version 2.2</a>
+
 <a name="v2.2.2"></a>
 # Version 2.2.2 (5/4/2012)
 
@@ -596,6 +624,8 @@ Milestones: <a href="#v2.7">v2.7</a> | <a href="#v2.6">v2.6</a> | <a href="#v2.5
        }
      });
      ```
+
+## <a name="m2.1">Version 2.1</a>
 
 <a name="v2.1.20"></a>
 # Version 2.1.20 (4/28/2012)
@@ -937,6 +967,8 @@ Milestones: <a href="#v2.7">v2.7</a> | <a href="#v2.6">v2.6</a> | <a href="#v2.5
  * Previous saved data is not compatible with the changes made and will be ignored.
 
 * Updated all docs demos to use jQuery 1.7+.
+
+## <a name="m2.0.6">Version 2.0.6+ (fork)</a>
 
 <a name="v2.0.31"></a>
 # Version 2.0.31 (2012-2-27)
@@ -1327,6 +1359,8 @@ Milestones: <a href="#v2.7">v2.7</a> | <a href="#v2.6">v2.6</a> | <a href="#v2.5
  * This allows applying the direction icon to the span instead of the entire cell.
  * Although, this might just be extra markup with the advent of multiple background images and gradient backgrounds available in CSS3.
 * Reformatted the code to make jSLint "happier".
+
+## <a name="m2.0.5">Version 2.0.5 (original)</a>
 
 <a name="v2.0.5b"></a>
 # Version 2.0.5b (?)
