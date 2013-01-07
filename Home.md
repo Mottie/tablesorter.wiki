@@ -19,17 +19,17 @@ Use these demos to try out the available options.
 
 ### Widgets
 * [Automatic Row numbering](http://jsfiddle.net/Mottie/abkNM/9/)
-* [Add a spacer after groups of same content](http://jsfiddle.net/Mottie/abkNM/10/) (updated 6/2/2012) - See [StackOverflow](http://stackoverflow.com/questions/9251256/jquery-tablesorter-possible-to-group-sorted-rows/9355781#9355781).
+* [Add a spacer after groups of same content](http://jsfiddle.net/Mottie/abkNM/10/) (updated 6/2/2012); see [StackOverflow](http://stackoverflow.com/questions/9251256/jquery-tablesorter-possible-to-group-sorted-rows/9355781#9355781).
 * [Control the filter widget select externally](http://jsfiddle.net/Mottie/abkNM/11/)
 * [Filter widget - date range select](http://jsfiddle.net/Mottie/abkNM/12/)
-* [Filter widget - save filters on reload](http://jsfiddle.net/Mottie/abkNM/17/) - see [issue #146](https://github.com/Mottie/tablesorter/issues/146).
+* [Filter widget - save filters on reload](http://jsfiddle.net/Mottie/abkNM/17/); see [issue #146](https://github.com/Mottie/tablesorter/issues/146).
 * [Filter widget - filter toggle buttons](http://jsfiddle.net/abkNM/112/embedded/result/) - allows multiple filters.
 
 ### Sorting
 * Block sort (set sorter false) on a variable number of columns by [setting header class name](http://stackoverflow.com/a/9592289/145346) or [setting the `headers` option](http://jsfiddle.net/Mottie/abkNM/13/); see [issue #205](https://github.com/Mottie/tablesorter/issues/205).
 * [External links that toggle sort direction](http://jsfiddle.net/Mottie/abkNM/109/)
 * [Sort table using a dropdown list](http://jsfiddle.net/Mottie/abkNM/166/) - from [this StackOverflow](http://stackoverflow.com/a/9440400/145346) question; but updated to allow toggling of the sort.
-* [Disable sorting when less than a minimum number of rows are present](http://jsfiddle.net/Mottie/abkNM/179/) and [remove ALL styling](http://jsfiddle.net/Mottie/abkNM/180/).
+* [Disable sorting when less than a minimum number of rows are present](http://jsfiddle.net/Mottie/abkNM/179/) and [remove ALL styling](http://jsfiddle.net/Mottie/abkNM/180/); see [issue #209](https://github.com/Mottie/tablesorter/issues/209).
 
 ### Misc
 * [A basic demo](http://jsfiddle.net/Mottie/vCTHw/417/) that totals up columns and rows - it utilizes multiple tbodies in the table
