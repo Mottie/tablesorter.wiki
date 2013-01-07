@@ -29,6 +29,7 @@ Use these demos to try out the available options.
 * Block sort (set sorter false) on a variable number of columns by [setting header class name](http://stackoverflow.com/a/9592289/145346) or [setting the `headers` option](http://jsfiddle.net/Mottie/abkNM/13/); see [issue #205](https://github.com/Mottie/tablesorter/issues/205).
 * [External links that toggle sort direction](http://jsfiddle.net/Mottie/abkNM/109/)
 * [Sort table using a dropdown list](http://jsfiddle.net/Mottie/abkNM/166/) - from [this StackOverflow](http://stackoverflow.com/a/9440400/145346) question; but updated to allow toggling of the sort.
+* [Disable sorting when less than a minimum number of rows are present](http://jsfiddle.net/Mottie/abkNM/179/) and [remove ALL styling](http://jsfiddle.net/Mottie/abkNM/180/).
 
 ### Misc
 * [A basic demo](http://jsfiddle.net/Mottie/vCTHw/417/) that totals up columns and rows - it utilizes multiple tbodies in the table
