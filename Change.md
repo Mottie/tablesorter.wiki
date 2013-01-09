@@ -2,6 +2,20 @@ Milestones: <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">
 
 ## <a name="m2.7">Version 2.7</a>
 
+<a name="v2.7.2"></a>
+#### Version 2.7.2 (1/8/2013)
+
+* Updated filter widget to update the filter-select when an update event is triggered. See [this StackOverflow question](http://stackoverflow.com/q/14223044/145346).
+* Replaced `background-image: url();` with `background-image: none;` in all applicable theme files.
+
+<a name="v2.7.1b"></a>
+#### Version 2.7.1b (1/7/2013)
+
+* Updated bootstrap demo
+ * It now properly removes the "table-striped" class when the zebra widget is enabled.
+ * The demo now uses the [`refreshWidgets` method](http://mottie.github.com/tablesorter/docs/index.html#refreshwidgets) (added in v2.4) to completely remove the zebra widget.
+ * Thanks to [potsky](https://github.com/Mottie/tablesorter/issues/111#issuecomment-11951369) for notifying me of this problem!
+
 <a name="v2.7.1"></a>
 #### Version 2.7.1 (1/4/2013)
 
