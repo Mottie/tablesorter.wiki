@@ -5,7 +5,7 @@ Milestones: <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">
 #### Version 2.7.3 (1/10/2013)
 
 <a name="v2.7.3"></a>
-* Fixed a serious bug in the filter widget that was breaking the widget completely if `filter_functions` was not defined. Fixes [issue #213](https://github.com/Mottie/tablesorter/issues/213).
+* Fixed a serious bug in the filter widget that was breaking the widget completely if `filter_functions` was not defined (introduced in v2.7.2). Fixes [issue #213](https://github.com/Mottie/tablesorter/issues/213).
 
 <a name="v2.7.2"></a>
 #### Version 2.7.2 (1/8/2013)
