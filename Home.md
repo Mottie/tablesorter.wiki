@@ -1,9 +1,9 @@
 ## Tablesorter Playgrounds
 Use these demos to try out the available options.
 
-* [tableSorter basic](http://jsfiddle.net/Mottie/abkNM/) - test all options & widgets (except the uitheme widget).
-* [tableSorter UI theme](http://jsfiddle.net/Mottie/abkNM/1/) - test out the jQuery UI theme widget; separate because of the different stylesheets.
-* [tableSorter with pager](http://jsfiddle.net/Mottie/abkNM/2/) - test tablesorter with the pager plugin
+* [tableSorter basic](http://jsfiddle.net/Mottie/4mVfu/) - test all options & widgets (except the uitheme widget).
+* [tableSorter UI theme](http://jsfiddle.net/Mottie/abkNM/325/) - test out the jQuery UI theme widget; separate because of the different stylesheets.
+* [tableSorter with pager](http://jsfiddle.net/Mottie/4mVfu/1/) - test tablesorter with the pager plugin
 * tableSorter [LESS theme](http://codepen.io/Mottie/pen/eqBbn) -  modify the colors dynamically in this LESS theme demo!
 
 ## More demos
