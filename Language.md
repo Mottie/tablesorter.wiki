@@ -1,4 +1,4 @@
-Languages: <a href="icelandic">Icelandic</a> | <a href="#polish">Polish</a>
+Languages: <a href="#icelandic">Icelandic</a> | <a href="#polish">Polish</a>
 
 ## Language Character Equivalents
 
