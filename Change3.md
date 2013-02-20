@@ -86,7 +86,7 @@ Milestones: <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">
 	* To find letters less than M, enter `<button class="search" data-filter-column="1" data-filter-text="<m">&lt;m</button>`, but to find letters greater than M, enter `<button class="search" data-filter-column="1" data-filter-text=">=n">&gt;=n</button>`, because `<button class="search" data-filter-column="1" data-filter-text=">m">&gt;m</button>` will include `ma` because `ma > m`.
 	* To find people that don't have "son" in their name, enter `<button class="search" data-filter-column="2" data-filter-text="!son">!son</button>` or to only look for males, enter `!female`.
 	* Exact matches can be done using quotes, as before, or by using an equal sign `=`, e.g. find the exact number 10 by using `<button class="search" data-filter-column="0" data-filter-text="10=">10=</button>`.
-	* <strong>Note #1</strong> In currency, percent or other numerical columns with numbers, the operators will ignore these extra symbols when parsing the value. So to find values greater than 30%, ignore the percent sign and use <button class="search" data-filter-column="5" data-filter-text=">30">&gt; 30</button>.
+	* <strong>Note #1</strong> In currency, percent or other numerical columns with numbers, the operators will ignore these extra symbols when parsing the value. So to find values greater than 30%, ignore the percent sign and use `<button class="search" data-filter-column="5" data-filter-text=">30">&gt; 30</button>`.
 	* <strong>Note #2</strong> when using any of the above operators, the child row content is ignored even if `filter_childRows` is set to `true`.
 * Added "filterStart" and "filterEnd" triggered events on the table. This is used by the updated pager plugin to allow it to work with the filter widget.
 * Added `filter_columnFilters` option which when `true` will add a filter to each column. If `false`, no filter row is added.
@@ -101,14 +101,14 @@ Milestones: <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">
 	* Remember that parsed data most likely doesn't match the actual table cell text, `20%` becomes `20` and `Jan 1, 2013 12:01 AM` becomes `1357020060000`.
 * Added a method to apply a filter to the table when `filter_columnFilters` is `false` by triggering a search on the table. Search by columns:
 
-        ```javascript
-        // *** applies to both basic & advanced filter widgets ***
-        // search using an array - the index of the array matches the column index
-        // [ column0, column1, column2, ..., columnN ]
-        var columns = []; // undefined array elements are treated as an empty search ''
-        columns[4] = '2?%'; // is equivalent to defining the array this way [ '', '', '', '2?%' ]
-        $('table').trigger('search', [columns]);
-        ```
+      ```javascript
+      // *** applies to both basic & advanced filter widgets ***
+      // search using an array - the index of the array matches the column index
+      // [ column0, column1, column2, ..., columnN ]
+      var columns = []; // undefined array elements are treated as an empty search ''
+      columns[4] = '2?%'; // is equivalent to defining the array this way [ '', '', '', '2?%' ]
+      $('table').trigger('search', [columns]);
+      ```
 
 ## <a href="m2.3">Version 2.3</a>
 
