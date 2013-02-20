@@ -4,18 +4,53 @@ Milestones: <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">
 
 ## <a name="m2.7">Version 2.7</a>
 
-<a name="v2.7.3"></a>
-#### Version 2.7.3 (1/10/2013)
+#### <a name="v2.7.7">Version 2.7.7</a> (2/17/2013)
+
+* Added a [`filterReset`](http://mottie.github.com/tablesorter/docs/#filterreset) method which is the same code executed when the [`filter_reset`](http://mottie.github.com/tablesorter/docs/#widget-filter-reset) element is clicked.
+* Added a range filter to the filter widget.
+  * You can now search for a range of values using either of these formats: `10 - 20` or `10 to 20`. Note the space before and after the dash so as to differentiate it from a negative sign.
+  * You can also use symbols within the range `10% - 20%` or `$10 - $20`.
+  * Thanks to [matzhu](https://github.com/matzhu) and [satacoy](https://github.com/satacoy) for code ideas in [issue #166](https://github.com/Mottie/tablesorter/issues/166#issuecomment-10167129).
+* Added logical AND and OR operators to the filters to the filter widget.
+  * Entering `box && bat` (or `box AND bat`) will only show rows that contain `box` and `bat` within the same column below the filter. It does not search other columns. The spaces between the operators and the queries are important.
+  * Entering `box|bat` (or `box OR bat`) will only show rows that contain either `box` or `bat` within the same column below the filter. It does not search other columns. The spaces between the operators and the queries are important.
+  * At this time you cannot combine different operators. So, `>= 100 AND <= 200` will not work, use the range filter operator (`100 - 200`) instead.
+  * Using the `|` (or operator) was previously undocumented, but useable.
+  * This was also requested in [issue #166](https://github.com/Mottie/tablesorter/issues/166).
+* Added a new filter widget option named [`filter_formatter`](http://mottie.github.com/tablesorter/docs/#widget-filter-formatter):
+  * This option allows you to add custom selectors into the filter row.
+  * Because of the amount of coding, new files named "jquery.tablesorter.widgets-filter-formatter.js" and "filter.formatter.css" were added. They include code to add jQuery UI and HTML5 controls via the filter_formatter option.
+  * Filter formatter functions include: "uiSpinner", "uiSlider", "uiRange" (uiSlider ranged), "uiDatepicker" (range only), "html5Number", "html5Range" and "html5Color".
+  * As an example, this code will add the jQuery UI spinner to the first column:
+
+      ```javascript
+      filter_formatter : {
+        0 : function($cell, indx){
+          return $.tablesorter.filterFormatter.uiSpinner( $cell, indx, {
+            value : 0,  // starting value
+            min   : 0,  // minimum value
+            max   : 50, // maximum value
+            step  : 1,  // increment value by
+            addToggle: true, // enable or disable the control
+            exactMatch: true,
+            numberFormat: "n"
+          });
+        }
+      }
+      ```
+
+  * You can also choose to add the current selector value into a css3 tooltip or into the header by setting the `valueToHeader` option, if available.
+  * Fulfills [ErinsMatthew](https://github.com/ErinsMatthew)'s feature request - [issue #232](https://github.com/Mottie/tablesorter/issues/232). Thanks for the great idea!
+
+#### <a name="v2.7.3">Version 2.7.3</a> (1/10/2013)
 
 * Fixed a serious bug in the filter widget that was breaking the widget completely if `filter_functions` was not defined (introduced in v2.7.2). Fixes [issue #213](https://github.com/Mottie/tablesorter/issues/213).
 
-<a name="v2.7.2"></a>
-#### Version 2.7.2 (1/8/2013)
+#### <a name="v2.7.2">Version 2.7.2</a> (1/8/2013)
 
 * Updated filter widget to update the filter-select when an update event is triggered. See [this StackOverflow question](http://stackoverflow.com/q/14223044/145346).
 
-<a name="v2.7.1"></a>
-#### Version 2.7.1 (1/4/2013)
+#### <a name="v2.7.1">Version 2.7.1</a> (1/4/2013)
 
 * Fixed pager issues:
  * Pager status will now update properly while filtering rows.
@@ -23,8 +58,7 @@ Milestones: <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">
 
 ## <a href="m2.6">Version 2.6</a>
 
-<a name="v2.6"></a>
-#### Version 2.6 (12/18/2012)
+#### <a name="v2.6">Version 2.6</a> (12/18/2012)
 
 * Improved pager AJAX support:
   * Added `filter_serversideFiltering` filter widget option (default is `false`) which when `true` will disable client-side filter widget processing.
@@ -32,23 +66,19 @@ Milestones: <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">
 
 ## <a href="m2.4">Version 2.4</a>
 
-<a name="v2.4.6"></a>
-#### Version 2.4.6 (10/25/2012)
+#### <a name="v2.4.6">Version 2.4.6</a> (10/25/2012)
 
 * Filter widget select dropdowns will now trim extra spaces before adding them as an option. Fixes [issue #161](https://github.com/Mottie/tablesorter/issues/161).
 
-<a name="v2.4.3"></a>
-#### Verision 2.4.3(10/13/2012)
+#### <a name="v2.4.3">Verision 2.4.3</a> (10/13/2012)
 
 * Fixed an error with the filter widget using parsed data. Fixes [issue #149](https://github.com/Mottie/tablesorter/issues/149).
 
-<a name="v2.4.2"></a>
-#### Version 2.4.2 (10/13/2012)
+#### <a name="v2.4.2">Version 2.4.2</a> (10/13/2012)
 
 * Updated LESS theme to include filter widget styling, column widget footer styling and themes.
 
-<a name="v2.4"></a>
-#### Version 2.4 (8/19/2012)
+#### <a name="v2.4">Version 2.4</a> (8/19/2012)
 
 * Added the ability to enter operators into the filter. Added `< <= >= > ! =`
 	* Click any of the following buttons to perform a search in the table below. Click and scroll down!
@@ -82,8 +112,7 @@ Milestones: <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">
 
 ## <a href="m2.3">Version 2.3</a>
 
-<a name="v2.3.6"></a>
-#### Version 2.3.6 (6/1/2012)
+#### <a name="v2.3.6">Version 2.3.6</a> (6/1/2012)
 
 * Include filter input boxes placeholder text by adding `data-placeholder` to the column header cell; e.g. `data-placeholder="First Name"`. See the examples in the HTML code block below.
 * Exact match added. Add a quote (single or double) to the end of the string to find an exact match. In the first column enter `Clark"` to only find Clark and not Brandon Clark.
@@ -94,16 +123,15 @@ Milestones: <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">
   * Use standard regex within the filter to filter the columns.
   * For example enter `/20[1-9]\d/` or `/20[^0]\d/` in the last column to find all dates greater than 2009.
   * Another example would be to switch the `filter_ignoreCase` value to `false` and then enter `/JAN/i` to find "Jan" with a case-insenstive regex flag.
-* Added `filter_functions` option which allows you to add a custom filter function for a column or to a dropdown list. Please see the <a href="example-widget-filter-custom.html">jQuery filter widget, advanced</a> demo for more details.
+* Added `filter_functions` option which allows you to add a custom filter function for a column or to a dropdown list. Please see the [jQuery filter widget, advanced](example-widget-filter-custom.html) demo for more details.
 
-<a name="v2.3.4"></a>
-#### Version 2.3.4 (5/20/2012)
+
+#### <a name="v2.3.4">Version 2.3.4</a> (5/20/2012)
 
 * Added `widgetOptions.filter_ignoreCase` option which makes the search case-insensitive, when `true`.
 * Added `widgetOptions.filter_searchDelay` option which delays the search giving the user time to type in the search string.
 
-<a name="v2.3"></a>
-#### Version 2.3 (5/8/2012)
+#### <a name="v2.3">Version 2.3</a> (5/8/2012)
 
 * The filter widget can be disabled using any of the following methods (they all do the same thing), in order of priority:
   * jQuery data `data-filter="false"`.
@@ -114,8 +142,7 @@ Milestones: <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">
 
 ## <a href="m2.1">Version 2.1</a>
 
-<a name="v2.1"></a>
-#### Version 2.1 (3/7/2012)
+#### <a name="v2.1">Version 2.1</a> (3/7/2012)
 
 * Replaced `widgetFilterChildRows` option with `widgetOptions.filter_childRows`.
 * Added `widgetOptions.filter_startsWith` option which when `true`, allows you to search the table from the starting of the table cell text. Use the toggle button to see the difference, and that it can be dynamically changed!.
@@ -126,8 +153,7 @@ Milestones: <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">
 
 ## <a href="m2.0.6">Version 2.0.6+ (fork)</a>
 
-<a name="v2.0.20"></a>
-#### Version 2.0.20 (2011-09-16)
+#### <a name="v2.0.20">Version 2.0.20</a> (2011-09-16)
 
 * A filter header option and header class name check was added to allow disabling the filter in a specific column.
 * Added "filter" to the "headers" option to allow disabling the filter option for a specific column - thanks jizo!
