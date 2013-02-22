@@ -2,6 +2,26 @@ Milestones: <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">
 
 ## <a name="m2.7">Version 2.7</a>
 
+#### <a name="v2.7.10">Version 2.7.10</a> (2/22/2013)
+
+* Updated widget storage function to ensure no invalid strings are passed to the `$.parseJSON` function.
+  * Thanks to [andriijas](https://github.com/andriijas) for the code suggestion :)
+  * Fixes [issue #240](https://github.com/Mottie/tablesorter/issues/240) &amp; [issue #244](https://github.com/Mottie/tablesorter/issues/244).
+* Updated filter widget:
+  * When cell content contains quotes and the filter select is added, the quotes are now properly processed to be included within the options. Fixes [issue #242](https://github.com/Mottie/tablesorter/issues/242).
+  * Empty cells are no longer added to the options. If you want to include empty cells, add the following (see [this StackOverflow question](http://stackoverflow.com/q/14990971/145346)):
+
+    ```html
+    <span style="display:none">{empty}</span>
+    ```
+
+    Then you'll get a select dropdown showing `{empty}` allowing you to select empty content.
+
+#### <a name="v2.7.9">Version 2.7.9</a> (2/20/2013)
+
+* Fixed an issue with the pager targetting an incorrect page when the table starts out empty.
+* Get the correct number of columns when `widthFixed` is `true` and the first row contains a table. See [issue #238](https://github.com/Mottie/tablesorter/issues/238).
+
 #### <a name="v2.7.8">Version 2.7.8</a> (2/17/2013)
 
 * Fixed script errors:

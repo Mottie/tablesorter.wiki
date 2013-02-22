@@ -4,6 +4,18 @@ Milestones: <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">
 
 ## <a name="m2.7">Version 2.7</a>
 
+#### <a name="v2.7.10">Version 2.7.10</a> (2/22/2013)
+
+* Updated filter widget:
+  * When cell content contains quotes and the filter select is added, the quotes are now properly processed to be included within the options. Fixes [issue #242](https://github.com/Mottie/tablesorter/issues/242).
+  * Empty cells are no longer added to the options. If you want to include empty cells, add the following (see [this StackOverflow question](http://stackoverflow.com/q/14990971/145346)):
+
+    ```html
+    <span style="display:none">{empty}</span>
+    ```
+
+    Then you'll get a select dropdown showing `{empty}` allowing you to select empty content.
+
 #### <a name="v2.7.7">Version 2.7.7</a> (2/17/2013)
 
 * Added a [`filterReset`](http://mottie.github.com/tablesorter/docs/#filterreset) method which is the same code executed when the [`filter_reset`](http://mottie.github.com/tablesorter/docs/#widget-filter-reset) element is clicked.
