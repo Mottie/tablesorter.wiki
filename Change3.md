@@ -4,15 +4,21 @@ Milestones: <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">
 
 ## <a name="m2.7">Version 2.7</a>
 
+#### <a name="v2.7.11">Version 2.7.11</a> (2/24/2013)
+
+* Added `delayed` options to several filter formatter functions.
+  * Selectors that can be changed quickly - uiSlider, uiRange, uiSpinner, html5Range and html5Number - will now execute the filter query after a short delay.
+  * The filter delay time is set in the filter function option `filter_searchDelay`. The default delay is 300 milliseconds.
+
 #### <a name="v2.7.10">Version 2.7.10</a> (2/22/2013)
 
 * Updated filter widget:
   * When cell content contains quotes and the filter select is added, the quotes are now properly processed to be included within the options. Fixes [issue #242](https://github.com/Mottie/tablesorter/issues/242).
   * Empty cells are no longer added to the options. If you want to include empty cells, add the following (see [this StackOverflow question](http://stackoverflow.com/q/14990971/145346)):
 
-    ```html
-    <span style="display:none">{empty}</span>
-    ```
+      ```html
+      <span style="display:none">{empty}</span>
+      ```
 
     Then you'll get a select dropdown showing `{empty}` allowing you to select empty content.
 

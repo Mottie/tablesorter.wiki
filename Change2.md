@@ -4,6 +4,10 @@ Milestones: <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">
 
 ## <a name="m2.7">Version 2.7</a>
 
+#### <a name="v2.7.9">Version 2.7.9</a> (2/20/2013)
+
+* Fixed an issue with the pager targetting an incorrect page when the table starts out empty.
+
 #### <a name="v2.7.7">Version 2.7.7</a> (2/17/2013)
 
 * Added a `pageSet` method to the pager which allows you to easily change the pager page (see [issue #231](https://github.com/Mottie/tablesorter/issues/231)):
