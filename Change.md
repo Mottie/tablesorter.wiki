@@ -2,6 +2,13 @@ Milestones: <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">
 
 ## <a name="m2.7">Version 2.7</a>
 
+#### <a name="v2.7.12">Version 2.7.12</a> (3/1/2013)
+
+* Fixed hiding filter rows when using filter_formatter elements. See [issue #250](https://github.com/Mottie/tablesorter/issues/250).
+* Fixed an issue with `updateCell` method not removing extra table rows before computing the row index of the cell that was just updated.
+* Added an `exactMatch` option to the html5color filter_formatter function.
+* Added missing documentation for the `updateCell` callback method. It's been there for a while!
+
 #### <a name="v2.7.11">Version 2.7.11</a> (2/24/2013)
 
 * Fixed several javascript errors:
