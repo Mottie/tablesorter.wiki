@@ -122,6 +122,9 @@ Milestones: <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">
   * `tablesorter.jquery.json` for the jquery plugin registry.
 * Added `"updateRows"` method which is the exact same as `"update"`, but needed due to issues with Prototype. See [issue #217](https://github.com/Mottie/tablesorter/issues/217).
 * Added `pageSize` method to change the pager page size more easily. See [issue #218](https://github.com/Mottie/tablesorter/issues/218).
+* Added a method to disable specific columns in the resizable widget.
+  * Disable a column using jQuery data, metadata, the `headers` option, or header class name (`resizable-false`); to see a full list of methods, see the [updated demo](http://mottie.github.com/tablesorter/docs/example-widget-resizable.html).
+  * Enhancement request from [issue #215](https://github.com/Mottie/tablesorter/issues/215).
 * Added [filter widget change log](https://github.com/Mottie/tablesorter/wiki/Change3) to the wiki pages.
 * Added a config variable `config.columns`:
   * This variable indicates the number of columns in the table.
