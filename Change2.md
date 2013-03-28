@@ -1,6 +1,15 @@
-Milestones: <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0">2.0.6+ (fork created)</a>
+Milestones: <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0">2.0.6+ (fork created)</a>
 
 # Pager Change Log
+
+## <a name="m2.8">Version 2.8</a>
+
+#### <a name="v2.8.1">Version 2.8.1</a> (3/27/2013)
+
+* Added `customAjaxUrl` option to the pager:
+  * This function is called after all processing has been applied to the `ajaxUrl` string.
+  * Use this function to make any other string modifications, as desired.
+  * Thanks to [Cthulhu59](https://github.com/Cthulhu59) for contributing. See [pull request #256](https://github.com/Mottie/tablesorter/pull/256).
 
 ## <a name="m2.7">Version 2.7</a>
 
