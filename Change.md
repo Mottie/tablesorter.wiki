@@ -1,4 +1,110 @@
-Milestones: <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.3">2.3</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0.6">2.0.6+ (fork created)</a> | <a href="#m2.0.5">2.0.5 (original)</a>
+Milestones: <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.3">2.3</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0.6">2.0.6+ (fork created)</a> | <a href="#m2.0.5">2.0.5 (original)</a>
+
+## <a name="m2.8>Version 2.8</a>
+
+#### <a name="v2.8.0">Version 2.8.0</a> (3/27/2013)
+
+* Added an `updateAll` method
+  * This method allows you to update the cache with data from both the `thead` and `tbody` of the table.
+  * The `update` method only updates the cache from the `tbody`.
+  * This fixes [issue #262](https://github.com/Mottie/tablesorter/issues/262).
+
+* Added a grouping rows widget:
+  * It only works in tablesorter 2.8+ and jQuery v1.7+.
+  * This widget was added to a subfolder named `widgets` within the `js` directory.
+  * A group header is added, after sorting a column, which groups rows that match the selector.
+  * Selectors include whole words, letters, numbers and dates (year, month, day, weekday and time).
+  * Check out [the demo](http://mottie.github.com/tablesorter/docs/example-widget-grouping.html) and get more details on how to use the widget there.
+  * Thanks to [Brian Ghidinelli](http://www.ghidinelli.com/) for sharing his custom widget code.
+
+* Added multiple parsers
+  * [Month](http://mottie.github.com/tablesorter/docs/example-parsers-dates.html)
+  * [Two digit year](http://mottie.github.com/tablesorter/docs/example-parsers-dates.html) (mmddyy, ddmmyy and yymmdd)
+  * [Weekday](http://mottie.github.com/tablesorter/docs/example-parsers-dates.html)
+  * [Date library](http://mottie.github.com/tablesorter/docs/example-parsers-dates.html) (sugar &amp; datejs)
+  * ISO 8601 date by [Sean Ellingham](https://github.com/seanellingham) (no demo, yet)
+  * [Metric prefixes](http://mottie.github.com/tablesorter/docs/example-parsers-metric.html)
+  * [Ignore leads](example-parsers-ignore-leads.html) parser (ignores "A", "An" and "The" in titles)
+  * [Inputs, checkbox and select parsers](http://mottie.github.com/tablesorter/docs/example-widget-grouping.html). These parsers automatically update on element changes, but requires jQuery 1.7+.
+
+* Tablesorter's "update" method now checks if a column sort has been enabled or disabled:
+  * Please note that the sorter precendence (order of priority) is still inforced ([reference](http://mottie.github.com/tablesorter/docs/example-options-headers.html)).
+  * So, for example, if you add a "sorter-false" class name to the header, it will disable the column sort if **no** jQuery data, metadata, headers option or other `"sorter-{some parser}" class name is already in place.
+  * To make sure a column becomes disabled, set it's jQuery data, then update:
+
+    ```javascript
+    $('th:eq(0)').data('sorter', false);
+    $('table').trigger('update');
+    ```
+
+  * Thanks to dibs76 for asking about this on [StackOverflow](http://stackoverflow.com/questions/15222170/jquery-tablesorter-addclasssorter-false-not-disabling-sort).
+  * This is also related to [issue #262](https://github.com/Mottie/tablesorter/issues/262).
+
+* Custom parsers detection now has higher priority over default parsers:
+  * If your custom parser just has an `is()` check that only returns false, nothing will change. You can still set the parser using jQuery data, metadata, the `headers` option or header class name as usual (in this [order of priority](http://mottie.github.com/tablesorter/docs/example-parsers-class-name.html)).
+  * What this means is that if you wrote a custom parser with an `is()` check (which tests the string and returns a boolean where `true` shows a match for your parser), it would have previously been checked after all of the default parsers were checked.
+  * Now the automatic parser detection works in reverse, from newest (custom parsers) to oldest (default parsers). So the default text and digit parsers will always be checked last.
+
+* The `addWidget` method will now extend an included `options` object into the widget options (`table.config.widgetOptions`).
+  * Default widgets will not use this functionality until version 3.0, to keep them backwards compatible.
+  * Include any widget options, when writing a new widget, as follows:
+
+    ```javascript
+    // *******************
+    // parameters:
+    // table = table object (DOM)
+    // c = config object (from table.config)
+    // wo = all widget options (from table.config.widgetOptions)
+    $.tablesorter.addWidget({
+      id: 'myWidget',
+      // widget options (added v2.8) - added to table.config.widgetOptions
+      options: {
+        myWidget_option1 : 'setting1',
+        myWidget_option2 : 'setting2'
+      },
+      // The init function (added v2.0.28) is called only after tablesorter has
+      // initialized, but before initial sort & before any of the widgets are applied.
+      init: function(table, thisWidget, c, wo){
+        // widget initialization code - this is only *RUN ONCE*
+        // but in this example, only the format function is called to from here
+        // to keep the widget backwards compatible with the original tablesorter
+        thisWidget.format(table, config, widgetOptions, true);
+      },
+      format: function(table, c, wo, initFlag) {
+        // widget code to apply to the table *AFTER EACH SORT*
+        // the initFlag is true when this format is called from the init
+        // function above otherwise initFlag is undefined
+        // * see the saveSort widget for a full example *
+        // access the widget options as follows:
+        if (wo.myWidget_option1 === 'setting1') {
+          alert('YAY');
+        }
+      },
+      remove: function(table, c, wo){
+        // do what ever needs to be done to remove stuff added by your widget
+        // unbind events, restore hidden content, etc.
+      }
+    });
+    ```
+
+  * Updated the demo showing how you can write your own widget
+
+* Updated all methods to stop event propagation past the table. This prevents sorted inner tables from also sorting the outer table. Fixes [issue #263](https://github.com/Mottie/tablesorter/issues/263).
+* Updated filter widget to restore previous search after an update. Fixes [issue #253](https://github.com/Mottie/tablesorter/issues/253).
+* Updated bower manifest file, thanks to [joyvuu-dave](https://github.com/joyvuu-dave) for the [pull request #252](https://github.com/Mottie/tablesorter/pull/252).
+* Updated several public methods that require a table element:
+  * These methods will now accept either a <em>table DOM element</em> or a <em>jQuery object</em>; previously it would only accept a DOM element.
+  * Modified these `$.tablesorter` functions: `isProcessing`, `clearTableBody`, `destroy`, `applyWidget` and `refreshWidgets`.
+  * Example: `$.tablesorter.destroy( document.getElementById('myTable') );` or `$.tablesorter.destroy( $('#myTable') );`
+  * See [issue #243](https://github.com/Mottie/tablesorter/issues/243).
+* Updated Bootstrap from version 2.1.1 to 2.3.1.
+* Fixed issue with bootstrap demo not working in IE7. It was a silly trailing comma. Fixes [issue #265](https://github.com/Mottie/tablesorter/issues/265).
+* Fixed the filter widget to work properly across tbodies. It now leaves non-sortable tbodies intact. Fixes [issue #264](https://github.com/Mottie/tablesorter/issues/264).
+* Fixed the `updateCell` method which would cause a javascript error when spammed. It would try to resort the table while the tbody was detached.
+* Fixed `shortDate` parser so that it no longer detects semantic version numbers (e.g. "1.0.0").
+* Fixed the internal `getData()` function to properly get dashed class names; e.g. `"sorter-my-custom-parser"` will look for a parser with an id of `"my-custom-parser"`.
+* Fixed IE code examples all appearing in line.
+* Did some general code cleanup and rearranging.
 
 ## <a name="m2.7">Version 2.7</a>
 
