@@ -1,6 +1,6 @@
 Milestones: <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.3">2.3</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0.6">2.0.6+ (fork created)</a> | <a href="#m2.0.5">2.0.5 (original)</a>
 
-## <a name="m2.8>Version 2.8</a>
+## <a name="m2.8">Version 2.8</a>
 
 #### <a name="v2.8.0">Version 2.8.0</a> (3/27/2013)
 
