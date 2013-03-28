@@ -2,6 +2,18 @@ Milestones: <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">
 
 ## <a name="m2.8">Version 2.8</a>
 
+#### <a name="v2.8.2">Version 2.8.2</a> (3/28/2013)
+
+* Updated the "ignore-leads" parser:
+  * Renamed the parser to "ignore-articles"
+  * Added language support and a few languages
+  * Added a method to add custom articles.
+  * Please see the [updated demo](http://mottie.github.com/tablesorter/docs/example-parsers-ignore-articles.html) (also renamed)
+  * Thanks for [thezoggy](https://github.com/thezoggy) for feedback.
+* Fixed a bug in the grouping widget demo:
+  * The "priority (letter)" column was incorrectly parsing the data which, for some reason, worked in some browsers.
+  * Thanks again to [thezoggy](https://github.com/thezoggy) for reporting [this issue](https://github.com/Mottie/tablesorter/issues/267).
+
 #### <a name="v2.8.1">Version 2.8.1</a> (3/27/2013)
 
 * Added `customAjaxUrl` option to the pager:
