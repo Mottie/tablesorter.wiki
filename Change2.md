@@ -1,6 +1,30 @@
-Milestones: <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0">2.0.6+ (fork created)</a>
+Milestones: <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0">2.0.6+ (fork created)</a>
 
 # Pager Change Log
+
+## <a name="m2.9">Version 2.9</a>
+
+#### <a name="v2.9.0">Version 2.9.0</a> (4/12/2013)
+
+* **Updated Filter widget**
+  * Fixed a bug that only occurred when using the filter widget with the pager plugin getting ajax data
+      * The pager no longers repeatedly tries to get the first page of table content
+      * Fixes [issue #270](https://github.com/Mottie/tablesorter/issues/270).
+
+* **Updated Pager Plugin**
+  * Added all pager plugin options within the [widget options table](http://mottie.github.com/tablesorter/docs/index.html#Widget-options) on the main documentation page.
+  * Added a better example of how to use the `customAjaxUrl` function.
+  * Updated the `{page}` tag used withing the `ajaxUrl` option:
+      * Previously `{page}` was replaced with a zero-based index of the targetted page number, now this format can also be used `{page+1}`.
+      * A tag of `{page+1}` will be replaced with the targetted page number plus one, making it a one-based index.
+      * Actually any number can be added, or subtracted, from the page number using this format: `{page+2}`, `{page-1}`, `{page+10}`, etc.
+  * The `List` portion of the `{sortList:col}` and `{filterList:fcol}` tag are now optional:
+      * These tags are used within the `ajaxUrl` option.
+      * So, `{sort:col}` and `{filter:fcol}` can now be used. It just seems clearer/cleaner to me.
+  * The pager's `ajaxProcessing` function is now more flexible
+      * When returning the processed ajax data, it was required to return it in this form: `[ total, rows, headers ]`.
+      * With this update, you can now also return the data as `[ rows, total, headers ]`.
+      * If your database is dynamic and doesn't have a total, then you can just give it a really big number &amp; disable the "last" page button. The only reason the plugin needs the `total` is to calculate the total pages and to know what number to set when the user clicks on the last page button.
 
 ## <a name="m2.8">Version 2.8</a>
 
@@ -118,7 +142,7 @@ Milestones: <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">
 
 * The pager plugin now plays nice with the filter widget. Fixes [issue #6](https://github.com/Mottie/tablesorter/issues/6).
 * Added `cssGoto` option which contains a jQuery selector pointing to a page select dropdown. Updated the pager demo with an example.
-* Updated pager addong to now work with the filter and advanced filter widgets.
+* Updated pager addon to now work with the filter and advanced filter widgets.
 * Added `{filteredRows}` and `{filteredPages}` parameters to the `output` option. They contain the number of rows and pages that result from the filter widget search.
 
 ## <a name="m2.2">Version 2.2</a>
@@ -178,21 +202,62 @@ Milestones: <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">
 
 ## <a name="m2.0">Version 2.0.6+</a>
 
-#### <a name="v2.0.21.2">Version 2.0.21.2</a>
+#### <a name="v2.0.22">Version 2.0.22</a> (2011-10-13)
+
+* Updated the pager plugin:
+  * Fixed a problem that occurred when `removeRows` is set to false - fix for [issue #4](https://github.com/Mottie/tablesorter/issues/4).
+  * Added "disable.pager" and "enable.pager" methods to the pager. These are useful if you want to delete a table row with the pager applied.
+
+        ```javascript
+        // Delete a row
+        // this function targets a button with a "remove" class name inside a table row
+        // *************
+        // Use delegate or live because `removeRows` is set to `true` in the demo - hidden rows don't exist
+        $('table').delegate('button.remove', 'click' ,function(){
+          var t = $('table');
+          // disabling the pager will restore all table rows
+          t.trigger('disable.pager');
+          // remove the chosen row
+          $(this).closest('tr').remove();
+          // restore pager
+          t.trigger('enable.pager');
+        });
+        ```
+
+  * Fixed the `positionFixed` option (which positions the pager below the table) to now include the `offset` option value.
+  * Fixed the pager arrow buttons so that destroying and enabling the pager multiple times doesn't multiply the number of pages changed.
+  * Updated the pager demo page to allow deleting rows.
+  * General cleanup and added lots of comments in the plugin and demo page on what each pager option does.
+* Made one minor change to the tablesorter plugin to accomidate the pager plugin using the `removeRows` option.
+
+#### <a name="v2.0.22">Version 2.0.22</a> (2011-10-13)
 
 * Added `"disable.pager"` and `"enable.pager"` methods added to make it easier to add or delete rows from the table.
 
-#### <a name="v2.0.16">Version 2.0.16</a>
+#### <a name="v2.0.16">Version 2.0.16</a> (2011-09-08)
 
 * Reduced the number of rows in the demo from 1022 to 50, so you don't have to scroll forever (when the pager is destroyed) to see the code below the table.
 * Added `"destroy.pager"` method will reveal the entire table, remove the pager functionality, and hide the actual pager.
 * Added a new `addRows` method to allow adding new rows while the pager is applied to a table. Using `"update"` would remove all non-visible rows.
 
-#### <a name="v2.0.9">Version 2.0.9</a>
+#### <a name="v2.0.9">Version 2.0.9</a> (2011-07-27)
 
-* Added `cssDisabled` and `pagerArrows` options which controls the look of the pager and arrows when the pager is on the first or last page.
-* Updated pager functions, removed "separator" option, and added output string formatting (e.g. "1 to 10 (50)").
+* Pager plugin updates:
+   * Removed the `separator` option and added an `output` option which allows you to completely customize the output string.
+   * In the `output` string, include any of the following variables:
+      * `{page}` is replaced with the current page number.
+      * `{totalPages}` is replaced with the total number of pages.
+      * `{startRow}` is replaced with the number of the visible start row of the pager.
+      * `{endRow}` is replaced with the number of the visible end row of the pager.
+      * `{totalRows}` is replaced with the total number of rows.
+   * The `cssPageDisplay` option can now target any element; in previous versions, this element was an input of type text.
+   * Added a `pagerArrows` and `cssDisabled` options:
+      * When `pagerArrows` is true, the first and previous pager arrows have the css class name contained in the `cssDisabled` option applied when the first row is visible.
+      * The next and last pager arrows will be have the `cssDisabled` class applied when the last row is visible.
+      * Additionally, if the number of table rows is less than the pager size, the pager will get the `cssDisabled` class name applied.
+      * If false (the default setting), the pager arrows class names will not change.
+      * Please see the updated [pager demo](http://mottie.github.com/tablesorter/docs/example-pager.html) to see this working.
 
-#### <a name="v2.0.7">Version 2.0.7</a>
+#### <a name="v2.0.7">Version 2.0.7</a> (2011-07-17)
 
 * Added `"pagerChange"` and `"pagerComplete"` events in version 2.0.7.

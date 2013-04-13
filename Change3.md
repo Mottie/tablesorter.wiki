@@ -1,6 +1,36 @@
-Milestones: <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.3">2.3</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0.6">2.0.6+ (fork created)</a>
+Milestones: <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.3">2.3</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0.6">2.0.6+ (fork created)</a>
 
 # Filter Widget Change Log
+
+## <a name="m2.9">Version 2.9</a>
+
+#### <a name="v2.9.0">Version 2.9.0</a> (4/12/2013)
+
+* **Widgets, general**
+  * All of the current widgets within `jquery.tablesorter.widgets.js` and in the `js/widgets` directory use the newest addWidget template, and are **no longer compatible** with tablesorter versions older than 2.8!
+
+* **Updated Filter widget**
+  * Fixed a bug that only occurred when using the filter widget with the pager plugin getting ajax data
+      * The pager no longers repeatedly tries to get the first page of table content
+      * Fixes [issue #270](https://github.com/Mottie/tablesorter/issues/270).
+  * Fixed filter widget to correctly target the filter row cells.
+  * The current filter row cells (`td`'s) are now saved to `table.config.$filters`.
+  * Added a `filter_liveSearch` option:
+      * If `true` (default), a search is performed while the user is typing, after a short delay.
+      * If `false`, the user will have to press enter on the keyboard to initiate the search
+  * Added a filter get method to work with the filter inputs
+      * Use `$.tablesorter.getFilters( $('table') );` to get an array of the current filters applied to the table
+  * Added a filter set method to work with the filter inputs
+      * Use `$.tablesorter.setFilters( $('table'), ['abc', '1'] );` to set the first two filters values to "abc" and "1" respectively; but this does not initiate a search.
+      * Use `$.tablesorter.setFilters( $('table'), ['abc', '1'], true );` to set the filters values and initiate a search.
+      * The difference between `$.tablesorter.setFilters( $('table'), ['abc', '1'] );` and `$('table').trigger('search', [ ['abc', '1'] ]);` is that the `setFilters` method will update the actual filter inputs with the search query, whereas the triggered search will not.
+      * If the `$('table')` does not target a table with a filter widget applied, it will return `false`.
+
+## <a name="m2.8">Version 2.8</a>
+
+#### <a name="v2.8.0">Version 2.8.0</a> (3/27/2013)
+
+* Fixed the filter widget to work properly across tbodies. It now leaves non-sortable tbodies intact. Fixes [issue #264](https://github.com/Mottie/tablesorter/issues/264).
 
 ## <a name="m2.7">Version 2.7</a>
 
