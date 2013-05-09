@@ -1,6 +1,102 @@
-Milestones: <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0">2.0.6+ (fork created)</a>
+Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0">2.0.6+ (fork created)</a>
 
 # Pager Change Log
+
+## <a name="m2.10">Version 2.10</a>
+
+#### <a name="v2.10">Version 2.10</a> (5/8/2013)
+
+* Filter widget updates:
+  * Added `filter_filteredRow` option which contains the class name added to each visible filtered row. Used by the pager to properly count filtered rows.
+
+* Pager addon updates:
+  * Controls are now cached internally.
+      * `table.config.pager.$container` now stores the jQuery object targeted by the pager `container` option.
+      * `table.config.pager.$goto` stores the jQuery object targeted by `cssGoto`.
+      * `table.config.pager.$size` stores the jQuery object targeted by `cssPageSize`.
+  * Page size selectors should now update properly when the `pageSet` or `pageSize` methods are used.
+  * The pager should now properly target the *first sortable* tbody (it will skip any "info-only" tbodies).
+  * Fixed `pagerComplete` callback firing more than once while sorting or filtering. Fixes [issue #291](https://github.com/Mottie/tablesorter/issues/291).
+  * Fixed pager not updating when the filter widget reveals zero matches. Fixes [issue #297](https://github.com/Mottie/tablesorter/issues/297).
+  * The pager ajax function now does better error handling.
+  * Updated the pager ajax error displayed row; including updating all themes.
+  * Added `ajaxObject` option:
+      * You can now customize how the pager plugin interacts performs its ajax functioning.
+      * Modify the `ajaxObject` to include any of the [ajax settings](http://api.jquery.com/jQuery.ajax/#jQuery-ajax-settings):
+
+          ```js
+          ajaxObject: {
+            dataType: 'json'
+          }
+          ```
+
+      * The only option that gets overwritten is the `url` option. It is set by the `ajaxUrl` and `customAjaxUrl` options.
+      * Fulfills [issue #280](https://github.com/Mottie/tablesorter/pull/280).
+  
+  * Updated `ajaxProcessing` to now make returning rows optional, or it can now accept the rows as a jQuery object instead of an array. The addon triggers an "update" event internally, so no need to include that.
+      * Return a jQuery object
+
+          ```js
+          ajaxProcessing: function(data, table){
+            if (data && data.hasOwnProperty('rows')) {
+              var r, row, c, d = data.rows,
+              // total number of rows (required)
+              total = data.total_rows,
+              // array of header names (optional)
+              headers = data.headers,
+              // all rows: array of arrays; each internal array has the table cell data for that row
+              rows = '',
+              // len should match pager set size (c.size)
+              len = d.length;
+              // this will depend on how the json is set up - see City0.json
+              // rows
+              for ( r=0; r < len; r++ ) {
+                rows += '<tr class="ajax-row">'; // new row array
+                // cells
+                for ( c in d[r] ) {
+                  if (typeof(c) === "string") {
+                    rows += '<td>' + d[r][c] + '</td>'; // add each table cell data to row array
+                  }
+                }
+                rows += '</tr>'; // add new row array to rows array
+              }
+              // don't attach the $(rows) because it's difficult to tell old from new data
+              // and no need to trigger an update method, it's done internally
+              return [ total, $(rows), headers ];
+            }
+          },
+          ```
+
+      * Build the table yourself (just return the total number of rows):
+
+          ```js
+          ajaxProcessing: function(data, table){
+            if (data && data.hasOwnProperty('rows')) {
+              var r, row, c, d = data.rows,
+              // total number of rows (required)
+              total = data.total_rows,
+              // all rows: array of arrays; each internal array has the table cell data for that row
+              rows = '',
+              // len should match pager set size (c.size)
+              len = d.length;
+              // this will depend on how the json is set up - see City0.json
+              // rows
+              for ( r=0; r < len; r++ ) {
+                rows += '<tr class="ajax-row">'; // new row array
+                // cells
+                for ( c in d[r] ) {
+                  if (typeof(c) === "string") {
+                    rows += '<td>' + d[r][c] + '</td>'; // add each table cell data to row array
+                  }
+                }
+                rows += '</tr>'; // add new row array to rows array
+              }
+              // find first sortable tbody, then add new rows
+              table.config.$tbodies.eq(0).html(rows);
+              return [ total ];
+            }
+          },
+          ```
 
 ## <a name="m2.9">Version 2.9</a>
 

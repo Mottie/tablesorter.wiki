@@ -1,6 +1,166 @@
-Milestones: <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.3">2.3</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0.6">2.0.6+ (fork created)</a> | <a href="#m2.0.5">2.0.5 (original)</a>
+Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.3">2.3</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0.6">2.0.6+ (fork created)</a> | <a href="#m2.0.5">2.0.5 (original)</a>
+
+## <a name="m2.10">Version 2.10</a>
+
+#### <a name="v2.10">Version 2.10</a> (5/8/2013)
+
+* Core changes:
+  * Fixed/updated content selection &amp; form interaction in both headers and sticky headers.
+  * Added missing `sortBegin` event when the `sorton` method is used. YAY for unit testing!
+  * Fixed digit and currency parsers not returning appropriately formatted text, when encountered. Another point for unit testing! :P
+
+* Added a public function `$.tablesorter.addHeaderResizeEvent`
+  * This function exists within the `jquery.tablesorter.widgets.js` file.
+  * There is no built-in resize event for non-window elements, so when this function is active it triggers a `resize` event when the header cell changes size.
+  * Enable the triggering of header cell resize events as follows:
+
+     ```js
+     var table = $('table')[0],
+         disable = false,
+         options = {
+           timer : 250 // header cell size is checked every 250 milliseconds (1/4 of a second)
+         };
+     $.tablesorter.addHeaderResizeEvent( table, disable, options );
+     ```
+
+  * To disable resize event triggering:
+
+     ```js
+     var table = $('table')[0];
+     $.tablesorter.addHeaderResizeEvent( table, true );
+     ```
+
+* Filter widget updates:
+  * Triggered filter searches now properly update the filter column inputs. See [issue #146](https://github.com/Mottie/tablesorter/issues/146).
+  * Added disabled filter styling to the Bootstrap theme. Thanks to [riker09](https://github.com/riker09) ([issue #283](https://github.com/Mottie/tablesorter/pull/283)).
+  * Fixed `filter_liveSearch` option to properly work in non-webkit browsers. See [issue #285](https://github.com/Mottie/tablesorter/issues/285).
+  * Modified `filter_liveSearch` to allow adding a numeric value to the option, this sets a character threshold which triggers the search when met. Fulfills [issue #286](https://github.com/Mottie/tablesorter/issues/286).
+  * Fixed select dropdowns within the sticky header now work properly. Fixes [issue #288](https://github.com/Mottie/tablesorter/issues/288).
+  * Added a method to allow properly parsed dates to be comparible using `<`, `<=`, `>`, `>=` and date ranges. Fulfills [issue #302](https://github.com/Mottie/tablesorter/issues/302).
+  * Added `filter_filteredRow` option which contains the class name added to each visible filtered row. Used by the pager to properly count filtered rows.
+  * Fixed a problem with `filter_searchDelay` which was broken in v2.9.0. Opps, sorry!
+  * Minor tweaks to the filter formatter file to allow elements in multiple tables (removed some IDs). More fixing needed!
+
+* Sticky Headers widget:
+  * Fixed/updated content selection &amp; form interaction in both headers and sticky headers. Fixes [issue #57](https://github.com/Mottie/tablesorter/issues/57).
+  * Fixed an issue with content resizing the table, but not the sticky header.
+      * Added `stickyHeaders_addResizeEvent` option to enable this updating.
+      * This option uses the new `$.tablesorter.addHeaderResizeEvent` function.
+      * Fixes [issue #289](https://github.com/Mottie/tablesorter/issues/289).
+  * Added `stickyHeaders_offset` option
+      * This option sets the point where the sticky header locks while scrolling. Allowing space for sticky navigation bars, etc.
+      * This option accepts:
+          * pixel value: `stickyHeaders_offset: 20`
+          * jQuery selector: `stickyHeaders_offset: '.navbar-fixed-top`
+          * jQuery object: `stickyHeaders_offset: $('.navbar-fixed-top')`
+      * Fullfills feature request [#294](https://github.com/Mottie/tablesorter/issues/294).
+
+* Pager addon updates:
+  * Controls are now cached internally.
+      * `table.config.pager.$container` now stores the jQuery object targeted by the pager `container` option.
+      * `table.config.pager.$goto` stores the jQuery object targeted by `cssGoto`.
+      * `table.config.pager.$size` stores the jQuery object targeted by `cssPageSize`.
+  * Page size selectors should now update properly when the `pageSet` or `pageSize` methods are used.
+  * The pager should now properly target the *first sortable* tbody (it will skip any "info-only" tbodies).
+  * Fixed `pagerComplete` callback firing more than once while sorting or filtering. Fixes [issue #291](https://github.com/Mottie/tablesorter/issues/291).
+  * Fixed pager not updating when the filter widget reveals zero matches. Fixes [issue #297](https://github.com/Mottie/tablesorter/issues/297).
+  * The pager ajax function now does better error handling.
+  * Updated the pager ajax error displayed row; including updating all themes.
+  * Added `ajaxObject` option:
+      * You can now customize how the pager plugin interacts performs its ajax functioning.
+      * Modify the `ajaxObject` to include any of the [ajax settings](http://api.jquery.com/jQuery.ajax/#jQuery-ajax-settings):
+
+          ```js
+          ajaxObject: {
+            dataType: 'json'
+          }
+          ```
+
+      * The only option that gets overwritten is the `url` option. It is set by the `ajaxUrl` and `customAjaxUrl` options.
+      * Fulfills [issue #280](https://github.com/Mottie/tablesorter/pull/280).
+  
+  * Updated `ajaxProcessing` to now make returning rows optional, or it can now accept the rows as a jQuery object instead of an array. The addon triggers an "update" event internally, so no need to include that.
+      * Return a jQuery object
+
+          ```js
+          ajaxProcessing: function(data, table){
+            if (data && data.hasOwnProperty('rows')) {
+              var r, row, c, d = data.rows,
+              // total number of rows (required)
+              total = data.total_rows,
+              // array of header names (optional)
+              headers = data.headers,
+              // all rows: array of arrays; each internal array has the table cell data for that row
+              rows = '',
+              // len should match pager set size (c.size)
+              len = d.length;
+              // this will depend on how the json is set up - see City0.json
+              // rows
+              for ( r=0; r < len; r++ ) {
+                rows += '<tr class="ajax-row">'; // new row array
+                // cells
+                for ( c in d[r] ) {
+                  if (typeof(c) === "string") {
+                    rows += '<td>' + d[r][c] + '</td>'; // add each table cell data to row array
+                  }
+                }
+                rows += '</tr>'; // add new row array to rows array
+              }
+              // don't attach the $(rows) because it's difficult to tell old from new data
+              // and no need to trigger an update method, it's done internally
+              return [ total, $(rows), headers ];
+            }
+          },
+          ```
+
+      * Build the table yourself (just return the total number of rows):
+
+          ```js
+          ajaxProcessing: function(data, table){
+            if (data && data.hasOwnProperty('rows')) {
+              var r, row, c, d = data.rows,
+              // total number of rows (required)
+              total = data.total_rows,
+              // all rows: array of arrays; each internal array has the table cell data for that row
+              rows = '',
+              // len should match pager set size (c.size)
+              len = d.length;
+              // this will depend on how the json is set up - see City0.json
+              // rows
+              for ( r=0; r < len; r++ ) {
+                rows += '<tr class="ajax-row">'; // new row array
+                // cells
+                for ( c in d[r] ) {
+                  if (typeof(c) === "string") {
+                    rows += '<td>' + d[r][c] + '</td>'; // add each table cell data to row array
+                  }
+                }
+                rows += '</tr>'; // add new row array to rows array
+              }
+              // find first sortable tbody, then add new rows
+              table.config.$tbodies.eq(0).html(rows);
+              return [ total ];
+            }
+          },
+          ```
+
+* Tablesorter unit testing updates; tests for the following have been added:
+  * `sortStart`, `sortBegin` &amp; `sortEnd` events.
+  * `updateComplete` event.
+  * empty cells: `emptyTo`, empty to `top`, `bottom` &amp; `zero`.
+  * strings in numeric columns: `stringTo`, string to `max`, `min`, `top`, `bottom` &amp; `none`.
+  * `sort` method
+  * table class, table header class &amp; tbody info only class.
 
 ## <a name="m2.9">Version 2.9</a>
+
+#### <a name="v2.9.1">Version 2.9.1</a> (4/13/2013)
+
+* Modified stickyHeaders widget:
+  * Only visible cells within the sticky header will be adjusted
+  * Fixes [issue #278](https://github.com/Mottie/tablesorter/issues/278).
+  * Thanks to [Exinaus](https://github.com/Exinaus) for sharing his code!
+  * This change doesn't fix the lag on a table with a lot of visible columns; I don't have an exact number where it will start lagging, but the one in issue #278 had 68 columns.
 
 #### <a name="v2.9.0">Version 2.9.0</a> (4/12/2013)
 
