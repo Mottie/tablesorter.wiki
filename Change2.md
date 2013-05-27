@@ -4,6 +4,10 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 
 ## <a name="m2.10">Version 2.10</a>
 
+#### <a name="v2.10.3">Version 2.10.3</a> (5/27/2013)
+
+* Updated pager `pageSize` method to properly store the set page size; [fixes #287](https://github.com/Mottie/tablesorter/issues/287).
+
 #### <a name="v2.10">Version 2.10</a> (5/8/2013)
 
 * Filter widget updates:
@@ -108,7 +112,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
       * Fixes [issue #270](https://github.com/Mottie/tablesorter/issues/270).
 
 * **Updated Pager Plugin**
-  * Added all pager plugin options within the [widget options table](http://mottie.github.com/tablesorter/docs/index.html#Widget-options) on the main documentation page.
+  * Added all pager plugin options within the [widget options table](http://mottie.github.io/tablesorter/docs/index.html#Widget-options) on the main documentation page.
   * Added a better example of how to use the `customAjaxUrl` function.
   * Updated the `{page}` tag used withing the `ajaxUrl` option:
       * Previously `{page}` was replaced with a zero-based index of the targetted page number, now this format can also be used `{page+1}`.
@@ -352,7 +356,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
       * The next and last pager arrows will be have the `cssDisabled` class applied when the last row is visible.
       * Additionally, if the number of table rows is less than the pager size, the pager will get the `cssDisabled` class name applied.
       * If false (the default setting), the pager arrows class names will not change.
-      * Please see the updated [pager demo](http://mottie.github.com/tablesorter/docs/example-pager.html) to see this working.
+      * Please see the updated [pager demo](http://mottie.github.io/tablesorter/docs/example-pager.html) to see this working.
 
 #### <a name="v2.0.7">Version 2.0.7</a> (2011-07-17)
 

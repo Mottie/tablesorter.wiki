@@ -2,6 +2,81 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 
 ## <a name="m2.10">Version 2.10</a>
 
+#### <a name="v2.10.3">Version 2.10.3</a> (5/27/2013)
+
+* Updated pager `pageSize` method to properly store the set page size; [fixes #287](https://github.com/Mottie/tablesorter/issues/287).
+
+#### <a name="v2.10.2">Version 2.10.2</a> (5/27/2013)
+
+* The minified scripts are now updated =/.
+
+#### <a name="v2.10.1">Version 2.10.1</a> (5/27/2013)
+
+* Core fixes
+  * Fixed `updateAll` function to properly refresh the widgets.
+  * Added keyboard accessibility
+      * Header cells can now be accessed using the tab key and sorted by pressing enter when they have "focus".
+      * Thanks to [debugwand](https://github.com/debugwand) for sharing the code!
+
+* Filter widget updates:
+  * Added `filter_onlyAvail` option
+      * Updated main &amp; filter demo page docs.
+      * Updated [custom filter demo](http://mottie.github.io/tablesorter/docs/example-widget-filter-custom.html) (see the Discount column).
+      * Fixes [issue #292](https://github.com/Mottie/tablesorter/issues/292).
+      * Thanks to [The Sin-](https://github.com/TheSin-) for sharing the idea and code!
+  * Added `compare` option to various filter formatter functions
+      * This addition was made to the "uiSpinner", "uiSlider", "html5Range", "html5Number" and the new "uiDateCompare" functions
+      * So, for example the html5Number function can be set up as follows:
+
+          ```js
+          filter_formatter : {
+            0: function($cell, indx) {
+              return $.tablesorter.filterFormatter.html5Number( $cell, indx, {
+                value: 1,
+                min: 1,
+                max: 100,
+                delay: true,
+                addToggle: false,
+                exactMatch: false,
+                compare: '>='
+              })
+            }
+          }
+          ```
+
+          now the number type input will allow filtering rows with values greater than or equal to the selected value.
+
+      * Thanks to [The Sin-](https://github.com/TheSin-) for sharing the idea and code in [issue #304](https://github.com/Mottie/tablesorter/issues/304).
+  * The jQuery UI Datepicker range filter formatter code has been updated:
+      * Use the new `uiDateCompare` filter formatter for one input comparisons, or use this `uiDatepicker` update to do comparisons within the two inputs.
+      * The two input now functions so that when the "to" input is empty, all dates greater than the "from" date are shown.
+      * If the "from" input is empty, all dates less than the "to" input date are shown.
+      * Added options `textFrom` (default is `from`) and `textTo` (default is `to`) to allow changing the text label language.
+  * Modified the logical "or" search such that it tries to find an exact match for each "or". For example:
+      * If `"1|2|3"` is entered into the filter, only column cells that exactly match `1`, `2`, or `3` will be visible.
+      * If `"Mike|Br|John"` is entered, only cells with `Mike`, `Br` and `John` will be visible. If you want to include `Bruce`, then use a wild card: `"Mike|Br*|John"`.
+      * To only match content using the logical "or" search, simply add the class name `filter-match` to the header cell, then `"1|2|3"` will show cells with `1`, `11`, `12`, etc.
+      * Updated the [basic filter widget demo](http://mottie.github.io/tablesorter/docs/example-widget-filter.html) to include a "filter-match" column toggle.
+  * Fixed javascript error from improper reference to the "dateFormat". Fixes [issue #306](https://github.com/Mottie/tablesorter/issues/306).
+  * Fixed `$.tablesorter.getFilters()` and `$.tablesorter.setFilters()` functions to work properly when the `filter_columnFilters` option is `false` (do not build filter row).
+  * Fixed filter widget numeric range error introduces in v2.10.0. Sorry =(.
+  * Fixed filter search delay issue, again. =(
+  * Fixed filter widget data comparisons, so now you can type in the filter something like `> 1/1/2010` (using the same date format as the column).
+  * Filter search input placeholders can now be set using jQuery data:
+      * Previously, only a data attribute could contain the filter placeholder text `data-placeholder="Enter something..."`
+      * Another method using script can now be used: `$('.tablesorter th:eq(0)').data('placeholder', 'Enter something...');` (where `eq()` contains a zero-based index of the column).
+  * Optimized filter queries to search already filtered rows if the previous search is contained within the current search. Fulfills part of [issue #313](https://github.com/Mottie/tablesorter/issues/313).
+  * Added a caution note in the filter widget (basic) demo stating the issue with Chrome not rendering search input text properly when previously hidden.
+      * For now, I set the `filter_hideFilters` option to `false` until the source of this problem is determined.
+      * Check out [this demo](http://jsfiddle.net/Mottie/Mjbab/1/) to see the issue (in Chrome); but I think I'm the only one seeing it.
+* Updated the `$.tablesorter.storage()` function
+  * The update is to checking for localStorage browser support.
+  * It should now work properly in iOS with private browsing protection.
+  * Check out [this great summary](https://gist.github.com/paulirish/5558557) of [Modernizr](http://modernizr.com/) updates by Paul Irish.
+* Documentation fixes
+  * Removed `console.log` from the documentation script. Fixes [issue #309](https://github.com/Mottie/tablesorter/issues/309).
+  * Updated all `<button>` elements in the documentation to include a type (`<button type="button">`) to prevent IE from triggering a form submit. Fixes [issue #285](https://github.com/Mottie/tablesorter/issues/285#issuecomment-17991235).
+
 #### <a name="v2.10">Version 2.10</a> (5/8/2013)
 
 * Core changes:
@@ -186,7 +261,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
       * The `uitheme` widget is the first to be applied (priority of `10`) because other widgets that copy/clone the table will need the jQuery UI/Bootstrap class names already applied to the table.
       * The sticky headers widget (priority `60`) is applied after the filter widget (priority `50`), so that it knows to update the filters within the sticky header.
   * Priorities are *optional*, and any widget applied without a priority value will automatically be assigned a priority of `10`.
-  * Updated the [writing custom widgets](http://mottie.github.com/tablesorter/docs/example-widgets.html) demo to show how to add a widget priority.
+  * Updated the [writing custom widgets](http://mottie.github.io/tablesorter/docs/example-widgets.html) demo to show how to add a widget priority.
   * I was planning on adding this in version 3.0, but the need arose sooner with the additions of all of the new widgets.
 
 * **Updated Filter widget**
@@ -208,7 +283,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 
 * **Updated Resizable widget**
   * Added `resizable_addLastColumn` option which allows you to make the last column resizable, essentially making a non-full width table resizable.
-  * Updated [the resizable demo](http://mottie.github.com/tablesorter/docs/example-widget-resizable.html) to show this option.
+  * Updated [the resizable demo](http://mottie.github.io/tablesorter/docs/example-widget-resizable.html) to show this option.
   * The resizable demo also now highlights the non-resizable "Age" column to make it more obvious.
 
 * **Updated Sticky headers widget**
@@ -250,10 +325,10 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
       ```
 
   * Make a table cell uneditable by added the class `no-edit`, set in the `editable_noEdit` option.
-  * Added a [content editable widget demo](http://mottie.github.com/tablesorter/docs/example-widget-editable.html).
+  * Added a [content editable widget demo](http://mottie.github.io/tablesorter/docs/example-widget-editable.html).
 
 * **Added Repeat headers widget**
-  * This widget has always been the example used in the [Writing custom widgets](http://mottie.github.com/tablesorter/docs/example-widgets.html) demo.
+  * This widget has always been the example used in the [Writing custom widgets](http://mottie.github.io/tablesorter/docs/example-widgets.html) demo.
   * It has been updated and now follows the same format as the widget template for tablesorter version 2.9+
   * As written, it will no longer work with tablesorter versions older than 2.8.
   * Only one option for this widget is available:
@@ -283,10 +358,10 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
       });
       ```
 
-  * Added a [scroller widget demo](http://mottie.github.com/tablesorter/docs/example-widget-scroller.html).
+  * Added a [scroller widget demo](http://mottie.github.io/tablesorter/docs/example-widget-scroller.html).
 
 * **Updated Pager Plugin**
-  * Added all pager plugin options within the [widget options table](http://mottie.github.com/tablesorter/docs/index.html#Widget-options) on the main documentation page.
+  * Added all pager plugin options within the [widget options table](http://mottie.github.io/tablesorter/docs/index.html#Widget-options) on the main documentation page.
   * Added a better example of how to use the `customAjaxUrl` function.
   * Updated the `{page}` tag used withing the `ajaxUrl` option:
       * Previously `{page}` was replaced with a zero-based index of the targetted page number, now this format can also be used `{page+1}`.
@@ -302,7 +377,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 
 * **General documentation cleanup &amp; updates**
   * Grouping widget corrections
-  * Updated the [repeat headers widget](http://mottie.github.com/tablesorter/docs/example-widgets.html) to use the newest widget template.
+  * Updated the [repeat headers widget](http://mottie.github.io/tablesorter/docs/example-widgets.html) to use the newest widget template.
 
 ## <a name="m2.8">Version 2.8</a>
 
@@ -312,7 +387,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
   * Renamed the parser to "ignore-articles"
   * Added language support and a few languages
   * Added a method to add custom articles.
-  * Please see the [updated demo](http://mottie.github.com/tablesorter/docs/example-parsers-ignore-articles.html) (also renamed)
+  * Please see the [updated demo](http://mottie.github.io/tablesorter/docs/example-parsers-ignore-articles.html) (also renamed)
   * Thanks for [thezoggy](https://github.com/thezoggy) for feedback.
 * Fixed a bug in the grouping widget demo:
   * The "priority (letter)" column was incorrectly parsing the data which, for some reason, worked in some browsers.
@@ -337,21 +412,21 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
   * This widget was added to a subfolder named `widgets` within the `js` directory.
   * A group header is added, after sorting a column, which groups rows that match the selector.
   * Selectors include whole words, letters, numbers and dates (year, month, day, weekday and time).
-  * Check out [the demo](http://mottie.github.com/tablesorter/docs/example-widget-grouping.html) and get more details on how to use the widget there.
+  * Check out [the demo](http://mottie.github.io/tablesorter/docs/example-widget-grouping.html) and get more details on how to use the widget there.
   * Thanks to [Brian Ghidinelli](http://www.ghidinelli.com/) for sharing his custom widget code.
 
 * Added multiple parsers
-  * [Month](http://mottie.github.com/tablesorter/docs/example-parsers-dates.html)
-  * [Two digit year](http://mottie.github.com/tablesorter/docs/example-parsers-dates.html) (mmddyy, ddmmyy and yymmdd)
-  * [Weekday](http://mottie.github.com/tablesorter/docs/example-parsers-dates.html)
-  * [Date library](http://mottie.github.com/tablesorter/docs/example-parsers-dates.html) (sugar &amp; datejs)
+  * [Month](http://mottie.github.io/tablesorter/docs/example-parsers-dates.html)
+  * [Two digit year](http://mottie.github.io/tablesorter/docs/example-parsers-dates.html) (mmddyy, ddmmyy and yymmdd)
+  * [Weekday](http://mottie.github.io/tablesorter/docs/example-parsers-dates.html)
+  * [Date library](http://mottie.github.io/tablesorter/docs/example-parsers-dates.html) (sugar &amp; datejs)
   * ISO 8601 date by [Sean Ellingham](https://github.com/seanellingham) (no demo, yet)
-  * [Metric prefixes](http://mottie.github.com/tablesorter/docs/example-parsers-metric.html)
+  * [Metric prefixes](http://mottie.github.io/tablesorter/docs/example-parsers-metric.html)
   * [Ignore leads](example-parsers-ignore-leads.html) parser (ignores "A", "An" and "The" in titles)
-  * [Inputs, checkbox and select parsers](http://mottie.github.com/tablesorter/docs/example-widget-grouping.html). These parsers automatically update on element changes, but requires jQuery 1.7+.
+  * [Inputs, checkbox and select parsers](http://mottie.github.io/tablesorter/docs/example-widget-grouping.html). These parsers automatically update on element changes, but requires jQuery 1.7+.
 
 * Tablesorter's "update" method now checks if a column sort has been enabled or disabled:
-  * Please note that the sorter precendence (order of priority) is still inforced ([reference](http://mottie.github.com/tablesorter/docs/example-options-headers.html)).
+  * Please note that the sorter precendence (order of priority) is still inforced ([reference](http://mottie.github.io/tablesorter/docs/example-options-headers.html)).
   * So, for example, if you add a "sorter-false" class name to the header, it will disable the column sort if **no** jQuery data, metadata, headers option or other `"sorter-{some parser}" class name is already in place.
   * To make sure a column becomes disabled, set it's jQuery data, then update:
 
@@ -364,7 +439,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
   * This is also related to [issue #262](https://github.com/Mottie/tablesorter/issues/262).
 
 * Custom parsers detection now has higher priority over default parsers:
-  * If your custom parser just has an `is()` check that only returns false, nothing will change. You can still set the parser using jQuery data, metadata, the `headers` option or header class name as usual (in this [order of priority](http://mottie.github.com/tablesorter/docs/example-parsers-class-name.html)).
+  * If your custom parser just has an `is()` check that only returns false, nothing will change. You can still set the parser using jQuery data, metadata, the `headers` option or header class name as usual (in this [order of priority](http://mottie.github.io/tablesorter/docs/example-parsers-class-name.html)).
   * What this means is that if you wrote a custom parser with an `is()` check (which tests the string and returns a boolean where `true` shows a match for your parser), it would have previously been checked after all of the default parsers were checked.
   * Now the automatic parser detection works in reverse, from newest (custom parsers) to oldest (default parsers). So the default text and digit parsers will always be checked last.
 
@@ -483,9 +558,9 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 
 * Updated the currency parser to ignore formatting (commas, decimals and spaces) when detecting the column parser.
 * Updated the natural sort regex to better work with scientific notation and alphanumerics with the number first - see [this issue](https://github.com/overset/javascript-natural-sort/issues/8).
-* Reverted code to only add a colgroup if the [`widthFixed`](http://mottie.github.com/tablesorter/docs/#widthfixed) option is `true` and no colgroup exists. Fixes issues [#238](https://github.com/Mottie/tablesorter/issues/238) and [#239](https://github.com/Mottie/tablesorter/issues/239).
+* Reverted code to only add a colgroup if the [`widthFixed`](http://mottie.github.io/tablesorter/docs/#widthfixed) option is `true` and no colgroup exists. Fixes issues [#238](https://github.com/Mottie/tablesorter/issues/238) and [#239](https://github.com/Mottie/tablesorter/issues/239).
 * Added a tablesorter namespace to all bound events. Fixes [issue #233](https://github.com/Mottie/tablesorter/issues/233).
-* Added a [`filterReset`](http://mottie.github.com/tablesorter/docs/#filterreset) method which is the same code executed when the [`filter_reset`](http://mottie.github.com/tablesorter/docs/#widget-filter-reset) element is clicked.
+* Added a [`filterReset`](http://mottie.github.io/tablesorter/docs/#filterreset) method which is the same code executed when the [`filter_reset`](http://mottie.github.io/tablesorter/docs/#widget-filter-reset) element is clicked.
 * Added a `pageSet` method to the pager which allows you to easily change the pager page (see [issue #231](https://github.com/Mottie/tablesorter/issues/231)):
 
     ```javascript
@@ -503,7 +578,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
   * At this time you cannot combine different operators. So, `>= 100 AND <= 200` will not work, use the range filter operator (`100 - 200`) instead.
   * Using the `|` (or operator) was previously undocumented, but useable.
   * This was also requested in [issue #166](https://github.com/Mottie/tablesorter/issues/166).
-* Added a new filter widget option named [`filter_formatter`](http://mottie.github.com/tablesorter/docs/#widget-filter-formatter):
+* Added a new filter widget option named [`filter_formatter`](http://mottie.github.io/tablesorter/docs/#widget-filter-formatter):
   * This option allows you to add custom selectors into the filter row.
   * Because of the amount of coding, new files named "jquery.tablesorter.widgets-filter-formatter.js" and "filter.formatter.css" were added. They include code to add jQuery UI and HTML5 controls via the filter_formatter option.
   * Filter formatter functions include: "uiSpinner", "uiSlider", "uiRange" (uiSlider ranged), "uiDatepicker" (range only), "html5Number", "html5Range" and "html5Color".
@@ -552,7 +627,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 * Added `"updateRows"` method which is the exact same as `"update"`, but needed due to issues with Prototype. See [issue #217](https://github.com/Mottie/tablesorter/issues/217).
 * Added `pageSize` method to change the pager page size more easily. See [issue #218](https://github.com/Mottie/tablesorter/issues/218).
 * Added a method to disable specific columns in the resizable widget.
-  * Disable a column using jQuery data, metadata, the `headers` option, or header class name (`resizable-false`); to see a full list of methods, see the [updated demo](http://mottie.github.com/tablesorter/docs/example-widget-resizable.html).
+  * Disable a column using jQuery data, metadata, the `headers` option, or header class name (`resizable-false`); to see a full list of methods, see the [updated demo](http://mottie.github.io/tablesorter/docs/example-widget-resizable.html).
   * Enhancement request from [issue #215](https://github.com/Mottie/tablesorter/issues/215).
 * Added [filter widget change log](https://github.com/Mottie/tablesorter/wiki/Change3) to the wiki pages.
 * Added a config variable `config.columns`:
@@ -600,12 +675,12 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 * Added `onRenderTemplate` option:
  * This is a function that is called after the template string has been built, but before the template string is applied to the header and before the onRenderHeader function is called.
  * The onRenderTemplate function receives a column index and template string parameters. The template string, from the headerTemplate option, will already have the {icon} and {content} tags replaced; it's just a string of formatted HTML. When done manipulating this string, return it.
- * Check out the [demo here](http://mottie.github.com/tablesorter/docs/example-option-render-template.html).
+ * Check out the [demo here](http://mottie.github.io/tablesorter/docs/example-option-render-template.html).
 * Updated `uitheme` widget
   * The `uitheme` setting is no longer required, use the `theme` option instead.
   * When using the `bootstrap` or `jui` theme, just add the name to the `theme` option: e.g. `theme: "bootstrap"`.
   * The `uitheme` widget option will still work, but if the theme name exists within `$.tablesorter.themes` it will override the `uitheme` option.
-  * Look at the [theme demo](http://mottie.github.com/tablesorter/docs/themes.html) source for a better example.
+  * Look at the [theme demo](http://mottie.github.io/tablesorter/docs/themes.html) source for a better example.
 * Fixed `sortReset` bug - see [issue #167](https://github.com/Mottie/tablesorter/issues/167).
 * Fixed an issue with the pager resetting to the first page after every sort.
 * Fixed javascript errors popping up when initializing the plugin on an empty table. Fixes [issue #206](https://github.com/Mottie/tablesorter/issues/206).
@@ -699,7 +774,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 
 * Added `sortReset` method.
   * This event can be triggered on the table and it will reset all sorts.
-  * Added a [demo](http://mottie.github.com/tablesorter/docs/example-method-sortreset.html).
+  * Added a [demo](http://mottie.github.io/tablesorter/docs/example-method-sortreset.html).
   * Fullfills enhancement request from [issue #](https://github.com/Mottie/tablesorter/issues/163).
 * Added a live LESS theme demo at [codepen.io](http://codepen.io/Mottie/pen/eqBbn).
 * Fixed QtWebkit browsers (includes Safari &amp; Arora) error when running jQuery v1.8+:
@@ -777,7 +852,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
   * Fixed something, somewhere to fix [issue #128](https://github.com/Mottie/tablesorter/issues/128) LOL... darn you IE!
   * Updated the `widthFixed` option to set the column widths as a percentage instead of pixels to better resize the table dynamically.
   * Updated the script so that data-column attributes are no longer removed from disabled columns. This fixes an issue where `filter-false` doesn't apply to disabled columns.
-  * Updated the `widgets` option so that the order of widgets no longer matters. The array now is sorted in reverse alphabetical order, but the zebra widget is always applied last. [See the table here](http://mottie.github.com/tablesorter/docs/index.html#Widget-options).
+  * Updated the `widgets` option so that the order of widgets no longer matters. The array now is sorted in reverse alphabetical order, but the zebra widget is always applied last. [See the table here](http://mottie.github.io/tablesorter/docs/index.html#Widget-options).
   * Updated the `$.tablesorter.isDigit()` function to ensure that no errors pop up when giving it an element of type number. Fix for [issue #121](https://github.com/Mottie/tablesorter/pull/121).
   * Updated the natural sort function to better sort numbers with leading zeros. See [this issue](https://github.com/overset/javascript-natural-sort/issues/6) for more details.
   * Updated the code to always check that the `sortList` option contains numeric values. See [issue #127](https://github.com/Mottie/tablesorter/issues/127).
@@ -828,7 +903,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
     * Access the widgets using `$.tablesorter.widgets`.
     * Get the desired widget code using `$.tablesorter.getWidgetById("widget_name")`.
     * Apply all selected widgets from the `widgets` option directly using `$.tablesroter.applyWidget(table, initialize);`, where `initialize` is a boolean indicating to run the widget's `init` function versus the `format` function. This is the same as triggering [applyWidgets](file:///C:/Repos/tablesorter/docs/index.html#applywidgets) on the table.
-    * All widgets now have a `remove` function which when called will remove the widget from the table, see the [writing custom widgets](http://mottie.github.com/tablesorter/docs/example-widgets.html) demo page for an example.
+    * All widgets now have a `remove` function which when called will remove the widget from the table, see the [writing custom widgets](http://mottie.github.io/tablesorter/docs/example-widgets.html) demo page for an example.
     * Updated the `destroy` method to call all widget's remove function, if it exists.
     * Added a method to refresh widgets:
       * Trigger this method using `$('table').trigger('refreshWidgets', [doAll, dontapply]);`, or call it directly using `$.tablesorter.refreshWidgets(table, doAll, dontapply)`
@@ -836,7 +911,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
       * When done removing widgets, the widget re-initializes the currently selected widgets, unless the `dontapply` parameter is `true` leaving the table widget-less.
       * Note that if the `widgets` option has any named widgets, they will be re-applied to the table when it gets resorted. So if you want to completely remove all widgets from the table, also clear out the widgets option `$('table')[0].config.widgets = [];`
       * Enhancement request from [issue #112](https://github.com/Mottie/tablesorter/issues/112).
-    * Added a [jQuery compatibility table](http://mottie.github.com/tablesorter/docs/#Widget-options) to the WidgetOptions section to show the limitations of each widget. See [issue #124](https://github.com/Mottie/tablesorter/issues/124).
+    * Added a [jQuery compatibility table](http://mottie.github.io/tablesorter/docs/#Widget-options) to the WidgetOptions section to show the limitations of each widget. See [issue #124](https://github.com/Mottie/tablesorter/issues/124).
 
 * Columns widget updates:
   * The column class names from the `widgetOptions.columns` option can now be applied to the header row (including the sticky header) and footer row.
@@ -911,9 +986,9 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 
 * UITheme widget updated to be more generalized:
   * This widget will now apply a jQuery UI or Bootstrap theme. It was designed to me extendable to other platforms.
-  * Added a [Bootstrap](http://mottie.github.com/tablesorter/docs/example-widget-bootstrap-theme.html) theme demo. This demo also includes the filter widget with the pager plugin to show their interaction and other styling possibilities.
+  * Added a [Bootstrap](http://mottie.github.io/tablesorter/docs/example-widget-bootstrap-theme.html) theme demo. This demo also includes the filter widget with the pager plugin to show their interaction and other styling possibilities.
   * To extend the uitheme widget to other platforms, add/extend the theme in the `$.tablesorter.themes` variable contained in the jquery.tablesorter.widgets.js file.
-  * To add either a jQuery UI or Bootstrap theme to the table, set it up as follows (also see the [jQuery UI](http://mottie.github.com/tablesorter/docs/example-widget-ui-theme.html) or [Bootstrap](http://mottie.github.com/tablesorter/docs/example-widget-bootstrap-theme.html) demo):
+  * To add either a jQuery UI or Bootstrap theme to the table, set it up as follows (also see the [jQuery UI](http://mottie.github.io/tablesorter/docs/example-widget-ui-theme.html) or [Bootstrap](http://mottie.github.io/tablesorter/docs/example-widget-bootstrap-theme.html) demo):
 
     ```javascript
     $("table").tablesorter({
@@ -934,7 +1009,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 
 * Zebra widget updates:
   * It will no longer apply to nested tables. Fix for [issue #98](https://github.com/Mottie/tablesorter/issues/98) and also fixed by [styson](https://github.com/styson) in [issue #116](https://github.com/Mottie/tablesorter/pull/116). Thanks!
-  * The zebra widget is needed if using the bootstrap striped theme. See the [Bootstrap](http://mottie.github.com/tablesorter/docs/example-widget-bootstrap-theme.html) demo for an example. Fixes [issue #111](https://github.com/Mottie/tablesorter/issues/111).
+  * The zebra widget is needed if using the bootstrap striped theme. See the [Bootstrap](http://mottie.github.io/tablesorter/docs/example-widget-bootstrap-theme.html) demo for an example. Fixes [issue #111](https://github.com/Mottie/tablesorter/issues/111).
   * The tbody is no longer hidden (or removed) when applying row class names. It appears to not change the speed significantly. But please feel free to report any speed issues.
   * Added a remove function method.
 
@@ -1004,7 +1079,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 
 * Filter widget search will now update on table updates. Fix for [issue #86](https://github.com/Mottie/tablesorter/issues/86).
 * Fixed errors when entering invalid regex into the filter widget search input. Fix for [issue #87](https://github.com/Mottie/tablesorter/issues/87).
-* Removed unnecessary semi-colons from the unicode characters in the [sorting accented characters demo](http://mottie.github.com/tablesorter/docs/example-locale-sort.html).
+* Removed unnecessary semi-colons from the unicode characters in the [sorting accented characters demo](http://mottie.github.io/tablesorter/docs/example-locale-sort.html).
 * Added a [Language](https://github.com/Mottie/tablesorter/wiki/Language) wiki page which contains the character equivalent code for different languages (well only for Polish so far).
 
 #### <a name="v2.3.7">Version 2.3.7</a> (6/3/2012)
@@ -1018,13 +1093,13 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 #### <a name="v2.3.6">Version 2.3.6</a> (6/1/2012)
 
 * Made the following enhancements to the filter widget:
-  * Include placeholder text in the filter input boxes by adding `data-placeholder` with the text to the header cell; e.g. `data-placeholder="First Name"`. See the examples in the [filter widget demo](http://mottie.github.com/tablesorter/docs/example-widget-filter.html).
+  * Include placeholder text in the filter input boxes by adding `data-placeholder` with the text to the header cell; e.g. `data-placeholder="First Name"`. See the examples in the [filter widget demo](http://mottie.github.io/tablesorter/docs/example-widget-filter.html).
   * Exact match added. Add a quote (single or double) to the end of the string to find an exact match. In the first column enter `Clark"` to only find "Clark" and not "Brandon Clark".
   * Wild cards added:
      * `?` (question mark) finds any single non-space character.<br>In the discount column, adding `1?%` in the filter will find all percentages between "10%" and "19%". In the last column, `J?n` will find "Jun" and "Jan".
      * `*` (asterisk) finds multiple non-space characters.<br>In the first column below Enter `Br*` will find multiple names starting with "Br". Now add a space at the end, and "Bruce" will not be included in the results.
   * Regex added. Search columns using regex. For example enter `/20[^0]\d/` in the last column to find all date greater than 2009.
-  * Added `filter_functions` option which allows you to add a select dropdown to the specified column that either gathers the options from the column contents or obtains options from custom function settings. Additionally, you can use this option to apply a custom filter function to the column. For more details, see the new [custom filter widget demo](http://mottie.github.com/tablesorter/docs/example-widget-filter-custom.html).
+  * Added `filter_functions` option which allows you to add a select dropdown to the specified column that either gathers the options from the column contents or obtains options from custom function settings. Additionally, you can use this option to apply a custom filter function to the column. For more details, see the new [custom filter widget demo](http://mottie.github.io/tablesorter/docs/example-widget-filter-custom.html).
 
 #### <a name="v2.3.5">Version 2.3.5</a> (5/28/2012)
 
@@ -1060,14 +1135,14 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
   * This should fix the "filter-false" problem reported in [issue #73](https://github.com/Mottie/tablesorter/issues/73),
   * and fix [issue #74](https://github.com/Mottie/tablesorter/issues/74) with setting parsers by class name.
 * Performance improvements:
-  * Modified the zebra and columns widget to use document fragments to modify changes to the table. I didn't log all of the times, but there was a speed increase in reported time when using the [triggered events](http://mottie.github.com/tablesorter/docs/example-triggers.html) demo (1022 rows).
+  * Modified the zebra and columns widget to use document fragments to modify changes to the table. I didn't log all of the times, but there was a speed increase in reported time when using the [triggered events](http://mottie.github.io/tablesorter/docs/example-triggers.html) demo (1022 rows).
   * Changed the `shortDate` parser to cache header information.
 * Updated multiple demos to show how to set some options using jQuery data, class names, etc.
-  * [Date format](http://mottie.github.com/tablesorter/docs/example-option-date-format.html).
-  * [Lock sort order](http://mottie.github.com/tablesorter/docs/example-options-headers-locked.html).
-  * [Initial sort order](http://mottie.github.com/tablesorter/docs/example-options-headers-order.html).
-  * [Set parser by class name](http://mottie.github.com/tablesorter/docs/example-parsers-class-name.html).
-  * [Disable filter widget](http://mottie.github.com/tablesorter/docs/example-widget-filter.html). NOTE: this widget uses the `getData()` function that doesn't exist in the original tablesorter.
+  * [Date format](http://mottie.github.io/tablesorter/docs/example-option-date-format.html).
+  * [Lock sort order](http://mottie.github.io/tablesorter/docs/example-options-headers-locked.html).
+  * [Initial sort order](http://mottie.github.io/tablesorter/docs/example-options-headers-order.html).
+  * [Set parser by class name](http://mottie.github.io/tablesorter/docs/example-parsers-class-name.html).
+  * [Disable filter widget](http://mottie.github.io/tablesorter/docs/example-widget-filter.html). NOTE: this widget uses the `getData()` function that doesn't exist in the original tablesorter.
 
 #### <a name="v2.3.2">Version 2.3.2</a> (5/11/2012)
 
@@ -1080,9 +1155,9 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 * Fixed filter widget not working in v2.3.1. It was actually a problem with getting jQuery data breaking the widget. 
 * The first tbody can now be an info block.
   * Change suggested by [kristerkari](https://github.com/kristerkari) in [pull request #68](https://github.com/Mottie/tablesorter/pull/68).
-  * Updated [multiple tbodies demo](http://mottie.github.com/tablesorter/docs/example-multiple-tbodies.html).
+  * Updated [multiple tbodies demo](http://mottie.github.io/tablesorter/docs/example-multiple-tbodies.html).
 * The zebra and column widgets should now properly ignore info blocks (it was missing periods in the class selectors!).
-* Text extracted from table cells is now automatically trimmed of extra spaces, tabs and carriage returns. If these elements are important to you, then please refer to the [advanced use custom parser demo](http://mottie.github.com/tablesorter/docs/example-parsers-advanced.html) which allows you to access the table cell `$(cell)` directly.
+* Text extracted from table cells is now automatically trimmed of extra spaces, tabs and carriage returns. If these elements are important to you, then please refer to the [advanced use custom parser demo](http://mottie.github.io/tablesorter/docs/example-parsers-advanced.html) which allows you to access the table cell `$(cell)` directly.
 * Fixed and/or updated a bunch of demos:
   * Demos that include jQuery UI seem to need jQuery v1.4+ now or script errors will completely break the plugin. Updated ui theme and sticky headers widget demos.
   * Render headers demo now targets the div wrapping header cell contents. Previously it was a span.
@@ -1094,18 +1169,18 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
   * Apparently Dean Edwards packer now breaks the minified version, so I switched to using Uglify.
   * I prefer Google Closure Complier but it completely removes the eval needed to get multi-column sorting to work unless the "Whitespace only" mode is used and results in a file 2k larger than the Uglify version.
 * Modified header settings to now check for settings with the following priority: jQuery data > metadata > headers option > header class name > overall option. Added:
-  * [`dateFormat`](http://mottie.github.com/tablesorter/docs/index.html#dateformat)
-  * [`lockedOrder`](http://mottie.github.com/tablesorter/docs/index.html#headers) - no demo.
-  * [`sortInitialOrder`](http://mottie.github.com/tablesorter/docs/index.html#sortinitialorder)
-  * [`filter`](http://mottie.github.com/tablesorter/docs/index.html#headers) widget - no demo.
-* Added the ability to set the `sortList` via jQuery data. See the updated [sortList](http://mottie.github.com/tablesorter/docs/index.html#sortlist) documents on how to use it 
+  * [`dateFormat`](http://mottie.github.io/tablesorter/docs/index.html#dateformat)
+  * [`lockedOrder`](http://mottie.github.io/tablesorter/docs/index.html#headers) - no demo.
+  * [`sortInitialOrder`](http://mottie.github.io/tablesorter/docs/index.html#sortinitialorder)
+  * [`filter`](http://mottie.github.io/tablesorter/docs/index.html#headers) widget - no demo.
+* Added the ability to set the `sortList` via jQuery data. See the updated [sortList](http://mottie.github.io/tablesorter/docs/index.html#sortlist) documents on how to use it 
 * Fixed date parsers (isoDate, usLongDate, shortDate and time) which did not handle empty cell data properly.
 
 #### <a name="v2.3">Version 2.3</a> (5/8/2012)
 
 * Added ability to sort all columns under a header cell that spans multiple columns.
   * Previously clicking on the header cell would only sort the left-most column.
-  * Added a [demo](http://mottie.github.com/tablesorter/docs/example-header-column-span.html).
+  * Added a [demo](http://mottie.github.io/tablesorter/docs/example-header-column-span.html).
 * Added support for "Content-type: application/xhtml+xml". Fix for [issue #62](https://github.com/Mottie/tablesorter/issues/62). Thanks to [MelTraX](https://github.com/MelTraX) for the fix!
 * Added `delayInit` option:
   * This option delays parsing of all table cell data until the user initializes a sort.
@@ -1113,7 +1188,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
   * Enhancement suggested by [MelTraX](https://github.com/MelTraX) in [issue #66](https://github.com/Mottie/tablesorter/issues/66).
 * Column parsers & settings can now be set using jQuery data.
   * This setting has a higher priority than metadata: jQuery data > metadata > headers option > header class name > overall setting.
-  * This applies to the [parsers](http://mottie.github.com/tablesorter/docs/index.html#parsers), [stringTo](http://mottie.github.com/tablesorter/docs/index.html#stringto) and [emptyTo](http://mottie.github.com/tablesorter/docs/index.html#emptyto) options.
+  * This applies to the [parsers](http://mottie.github.io/tablesorter/docs/index.html#parsers), [stringTo](http://mottie.github.io/tablesorter/docs/index.html#stringto) and [emptyTo](http://mottie.github.io/tablesorter/docs/index.html#emptyto) options.
 * Nested tables will no longer be targeted inappropriately - change value of `selectorHeaders` to `"> thead th"`. Fix for [issue #65](https://github.com/Mottie/tablesorter/issues/65). Thanks to [MelTraX](https://github.com/MelTraX) for sharing some code!
 * Reordered parsers to detect other numeric parsers before the general one. Fix for [issue #64](https://github.com/Mottie/tablesorter/issues/64).
 * Completed minor document corrections, general code cleanup, optimization and removal of a global variable.
@@ -1124,7 +1199,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 
 * Sorting algorithm replaced with naturalSort.js. Suggestion by [alisonatwork](https://github.com/alisonatwork) in [issue #58](https://github.com/Mottie/tablesorter/issues/58).
 * Non-sorting tbodies with "tablesorter-infoOnly" class name should no longer sort internal rows.
-* Added a [multiple tbodies sorting demo](http://mottie.github.com/tablesorter/docs/example-multiple-tbodies.html).
+* Added a [multiple tbodies sorting demo](http://mottie.github.io/tablesorter/docs/example-multiple-tbodies.html).
 
 #### <a name="v2.2.1">Version 2.2.1</a> (5/4/2012)
 
@@ -1135,7 +1210,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 * Multiple tbody sorting:
   * Each tbody within a table will now sort separately.
   * To add in a non-sorting tbody, add the class "tablesorter-infoOnly", modifiable by the new `cssInfoBlock` option
-  * See the main document's [options table](http://mottie.github.com/tablesorter/docs/index.html#options) for an example.
+  * See the main document's [options table](http://mottie.github.io/tablesorter/docs/index.html#options) for an example.
   * **NOTE** The pager plugin will only be applied to the first tbody as always. I may work on modifying this behavior in the future, if I can figure out the best implementation.
 * Added `ignoreCase` option:
   * When `true` (default), text character case is ignored during sorting.
@@ -1143,7 +1218,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 * Added `textSorter` option:
   * This option allows using a custom text sorter (e.g. naturalSort.js).
   * Suggestion by [alisonatwork](https://github.com/alisonatwork) in [issue #58](https://github.com/Mottie/tablesorter/issues/58).
-  * [New demo](http://mottie.github.com/tablesorter/docs/example-option-custom-sort.html) added.
+  * [New demo](http://mottie.github.io/tablesorter/docs/example-option-custom-sort.html) added.
 * Modified `sortLocaleCompare` option:
   * This option no longer switches the sort to use the `String.localeCompare` method.
   * When this option is `true`, the text parsed from table cells will convert accented characters to their equivalent to allow the alphanumeric sort to properly sort.
@@ -1179,14 +1254,14 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 * Fixed a problem with empty table cells returning an empty string instead of parsing the cell - needed when there is HTML like an input tag to process. Reverted the change accidently added back in version 2.1.15.
 * Added a resort flag that when set to false, it will prevent the resorting of the table when "update", "updateCell" or "addRows" is called. Use the appropriate format below:
   * *update*: `$('table').trigger('update', [false]);
-  * *updateCell*: `$('table').trigger('updateCell', [ this, false ]);` - see the [updating a table cell](http://mottie.github.com/tablesorter/docs/example-update-cell.html) demo.
-  * *addRows*: `$('table').trigger('addRows', [$row, false]);` - see the [adding table rows](http://mottie.github.com/tablesorter/docs/example-add-rows.html) demo.
+  * *updateCell*: `$('table').trigger('updateCell', [ this, false ]);` - see the [updating a table cell](http://mottie.github.io/tablesorter/docs/example-update-cell.html) demo.
+  * *addRows*: `$('table').trigger('addRows', [$row, false]);` - see the [adding table rows](http://mottie.github.io/tablesorter/docs/example-add-rows.html) demo.
 
 #### <a name="v2.1.18">Version 2.1.18</a> (4/23/2012)
 
 * When the sticky headers widget is applied to a table with multiple header rows, adding the class name `sticky-false` to any header row will prevent it from becoming sticky. Thanks to [megatom](https://github.com/megatom) for the suggestion in [issue #52](https://github.com/Mottie/tablesorter/issues/52#issuecomment-5261303)!
 * Updated filter widget css to better work with twitter's bootstrap. Fix per [issue #54](https://github.com/Mottie/tablesorter/issues/54). Thanks [thezoggy](https://github.com/thezoggy)!
-* Modified the green theme arrows; see the [columns style widget](http://mottie.github.com/tablesorter/docs/example-widget-columns.html) demo and choose the green theme to see the change. I've included the PSD files as well.
+* Modified the green theme arrows; see the [columns style widget](http://mottie.github.io/tablesorter/docs/example-widget-columns.html) demo and choose the green theme to see the change. I've included the PSD files as well.
 
 #### <a name="v2.1.17">Version 2.1.17</a> (4/21/2012)
 
@@ -1212,7 +1287,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
       * headers option `headers : { 0 : { empty : 'top' } }`.
       * header class name `class="empty-top"`.
       * Overall `emptyTo` option.
-  * Updated the [sorting empty cells](http://mottie.github.com/tablesorter/docs/example-option-sort-empty.html) demo.
+  * Updated the [sorting empty cells](http://mottie.github.io/tablesorter/docs/example-option-sort-empty.html) demo.
   * Fix for [issue #48](https://github.com/Mottie/tablesorter/issues/48).
 
 * Add `stringTo` option in version 2.1.16. This options sets the string value for all of the numerical columns.
@@ -1227,7 +1302,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
       * headers option `headers : { 0 : { string : 'top' } }`.
       * header class name `class="string-top"`.
       * Overall `stringTo` option.
-  * Updated the [text strings in numerical sort](http://mottie.github.com/tablesorter/docs/example-options-headers-digits-strings.html).
+  * Updated the [text strings in numerical sort](http://mottie.github.io/tablesorter/docs/example-options-headers-digits-strings.html).
   * Fix for [issue #50](https://github.com/Mottie/tablesorter/issues/50).
 
 * Fixed sticky header widget to now include multiple rows. Fix for [issue #52](https://github.com/Mottie/tablesorter/issues/52).
@@ -1240,16 +1315,16 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 
 #### <a name="v2.1.14">Version 2.1.14</a> (4/17/2012)
 
-* Updated "shortDate" parser to include the time, if provided. I've also updated the [Changing the date format](http://mottie.github.com/tablesorter/docs/example-option-date-format.html) demo with a few times.
+* Updated "shortDate" parser to include the time, if provided. I've also updated the [Changing the date format](http://mottie.github.io/tablesorter/docs/example-option-date-format.html) demo with a few times.
 
 #### <a name="v2.1.13">Version 2.1.13</a> (4/17/2012)
 
-* Modified "digit" parser to not remove alphabetical characters as it was breaking the [text strings in numerical sort](http://mottie.github.com/tablesorter/docs/example-options-headers-digits-strings.html) functionality.
+* Modified "digit" parser to not remove alphabetical characters as it was breaking the [text strings in numerical sort](http://mottie.github.io/tablesorter/docs/example-options-headers-digits-strings.html) functionality.
 
 #### <a name="v2.1.12">Version 2.1.12</a> (4/16/2012)
 
 * Modified digit parser to assume numbers wrapped in parenthesis are negative numbers.
-  * Updated the [Dealing with Digits](http://mottie.github.com/tablesorter/docs/example-option-digits.html) demo.
+  * Updated the [Dealing with Digits](http://mottie.github.io/tablesorter/docs/example-option-digits.html) demo.
   * Enhancement from [issue #47](https://github.com/Mottie/tablesorter/issues/47), thanks to [timkingman](https://github.com/timkingman) for sharing the code!
 * Updated "digit" parser to remove extraneous characters before parsing. This change makes the "digit" parser essentially work the same as the "currency" parser.
 * Updated some regex to increase parsing speed. See [this jsperf](http://jsperf.com/replace-string-vs-regex/6).
@@ -1297,7 +1372,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 
 * Pager updates
   * Updated pager css. It wasn't targeting the pager block correctly.
-  * Moved pager into the thead and/or tfoot in the [pager ajax demo](http://mottie.github.com/tablesorter/docs/example-pager-ajax.html).
+  * Moved pager into the thead and/or tfoot in the [pager ajax demo](http://mottie.github.io/tablesorter/docs/example-pager-ajax.html).
   * The pager plugin ajax method should now only target the header column text (not the pager) and first footer row when updating the header text.
 * Sticky Header widget &amp; table css updated:
   * Modified styles to add a border instead of using the row background; `border-spacing` css set to zero.
@@ -1371,7 +1446,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 * Fixed an issue with `sortRestart` not working properly.
   * In turn, `sortReset`, `lockOrder` and `sortInitialOrder` were modified with this change and were made sure to all work properly.
   * The `sortInitialOrder` will work in either the main options or specifically within the headers option when a particular column needs a different initial sort order.
-  * Added a [sortReset/sortRestart](http://mottie.github.com/tablesorter/docs/example-option-sortreset-sortrestart.html) demo.
+  * Added a [sortReset/sortRestart](http://mottie.github.io/tablesorter/docs/example-option-sortreset-sortrestart.html) demo.
   * Resolves [issue #30](https://github.com/Mottie/tablesorter/issues/29).
 * Updated pager plugin to better work with the sticky header widget.
 
@@ -1380,7 +1455,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 * Added `selectorRemove` option
  * Any table row with this css class will be removed from the table prior to updating the table contents.
  * The reason this was added was in case a widget or some other script adds rows to the table for styling, or something else. If a table update is triggered (`$(table).trigger('update');`), all rows in the table will be included in the update.
- * The [writing custom widgets](http://mottie.github.com/tablesorter/docs/example-widgets.html) demo has been updated to include this class name.
+ * The [writing custom widgets](http://mottie.github.io/tablesorter/docs/example-widgets.html) demo has been updated to include this class name.
  * The pager plugin update also uses this to remove the row added by the new `fixedHeight` option.
  * It's default value is `tr.remove-me`, so it can be modified to remove more than just rows.
 
@@ -1388,7 +1463,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 
 * Pager plugin update
   * Ajax
-    * The pager plugin will now interact with a database via JSON. See [demo here](http://mottie.github.com/tablesorter/docs/example-pager-ajax.html).
+    * The pager plugin will now interact with a database via JSON. See [demo here](http://mottie.github.io/tablesorter/docs/example-pager-ajax.html).
     * Added `ajaxUrl` option which contains the variables `{page}` and `{size}` which will be replaced by the plugin to obtain that data.
 
         ```javascript
@@ -1560,7 +1635,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 * Widgets should no longer be applied twice when an initial sort direction is added. Fix for [issue #21](https://github.com/Mottie/tablesorter/issues/21).
 * Modified Green theme:
   * The Green theme sort direction icon is now applied to only the first span it encounters inside the header. The UI theme adds a second span for it's icon.
-  * Essentially to fix [this demo](http://mottie.github.com/tablesorter/docs/example-widget-ui-theme.html) which allows switching between all of the themes.
+  * Essentially to fix [this demo](http://mottie.github.io/tablesorter/docs/example-widget-ui-theme.html) which allows switching between all of the themes.
 * Modified the UI theme to now add a div that wraps all of the header cell content to allow positioning of the sort direction icon.
 
 #### <a name="v2.0.25.2">Version 2.0.25.2</a> (2012-1-27)
@@ -1610,7 +1685,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 * Added a Resizable Column widget
   * At this time, this widget allows resizing the column widths from the header.
   * The column widths are not saved, but if I did consider saving the widths to local storage. I just didn't get around to doing it.
-  * [Demo page](http://mottie.github.com/tablesorter/docs/example-widget-resizable.html) added.
+  * [Demo page](http://mottie.github.io/tablesorter/docs/example-widget-resizable.html) added.
 * Reorganized the next demo links, located at the bottom of every demo page, to match the order on the main document page.
 
 #### <a name="v2.0.23">Version 2.0.23</a> (2011-10-18)
@@ -1619,7 +1694,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
  * The settings are now "mmddyyyy", "ddmmyyyy", and "yyyymmdd".
  * Changed the date separator to include any of the following: slash, dash, period, comma, space(s) or tab.
  * The date format parser will only work with a four digit year.
- * Added a [demo page](http://mottie.github.com/tablesorter/docs/example-option-date-format.html).
+ * Added a [demo page](http://mottie.github.io/tablesorter/docs/example-option-date-format.html).
 * The parser format function is now passed the cell content, table, cell node and cell index: `format(s, table, cell, cellIndex){}`.
 
 #### <a name="v2.0.22.1">Version 2.0.22.1</a> (2011-10-15)
@@ -1696,11 +1771,11 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 * Added code in attempt to clear the table headers between multiple tables - fix for [issue #2](https://github.com/Mottie/tablesorter/issues/2).
 * Cleaned up some code and wrapped the widget code to prevent conflicts with other javascript libraries.
 * Updated the columns widget:
-  * Added css examples to the [demo](http://mottie.github.com/tablesorter/docs/example-widget-columns.html).
+  * Added css examples to the [demo](http://mottie.github.io/tablesorter/docs/example-widget-columns.html).
   * Removed the `widgetColumns` option from the core, but it is still used by the widget - the way it is used hasn't changed.
 * Updated the uitheme widget:
   * Added `widgetUitheme` option - used by the widget, but not included in the core. See the demo for a better example.
-  * Example added to the [uitheme widget demo](http://mottie.github.com/tablesorter/docs/example-widget-columns.html).
+  * Example added to the [uitheme widget demo](http://mottie.github.io/tablesorter/docs/example-widget-columns.html).
 
 #### <a name="v2.0.18.1">Version 2.0.18.1</a> (2011-09-14)
 
@@ -1740,7 +1815,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 * Reverted the changes made in 2.0.13 and added checks to prevent errors.
 * Allowed sorting an empty table which would then automatically sort its contents when the table is updated.
 * Modified "Update" and "UpdateCell" methods to automatically resort the table using the existing sort.
-* Updated the [Initializing tablesorter on an empty table](http://mottie.github.com/tablesorter/docs/example-empty-table.html) demo and [Updating a table cell](http://mottie.github.com/tablesorter/docs/example-update-cell.html).
+* Updated the [Initializing tablesorter on an empty table](http://mottie.github.io/tablesorter/docs/example-empty-table.html) demo and [Updating a table cell](http://mottie.github.io/tablesorter/docs/example-update-cell.html).
 
 #### <a name="v2.0.13">Version 2.0.13</a> (2011-08-19)
 
@@ -1763,7 +1838,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
         });
         ```
 
-   * Updated the [Dealing with markup inside cells](http://mottie.github.com/tablesorter/docs/example-option-text-extraction.html) demo.
+   * Updated the [Dealing with markup inside cells](http://mottie.github.io/tablesorter/docs/example-option-text-extraction.html) demo.
    * Thanks to Eugene Ivakhiv for reporting this issue to my attention in my blog.
 
 #### <a name="v2.0.11">Version 2.0.11</a> (2011-08-04)
@@ -1771,8 +1846,8 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 * Added the ability to set a column parser using a class name
    * When setting the parser, start the class name with "sorter-" followed by the parser name, e.g. "sorter-text" or "sorter-digit"
    * The column can be disabled by setting the class name to "sorter-false"
-   * [Demo page](http://mottie.github.com/tablesorter/docs/example-parsers-class-name.html) included.
-   * Custom parsers can also be used - see the updated [writing custom parsers demo](http://mottie.github.com/tablesorter/docs/example-parsers.html).
+   * [Demo page](http://mottie.github.io/tablesorter/docs/example-parsers-class-name.html) included.
+   * Custom parsers can also be used - see the updated [writing custom parsers demo](http://mottie.github.io/tablesorter/docs/example-parsers.html).
 
 #### <a name="v2.0.10">Version 2.0.10</a> (2011-07-31)
 
@@ -1780,7 +1855,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
    * When sorting columns with numeric values, by default any non-numeric or empty cells are treated as if they have a zero value. This puts the text between negative and positive values in a column.
    * Adding `string : "max+"` to the `headers` option will now treat any non-numeric table cells as if they have a maxiumum positive value (a value greater than the maximum positive value in the column).
    * Adding `string : "max-"` to the `headers` option will now treat any non-numeric table cells as if they have a maxiumum negative value (a value greater than the maximum negative value in the column).
-   * See the "[Dealing with text strings in numeric sorts](http://mottie.github.com/tablesorter/docs/example-options-headers-digits-strings.html)" demo for a better visual example.
+   * See the "[Dealing with text strings in numeric sorts](http://mottie.github.io/tablesorter/docs/example-options-headers-digits-strings.html)" demo for a better visual example.
 * Changed UI theme widget code to use "ui-widget-header" instead of "ui-widget-default" to better match the themes.
 * Renamed changelog.markdown to changelog.txt to prevent downloading when clicking on the link
 
@@ -1789,8 +1864,8 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 * Added a jQuery UI theme and widget example. To apply the jQuery UI theme:
    * Include any jQuery UI theme on your page.
    * Add the base tablesorter ui theme (located in css/ui directory)
-   * Add the jQuery UI theme widget code found on [this example page](http://mottie.github.com/tablesorter/docs/example-ui-theme.html). This demo page includes the UI theme switcher.
-* Added a header index to the `onRenderHeader` function to make it easier to target specific header cells for modification. See the [render header example](http://mottie.github.com/tablesorter/docs/example-option-render-header.html) for an example.
+   * Add the jQuery UI theme widget code found on [this example page](http://mottie.github.io/tablesorter/docs/example-ui-theme.html). This demo page includes the UI theme switcher.
+* Added a header index to the `onRenderHeader` function to make it easier to target specific header cells for modification. See the [render header example](http://mottie.github.io/tablesorter/docs/example-option-render-header.html) for an example.
 * Pager plugin updates:
    * Removed the `separator` option and added an `output` option which allows you to completely customize the output string.
    * In the `output` string, include any of the following variables:
@@ -1805,7 +1880,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
       * The next and last pager arrows will be have the `cssDisabled` class applied when the last row is visible.
       * Additionally, if the number of table rows is less than the pager size, the pager will get the `cssDisabled` class name applied.
       * If false (the default setting), the pager arrows class names will not change.
-      * Please see the updated [pager demo](http://mottie.github.com/tablesorter/docs/example-pager.html) to see this working.
+      * Please see the updated [pager demo](http://mottie.github.io/tablesorter/docs/example-pager.html) to see this working.
 
 #### <a name="v2.0.8">Version 2.0.8</a> (2011-07-21)
 
@@ -1816,7 +1891,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 
 #### <a name="v2.0.7">Version 2.0.7</a> (2011-07-17)
 
-* Added "pagerChange" and "pagerComplete" events to the pager plugin which trigger on the table. See the [pager demo](http://mottie.github.com/tablesorter/docs/example-pager.html) for an example on how to bind to them.
+* Added "pagerChange" and "pagerComplete" events to the pager plugin which trigger on the table. See the [pager demo](http://mottie.github.io/tablesorter/docs/example-pager.html) for an example on how to bind to them.
 * Added the "sortAppend" since the option was there, but apparently the code wasn't.
 * Added missing documentation from [my blog post](http://wowmotty.blogspot.com/2011/06/jquery-tablesorter-missing-docs.html)
  * This included a few new example pages: apply widgets, child rows, render header, sort append and zebra widget.

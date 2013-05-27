@@ -4,6 +4,64 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 
 ## <a name="m2.10">Version 2.10</a>
 
+#### <a name="v2.10.2">Version 2.10.2</a> (5/27/2013)
+
+* The minified scripts are now updated =/.
+
+#### <a name="v2.10.1">Version 2.10.1</a> (5/27/2013)
+
+* Filter widget updates:
+  * Added `filter_onlyAvail` option
+      * Updated main &amp; filter demo page docs.
+      * Updated [custom filter demo](http://mottie.github.io/tablesorter/docs/example-widget-filter-custom.html) (see the Discount column).
+      * Fixes [issue #292](https://github.com/Mottie/tablesorter/issues/292).
+      * Thanks to [The Sin-](https://github.com/TheSin-) for sharing the idea and code!
+  * Added `compare` option to various filter formatter functions
+      * This addition was made to the "uiSpinner", "uiSlider", "html5Range", "html5Number" and the new "uiDateCompare" functions
+      * So, for example the html5Number function can be set up as follows:
+
+          ```js
+          filter_formatter : {
+            0: function($cell, indx) {
+              return $.tablesorter.filterFormatter.html5Number( $cell, indx, {
+                value: 1,
+                min: 1,
+                max: 100,
+                delay: true,
+                addToggle: false,
+                exactMatch: false,
+                compare: '>='
+              })
+            }
+          }
+          ```
+
+          now the number type input will allow filtering rows with values greater than or equal to the selected value.
+
+      * Thanks to [The Sin-](https://github.com/TheSin-) for sharing the idea and code in [issue #304](https://github.com/Mottie/tablesorter/issues/304).
+  * The jQuery UI Datepicker range filter formatter code has been updated:
+      * Use the new `uiDateCompare` filter formatter for one input comparisons, or use this `uiDatepicker` update to do comparisons within the two inputs.
+      * The two input now functions so that when the "to" input is empty, all dates greater than the "from" date are shown.
+      * If the "from" input is empty, all dates less than the "to" input date are shown.
+      * Added options `textFrom` (default is `from`) and `textTo` (default is `to`) to allow changing the text label language.
+  * Modified the logical "or" search such that it tries to find an exact match for each "or". For example:
+      * If `"1|2|3"` is entered into the filter, only column cells that exactly match `1`, `2`, or `3` will be visible.
+      * If `"Mike|Br|John"` is entered, only cells with `Mike`, `Br` and `John` will be visible. If you want to include `Bruce`, then use a wild card: `"Mike|Br*|John"`.
+      * To only match content using the logical "or" search, simply add the class name `filter-match` to the header cell, then `"1|2|3"` will show cells with `1`, `11`, `12`, etc.
+      * Updated the [basic filter widget demo](http://mottie.github.io/tablesorter/docs/example-widget-filter.html) to include a "filter-match" column toggle.
+  * Fixed javascript error from improper reference to the "dateFormat". Fixes [issue #306](https://github.com/Mottie/tablesorter/issues/306).
+  * Fixed `$.tablesorter.getFilters()` and `$.tablesorter.setFilters()` functions to work properly when the `filter_columnFilters` option is `false` (do not build filter row).
+  * Fixed filter widget numeric range error introduces in v2.10.0. Sorry =(.
+  * Fixed filter search delay issue, again. =(
+  * Fixed filter widget data comparisons, so now you can type in the filter something like `> 1/1/2010` (using the same date format as the column).
+  * Filter search input placeholders can now be set using jQuery data:
+      * Previously, only a data attribute could contain the filter placeholder text `data-placeholder="Enter something..."`
+      * Another method using script can now be used: `$('.tablesorter th:eq(0)').data('placeholder', 'Enter something...');` (where `eq()` contains a zero-based index of the column).
+  * Optimized filter queries to search already filtered rows if the previous search is contained within the current search. Fulfills part of [issue #313](https://github.com/Mottie/tablesorter/issues/313).
+  * Added a caution note in the filter widget (basic) demo stating the issue with Chrome not rendering search input text properly when previously hidden.
+      * For now, I set the `filter_hideFilters` option to `false` until the source of this problem is determined.
+      * Check out [this demo](http://jsfiddle.net/Mottie/Mjbab/1/) to see the issue (in Chrome); but I think I'm the only one seeing it.
+
 #### <a name="v2.10">Version 2.10</a> (5/8/2013)
 
 * Filter widget updates:
@@ -74,7 +132,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 
 #### <a name="v2.7.7">Version 2.7.7</a> (2/17/2013)
 
-* Added a [`filterReset`](http://mottie.github.com/tablesorter/docs/#filterreset) method which is the same code executed when the [`filter_reset`](http://mottie.github.com/tablesorter/docs/#widget-filter-reset) element is clicked.
+* Added a [`filterReset`](http://mottie.github.io/tablesorter/docs/#filterreset) method which is the same code executed when the [`filter_reset`](http://mottie.github.io/tablesorter/docs/#widget-filter-reset) element is clicked.
 * Added a range filter to the filter widget.
   * You can now search for a range of values using either of these formats: `10 - 20` or `10 to 20`. Note the space before and after the dash so as to differentiate it from a negative sign.
   * You can also use symbols within the range `10% - 20%` or `$10 - $20`.
@@ -85,7 +143,7 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
   * At this time you cannot combine different operators. So, `>= 100 AND <= 200` will not work, use the range filter operator (`100 - 200`) instead.
   * Using the `|` (or operator) was previously undocumented, but useable.
   * This was also requested in [issue #166](https://github.com/Mottie/tablesorter/issues/166).
-* Added a new filter widget option named [`filter_formatter`](http://mottie.github.com/tablesorter/docs/#widget-filter-formatter):
+* Added a new filter widget option named [`filter_formatter`](http://mottie.github.io/tablesorter/docs/#widget-filter-formatter):
   * This option allows you to add custom selectors into the filter row.
   * Because of the amount of coding, new files named "jquery.tablesorter.widgets-filter-formatter.js" and "filter.formatter.css" were added. They include code to add jQuery UI and HTML5 controls via the filter_formatter option.
   * Filter formatter functions include: "uiSpinner", "uiSlider", "uiRange" (uiSlider ranged), "uiDatepicker" (range only), "html5Number", "html5Range" and "html5Color".
