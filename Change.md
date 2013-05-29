@@ -2,6 +2,11 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 
 ## <a name="m2.10">Version 2.10</a>
 
+#### <a name="v2.10.4">Version 2.10.4</a> (5/28/2013)
+
+* Added `stickyHeadersInit` event, which is triggered on the table after the sticky headers widget has completed initializing.
+* Filtering child rows should now work properly; [fixes #306](https://github.com/Mottie/tablesorter/issues/306).
+
 #### <a name="v2.10.3">Version 2.10.3</a> (5/27/2013)
 
 * Updated pager `pageSize` method to properly store the set page size; [fixes #287](https://github.com/Mottie/tablesorter/issues/287).

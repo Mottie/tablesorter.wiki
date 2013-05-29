@@ -1,6 +1,7 @@
 ### Navigation
 
 * [[Home]]
+* [[FAQ]]
 * [[Language]]
 * [Change Log](https://github.com/Mottie/tablesorter/wiki/Change)
 * [Change Log (Pager)](https://github.com/Mottie/tablesorter/wiki/Change2)
