@@ -24,7 +24,7 @@ Use these demos to try out the available options.
 * [Add a spacer after groups of same content](http://jsfiddle.net/Mottie/abkNM/10/) (updated 6/2/2012); see [StackOverflow](http://stackoverflow.com/questions/9251256/jquery-tablesorter-possible-to-group-sorted-rows/9355781#9355781).
 * [Control the filter widget select externally](http://jsfiddle.net/Mottie/abkNM/11/)
 * [Filter widget - date range select](http://jsfiddle.net/Mottie/abkNM/12/)
-* [Filter widget - save filters on reload](http://jsfiddle.net/Mottie/abkNM/17/); see [issue #146](https://github.com/Mottie/tablesorter/issues/146).
+* [Filter widget - save filters on reload](http://jsfiddle.net/Mottie/abkNM/898/); see [issue #146](https://github.com/Mottie/tablesorter/issues/146).
 * [Filter widget - filter toggle buttons](http://jsfiddle.net/Mottie/abkNM/182/embedded/result/) - allows multiple filters; see [StackOverflow](http://stackoverflow.com/questions/13440772/tablesorter-sort-multiple-checkboxes-multiple-columns/13514749).
 
 ### Sorting
