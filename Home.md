@@ -34,6 +34,7 @@ Use these demos to try out the available options.
 * [Disable sorting when less than a minimum number of rows are present](http://jsfiddle.net/Mottie/abkNM/179/) and [remove ALL styling](http://jsfiddle.net/Mottie/abkNM/180/); see [issue #209](https://github.com/Mottie/tablesorter/issues/209).
 * Change sorter to emulate [sugar.js' sort](http://sugarjs.com/sorting) ([demo](http://jsfiddle.net/Mottie/abkNM/189/); see [issue #212](https://github.com/Mottie/tablesorter/issues/212#issuecomment-12081478)).
 * [Sort and filter multiple tables at once](http://jsfiddle.net/Mottie/abkNM/897/).
+* [Sort a column containing a range of numbers](http://jsfiddle.net/Mottie/abkNM/901/) -  from [this StackOverflow](http://stackoverflow.com/questions/16852837/range-of-numbers-in-a-column-with-tablesorter) question.
 
 ### Misc
 * [A basic demo](http://jsfiddle.net/Mottie/vCTHw/729/) that totals up columns and rows - it utilizes multiple tbodies in the table
