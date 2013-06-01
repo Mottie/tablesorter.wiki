@@ -36,7 +36,7 @@ Use these demos to try out the available options.
 * [Sort and filter multiple tables at once](http://jsfiddle.net/Mottie/abkNM/897/).
 
 ### Misc
-* [A basic demo](http://jsfiddle.net/Mottie/vCTHw/417/) that totals up columns and rows - it utilizes multiple tbodies in the table
+* [A basic demo](http://jsfiddle.net/Mottie/vCTHw/729/) that totals up columns and rows - it utilizes multiple tbodies in the table
 * [Handling rowspans](http://jsfiddle.net/Mottie/abkNM/14/) in the data area of the table by replacing them with single cells
 * Dealing with [anchors inside of a table with stickyHeaders](http://jsfiddle.net/Mottie/abkNM/896/) (Updated for version 2.4).
 * Initializing & applying zebra widget [within jQuery UI tabs](http://jsfiddle.net/Mottie/abkNM/794/).
