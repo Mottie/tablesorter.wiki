@@ -4,6 +4,16 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 
 ## <a name="m2.10">Version 2.10</a>
 
+#### <a name="v2.10.8">Version 2.10.8</a> (6/3/2013)
+
+* Updated filter widget &amp; filter_formatter:
+  * Added a new `filter_defaultAttrib` which points to the default `'data-value'` attribute in the table header which will contain the filter's default (starting) value and *will override* any set values within the filter_formatter functions. Updated the [custom filter widget function demo age column](http://mottie.github.io/tablesorter/docs/example-widget-filter-custom.html) to show this in action.
+  * The `$.tablesorter.setFilter()` method now properly updates the filter formatter elements when set.
+  * The `uiDateCompare` and `uiDatepicker` functions now adds a time of 11:59:59 to the "to" date or when a "less than" comparison is made so as to include all times within that selected day.
+  * The `defaultDate` option (not `date` option, sorry) of the `uiDateCompare` now properly sets the value upon initialization.
+  * The `from` and `to` options of the `uiDatepicker` now properly sets those values properly upon initialization.
+  * Fixes [issue #321](https://github.com/Mottie/tablesorter/issues/321).
+
 #### <a name="v2.10.6">Version 2.10.6</a> (5/30/2013)
 
 * Added `skipTest` options to the HTML5 filter formatter functions. Fixes [issue #307](https://github.com/Mottie/tablesorter/issues/307).
