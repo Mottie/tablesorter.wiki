@@ -1,5 +1,3 @@
-# FAQ
-
 #**List of FAQ**
 
 * <a href="#sort-once">Why does my column only sort once?</a>
