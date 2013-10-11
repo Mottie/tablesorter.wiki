@@ -2,6 +2,32 @@ Milestones: <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8
 
 # Pager Change Log
 
+## <a name="m2.11">Version 2.11</a>
+
+#### <a name="v2.11">Version 2.11.0</a> (10/10/2013)
+
+* Fixed the `removeRows` option error when set to `true`.
+* The pager now stores any object returned by the `ajaxProcessing` function in `table.config.pager.ajaxData`
+  * The object should contain attributes for `total` (numeric), `headers` (array) and `rows` (array of arrays).
+  * A replacement `output` option can also be loaded via this method and must be included in the `output` attribute (i.e. `ajaxData.output`).
+  * Additional attributes are also available to the output display by using the attribute key wrapped in curly brackets (e.g. `{extra}` from `ajaxData.extra`).
+  * Additional attributes can also be objects or arrays and can be accessed via the output string as `{extra:0}` (for arrays) or `{extra:key}` for objects.
+  * The page number is processed first, so it would be possible to use this string `{extra:{page}}` (`{page}` is a one-based index), or if you need a different value use `{page+1}` (zero-based index plus any number), or `{page-1}` (zero-based index minus any number).
+  * For more details, please see [issue #326](https://github.com/Mottie/tablesorter/issues/326).
+  * Thanks @camallen for the suggestions &amp; feedback!
+* The "updateComplete" event should now properly trigger after an ansynchronous ajax call has completed. Fixes [issue #343](https://github.com/Mottie/tablesorter/issues/343).
+* Added a new `savePages` option
+  * Requires requires the `$.tablesorter.storage` script within the `jquery.tablesorter.widget.js` file to work properly.
+  * When `true`, it saves pager page & size if the storage script is loaded (requires $.tablesorter.storage in jquery.tablesorter.widgets.js).
+  * The pager will continue to function properly without the storage script, it just won't save the current page or pager size.
+  * Fulfills enhancement request from [issue #345](https://github.com/Mottie/tablesorter/issues/345).
+* Removed table update when using ajax with a server that is already doing all of the work. Fixes [issue #372](https://github.com/Mottie/tablesorter/issues/372) &amp; [issue #361](https://github.com/Mottie/tablesorter/issues/361). Thanks @sbine!
+* Merged in change to count table th length after ajaxProcessing ([pull #383](https://github.com/Mottie/tablesorter/pull/383)). Thanks @harryxu!
+* Reverted changes made in [pull #349](https://github.com/Mottie/tablesorter/pull/349) as the error row was not showing because the urls did not exactly equal each other.
+* Child rows within the pager will now properly display/hide. Fixes [issue #348](https://github.com/Mottie/tablesorter/issues/348).
+* Merged in fix for pager redundant ajax requests ([pull #336](https://github.com/Mottie/tablesorter/pull/336)). Thanks @camallen!
+* Merged in fix for pager totalRows check ([pull #324](https://github.com/Mottie/tablesorter/pull/324)). Thanks @camallen!
+
 ## <a name="m2.10">Version 2.10</a>
 
 #### <a name="v2.10.3">Version 2.10.3</a> (5/27/2013)
