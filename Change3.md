@@ -1,6 +1,13 @@
-Milestones: <a href="#m2.11">2.11</a> | <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.3">2.3</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0.6">2.0.6+ (fork created)</a>
+Milestones: <a href="#m2.12">2.12</a> | <a href="#m2.11">2.11</a> | <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.3">2.3</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0.6">2.0.6+ (fork created)</a>
 
 # Filter Widget Change Log
+
+## <a name="m2.12">Version 2.12</a>
+
+#### <a name="v2.12">Version 2.12</a> (10/18/2013)
+
+* Should now properly initialize when the pager plugin/widget is used with ajax and/or the `filter_serversideFiltering` option is `true`. Fixes [issue #388](https://github.com/Mottie/tablesorter/issues/388).
+* Please note that the select dropdowns still sort using the natural sort algorithm, but since it is using the function directly, empty cells will not sort based on the `emptyTo` option. If this is a big problem, let me know!
 
 ## <a name="m2.11">Version 2.11</a>
 
