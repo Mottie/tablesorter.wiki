@@ -4,6 +4,12 @@ Milestones: <a href="#m2.13">2.13</a> | <a href="#m2.12">2.12</a> | <a href="#m2
 
 ## <a name="m2.13">Version 2.13</a>
 
+#### <a name="v2.13.1">Version 2.13.1</a> (10/31/2013)
+
+* Fixed filter widget issues
+  * filter indexing will now be correct, even if a "tablesorter-filter" input/select doesn't exist in the filter row
+  * Already parsed filters (filter-formatter) will not attempt to reparse the value; problem was caused by parsed dates.
+
 #### <a name="v2.13">Version 2.13</a> (10/30/2013)
 
 * Removed triggered change event to fix [issue #400](https://github.com/Mottie/tablesorter/issues/400).
