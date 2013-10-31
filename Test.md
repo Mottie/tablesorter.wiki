@@ -2,4 +2,4 @@
 
 ## test h2
 
-[See gollum issue #619](https://github.com/github/gollum/issues/619)
+[See gollum issue #619](https://github.com/gollum/gollum/issues/619)

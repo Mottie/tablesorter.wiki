@@ -1,6 +1,16 @@
-Milestones: <a href="#m2.12">2.12</a> | <a href="#m2.11">2.11</a> | <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0">2.0.6+ (fork created)</a>
+Milestones: <a href="#m2.13">2.13</a> | <a href="#m2.12">2.12</a> | <a href="#m2.11">2.11</a> | <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0">2.0.6+ (fork created)</a>
 
 # Pager Change Log
+
+## <a name="m2.13">Version 2.13</a>
+
+#### <a name="v2.13">Version 2.13</a> (10/30/2013)
+
+* Added pager `countChildRows` option (plugin &amp; widget)
+  * When `true`, the pager treats child rows as if it were a parent row and strictly enforces showing only the set number of pager rows.
+  * This can cause problems as a child row may not appear associated with its parent, may be split across pages or possibly distort the table layout if the parent or child row contain row or cell spans.
+  * When `false` the pager always includes the child row with its parent, ignoring the set pager size.
+  * See [issue #396](https://github.com/Mottie/tablesorter/issues/396).
 
 ## <a name="m2.12">Version 2.12</a>
 
