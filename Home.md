@@ -17,7 +17,7 @@ Use these demos to try out the available options.
 * [php number format sort](http://jsfiddle.net/Mottie/abkNM/8/) (updated 6/2/2012) - currency symbol follows the value (thanks to [locationRoura](http://wowmotty.blogspot.com/2011/06/jquery-tablesorter-missing-docs.html#bc_0_34B))
 * [Parse two digit years](http://jsfiddle.net/Mottie/abkNM/25/) (using "ddmmyy" format).
 * [Parse metric numbers](http://jsfiddle.net/Mottie/abkNM/382/) (including binary sizes, e.g. 1 Mb)
-* [Parse Dates with Sugar](http://jsfiddle.net/Mottie/abkNM/427/); see [issue #247](https://github.com/Mottie/tablesorter/issues/247).
+* [Parse Dates with Sugar](http://jsfiddle.net/Mottie/abkNM/1446/); see [issue #247](https://github.com/Mottie/tablesorter/issues/247).
 
 ### Widgets
 * [Automatic Row numbering](http://jsfiddle.net/Mottie/abkNM/9/)
