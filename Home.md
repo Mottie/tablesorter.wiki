@@ -44,4 +44,4 @@ Use these demos to try out the available options.
 * [Custom pager controls](http://jsfiddle.net/Mottie/4mVfu/411/) - from of [this StackOverflow question](http://stackoverflow.com/q/16841861/145346).
 
 ### Plugins (3rd party)
-* [quicksearch](https://github.com/riklomas/quicksearch) plugin - [with pager](http://jsfiddle.net/Mottie/ZFZNF/3/) &amp; [without pager](http://jsfiddle.net/Mottie/ZFZNF/4/).
+* [quicksearch](https://github.com/riklomas/quicksearch) plugin - [with pager](http://jsfiddle.net/Mottie/ZFZNF/16/) &amp; [without pager](http://jsfiddle.net/Mottie/ZFZNF/15/).
