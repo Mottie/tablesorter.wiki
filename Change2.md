@@ -4,6 +4,20 @@ Milestones: <a href="#m2.13">2.13</a> | <a href="#m2.12">2.12</a> | <a href="#m2
 
 ## <a name="m2.13">Version 2.13</a>
 
+#### <a name="v2.13.3">Version 2.13.3</a> (11/9/2013)
+
+* Pager (plugin/widget)
+  * Fixed initial filter settings when using pager ajax. Fixes [issue #388](https://github.com/Mottie/tablesorter/issues/388).
+  * Fixed ajax pager not recognizing column sorting. Fixes [issue #408](https://github.com/Mottie/tablesorter/issues/408).
+  * The core plugin now remove rows from table when using pager ajax. Fixes [issue #411](https://github.com/Mottie/tablesorter/issues/411).
+
+#### <a name="v2.13.2">Version 2.13.2</a> (11/2/2013)
+
+* Updated pager &amp; filter widget to work when the pager `countChildRows` option is `true`:
+  * Filter widget now properly added a "filtered" class to child rows
+  * Pager plugin & widget now properly calculate a correct total number of rows
+  * See [issue #396](https://github.com/Mottie/tablesorter/issues/396).
+
 #### <a name="v2.13">Version 2.13</a> (10/30/2013)
 
 * Added pager `countChildRows` option (plugin &amp; widget)

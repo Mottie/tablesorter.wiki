@@ -20,7 +20,7 @@ Use these demos to try out the available options.
 * [Parse Dates with Sugar](http://jsfiddle.net/Mottie/abkNM/1446/); see [issue #247](https://github.com/Mottie/tablesorter/issues/247).
 
 ### Widgets
-* [Automatic Row numbering](http://jsfiddle.net/Mottie/abkNM/9/)
+* Automatic Row numbering ([with pager](http://jsfiddle.net/Mottie/4mVfu/1162/) &amp; [without pager](http://jsfiddle.net/Mottie/abkNM/9/)); see [StackOverflow](http://stackoverflow.com/questions/18763027/jquery-tablesorter-index-column-insert).
 * [Add a spacer after groups of same content](http://jsfiddle.net/Mottie/abkNM/10/) (updated 6/2/2012); see [StackOverflow](http://stackoverflow.com/questions/9251256/jquery-tablesorter-possible-to-group-sorted-rows/9355781#9355781).
 * [Control the filter widget select externally](http://jsfiddle.net/Mottie/abkNM/11/)
 * [Filter widget - date range select](http://jsfiddle.net/Mottie/abkNM/12/)
