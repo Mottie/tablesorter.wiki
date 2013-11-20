@@ -1,6 +1,23 @@
-Milestones: <a href="#m2.13">2.13</a> | <a href="#m2.12">2.12</a> | <a href="#m2.11">2.11</a> | <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.3">2.3</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0.6">2.0.6+ (fork created)</a>
+Milestones: <a href="#m2.14">2.14</a> | <a href="#m2.13">2.13</a> | <a href="#m2.12">2.12</a> | <a href="#m2.11">2.11</a> | <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.3">2.3</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0.6">2.0.6+ (fork created)</a>
 
 # Filter Widget Change Log
+
+## <a name="m2.14">Version 2.14</a>
+
+#### <a name="v2.14.0">Version 2.14.0</a> (11/19/2013)
+
+* Setting a filter to build a select no longer causes an error. Fixes [issue #421](https://github.com/Mottie/tablesorter/issues/421).
+* Added `filter_saveFilters` option
+  * When `true`, this option saves the current filters using the storage utility (local storage with cookie fallback).
+  * This option is set to `false` by default.
+  * See [issue #388](https://github.com/Mottie/tablesorter/issues/388).
+* Allow multiple external filter inputs
+  * The `$.tablesorter.filter.bindSearch( $table, $external )` function now allows binding searches using the built-in functioning.
+  * The bind search function will unbind any previously bound `keyup` and `search` event listeners on the `$external` elements.
+  * External inputs must not have a `tablesorter-filter` class to distinguish them from internal filters.
+  * If not using the `filter_anyMatch` option, external filters can be set to target specific columns by including a `data-column` attribute.
+  * See the new [filter external inputs demo](http://mottie.github.io/tablesorter/docs/example-widget-filter-external-inputs.html).
+* Filter reset button clicks will again trigger a `filterReset` event. Fixes [issue #423](https://github.com/Mottie/tablesorter/issues/423).
 
 ## <a name="m2.13">Version 2.13</a>
 

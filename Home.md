@@ -9,23 +9,33 @@ Use these demos to try out the available options.
 ## More demos
 
 ### Parsers
-* [Dynamic checkbox sorting](http://jsfiddle.net/Mottie/abkNM/163/) (12/25/2012); [updated for jQuery 1.7+](http://jsfiddle.net/Mottie/abkNM/542/) (3/21/2013).
-* [Dynamic checkbox sorting w/pager plugin](http://jsfiddle.net/Mottie/abkNM/165/).
-* [Dynamic input value sorting](http://jsfiddle.net/Mottie/abkNM/4/).
-* [Title parser](http://jsfiddle.net/Mottie/abkNM/5/) - Ignore "The", "A" and "An" in book and movie titles.
-* Sort feet/inches &amp; fractions - [basic demo](http://jsfiddle.net/Mottie/abkNM/6/) &amp; [full demo](http://jsfiddle.net/Mottie/abkNM/154/) - these demos were made to answer this [StackOverflow question](http://stackoverflow.com/questions/9451777/jquery-tablesorter-parser-for-height-and-fractions).
-* [php number format sort](http://jsfiddle.net/Mottie/abkNM/8/) (updated 6/2/2012) - currency symbol follows the value (thanks to [locationRoura](http://wowmotty.blogspot.com/2011/06/jquery-tablesorter-missing-docs.html#bc_0_34B))
-* [Parse two digit years](http://jsfiddle.net/Mottie/abkNM/25/) (using "ddmmyy" format).
-* [Parse metric numbers](http://jsfiddle.net/Mottie/abkNM/382/) (including binary sizes, e.g. 1 Mb)
-* [Parse Dates with Sugar](http://jsfiddle.net/Mottie/abkNM/1446/); see [issue #247](https://github.com/Mottie/tablesorter/issues/247).
+* Forms
+  * [Dynamic checkbox sorting](http://jsfiddle.net/Mottie/abkNM/163/) (12/25/2012); [updated for jQuery 1.7+](http://jsfiddle.net/Mottie/abkNM/542/) (3/21/2013).
+  * [Dynamic checkbox sorting w/pager plugin](http://jsfiddle.net/Mottie/abkNM/165/).
+  * [Dynamic input value sorting](http://jsfiddle.net/Mottie/abkNM/4/).
+
+* Dates
+  * [Parse two digit years](http://jsfiddle.net/Mottie/abkNM/25/) (using "ddmmyy" format).
+  * [Parse Dates with Sugar](http://jsfiddle.net/Mottie/abkNM/1446/); see [issue #247](https://github.com/Mottie/tablesorter/issues/247).
+  * [Parse Month &amp; Weekday](http://jsfiddle.net/Mottie/abkNM/1541/).
+
+* Other
+  * [Currency Number (php) format](http://jsfiddle.net/Mottie/abkNM/8/) (updated 6/2/2012) - currency symbol follows the value (thanks to [locationRoura](http://wowmotty.blogspot.com/2011/06/jquery-tablesorter-missing-docs.html#bc_0_34B))
+  * Feet/inches &amp; fractions - [basic demo](http://jsfiddle.net/Mottie/abkNM/6/) &amp; [full demo](http://jsfiddle.net/Mottie/abkNM/154/) - these demos were made to answer this [StackOverflow question](http://stackoverflow.com/questions/9451777/jquery-tablesorter-parser-for-height-and-fractions).
+  * [File types](http://jsfiddle.net/Mottie/abkNM/1542/)
+  * [Metric numbers](http://jsfiddle.net/Mottie/abkNM/382/) (including binary sizes, e.g. 1 Mb)
+  * [Title parser](http://jsfiddle.net/Mottie/abkNM/5/) - Ignore "The", "A" and "An" in book and movie titles.
 
 ### Widgets
-* Automatic Row numbering ([with pager](http://jsfiddle.net/Mottie/4mVfu/1162/) &amp; [without pager](http://jsfiddle.net/Mottie/abkNM/9/)); see [StackOverflow](http://stackoverflow.com/questions/18763027/jquery-tablesorter-index-column-insert).
-* [Add a spacer after groups of same content](http://jsfiddle.net/Mottie/abkNM/10/) (updated 6/2/2012); see [StackOverflow](http://stackoverflow.com/questions/9251256/jquery-tablesorter-possible-to-group-sorted-rows/9355781#9355781).
-* [Control the filter widget select externally](http://jsfiddle.net/Mottie/abkNM/11/)
-* [Filter widget - date range select](http://jsfiddle.net/Mottie/abkNM/12/)
-* [Filter widget - save filters on reload](http://jsfiddle.net/Mottie/abkNM/898/); see [issue #146](https://github.com/Mottie/tablesorter/issues/146).
-* [Filter widget - filter toggle buttons](http://jsfiddle.net/Mottie/abkNM/182/embedded/result/) - allows multiple filters; see [StackOverflow](http://stackoverflow.com/questions/13440772/tablesorter-sort-multiple-checkboxes-multiple-columns/13514749).
+* Filter Widget
+  * [External Control of filter widget select](http://jsfiddle.net/Mottie/abkNM/11/)
+  * [Date range select](http://jsfiddle.net/Mottie/abkNM/12/)
+  * [Save filters on reload](http://jsfiddle.net/Mottie/abkNM/898/); see [issue #146](https://github.com/Mottie/tablesorter/issues/146).
+  * [Filter toggle buttons](http://jsfiddle.net/Mottie/abkNM/182/embedded/result/) - allows multiple filters; see [StackOverflow](http://stackoverflow.com/questions/13440772/tablesorter-sort-multiple-checkboxes-multiple-columns/13514749).
+
+* Other
+  * Automatic Row numbering ([with pager](http://jsfiddle.net/Mottie/4mVfu/1162/) &amp; [without pager](http://jsfiddle.net/Mottie/abkNM/9/)); see [StackOverflow](http://stackoverflow.com/questions/18763027/jquery-tablesorter-index-column-insert).
+  * [Add a spacer after groups of same content](http://jsfiddle.net/Mottie/abkNM/10/) (updated 6/2/2012); see [StackOverflow](http://stackoverflow.com/questions/9251256/jquery-tablesorter-possible-to-group-sorted-rows/9355781#9355781).
 
 ### Sorting
 * Block sort (set sorter false) on a variable number of columns by [setting header class name](http://stackoverflow.com/a/9592289/145346) or [setting the `headers` option](http://jsfiddle.net/Mottie/abkNM/13/); see [issue #205](https://github.com/Mottie/tablesorter/issues/205).
