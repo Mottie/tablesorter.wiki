@@ -1,8 +1,9 @@
 #**List of FAQ**
 
 * <a href="#sort-once">Why does my column only sort once?</a>
+* <a href="#zebra">Why doesn't the zebra widget work in tabs, popups or dialog boxes?</a>
 
-#**<a name="sort-once">Why does my column only sort once?</a>**
+##**<a name="sort-once">Why does my column only sort once?</a>**
 
 There are various reasons why this could happen, but the most often it is due to an incorrect parser being set.
 
@@ -59,4 +60,34 @@ $('table').tablesorter({
         1 : { sorter : 'dates' }
     }
 });
+```
+
+If your issue doesn't seem related to this, then please check the development console (Press F12 in the browser, while on the problematic page), then 
+
+##**<a name="zebra">Why doesn't the zebra widget work in tabs, popups or dialog boxes?</a>**
+
+The zebra widget only alternates class names on every *visible* row. So when tablesorter is inside of a tab, popup or dialog that isn't visible when the zebra widget is applied (tablesorter initialization), the table and all of its rows are hidden. So that means the zebra widget find any visible rows and ends up not adding any class names.
+
+The easiest solution would be to use the tab, popup or dialog callback which is executed when it becomes visible. Since there are so many, I'm only going to show an example using jQuery UI widgets. For tabs, do the following:
+
+```js
+$("#tabs").on("tabsactivate", function(event, ui){
+	// make sure zebra widget is applied
+	// after the tab becomes active
+	ui.newPanel.find('table').trigger('applyWidgets');
+});
+```
+
+and for the jQuery UI Dialog, do this:
+
+```js
+$('#dialog')
+	// initialize dialog widget
+	.dialog()
+	// use open callback to update the zebra widget
+	.on("dialogopen", function(event, ui){
+		// make sure zebra widget is applied after
+		// the dialog is visible
+		$(this).find('table').trigger('applyWidgets');
+	});
 ```
