@@ -4,6 +4,13 @@ Milestones: <a href="#m2.14">2.14</a> | <a href="#m2.13">2.13</a> | <a href="#m2
 
 ## <a name="m2.14">Version 2.14</a>
 
+#### <a name="v2.14.1">Version 2.14.1</a> (11/22/2013)
+
+* Filter widget
+  * External inputs bound using the filter `bindSearch` function now clear on the "filterReset" event.
+  * Replace `Array.indexOf()` due to IE8.
+* Add associated core version number to pager addon &amp; widget, main widget file and filter formatter file.
+
 #### <a name="v2.14.0">Version 2.14.0</a> (11/19/2013)
 
 * Setting a filter to build a select no longer causes an error. Fixes [issue #421](https://github.com/Mottie/tablesorter/issues/421).

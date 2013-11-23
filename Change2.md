@@ -4,6 +4,10 @@ Milestones: <a href="#m2.14">2.14</a> | <a href="#m2.13">2.13</a> | <a href="#m2
 
 ## <a name="m2.14">Version 2.14</a>
 
+#### <a name="v2.14.1">Version 2.14.1</a> (11/22/2013)
+
+* Pager (plugin &amp; widget)
+  * Replace `Array.indexOf()` due to IE8. Fixes [issue #388](https://github.com/Mottie/tablesorter/issues/388).
 
 ## <a name="m2.13">Version 2.13</a>
 
