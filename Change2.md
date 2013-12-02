@@ -4,6 +4,14 @@ Milestones: <a href="#m2.14">2.14</a> | <a href="#m2.13">2.13</a> | <a href="#m2
 
 ## <a name="m2.14">Version 2.14</a>
 
+#### <a name="v2.14.3">Version 2.14.3</a> (12/2/2013)
+
+* Pager
+  * Ajax arrays now accept html instead of cell contents, e.g. `<td class="red">- 10</td>`. Thanks [@christhomas](https://github.com/christhomas); fixes [issue #434](https://github.com/Mottie/tablesorter/pull/434).
+  * Add ajax counter to only allow the most recent request to process. Thanks [@christhomas](https://github.com/christhomas); fixes [issue #443](https://github.com/Mottie/tablesorter/pull/443).
+  * When filtering rows, the output will now show zeros for row &amp; page counts instead of empty strings.
+  * No more `fixedHeight` pager errors. Thanks [@hempel](https://github.com/hempel); fixes [issue #448](https://github.com/Mottie/tablesorter/issues/448).
+
 #### <a name="v2.14.1">Version 2.14.1</a> (11/22/2013)
 
 * Pager (plugin &amp; widget)

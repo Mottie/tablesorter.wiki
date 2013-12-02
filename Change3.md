@@ -4,6 +4,17 @@ Milestones: <a href="#m2.14">2.14</a> | <a href="#m2.13">2.13</a> | <a href="#m2
 
 ## <a name="m2.14">Version 2.14</a>
 
+#### <a name="v2.14.3">Version 2.14.3</a> (12/2/2013)
+
+* Exact filter matches now properly override other queries. Fixes [issue #441](https://github.com/Mottie/tablesorter/issues/441).
+* Reverse range `20 - 10` work properly, again. See [issue #441](https://github.com/Mottie/tablesorter/issues/441).
+* Updated docs to show the filter precendence. See [footnote (2) under Notes](http://mottie.github.io/tablesorter/docs/example-widget-filter.html).
+
+#### <a name="v2.14.2">Version 2.14.2</a> (11/25/2013)
+
+* Stop repeat filter widget searches. Fixes [issue #431](https://github.com/Mottie/tablesorter/issues/431).
+* Prevent filter error. Fixes [issue #432](https://github.com/Mottie/tablesorter/issues/432).
+
 #### <a name="v2.14.1">Version 2.14.1</a> (11/22/2013)
 
 * Filter widget
