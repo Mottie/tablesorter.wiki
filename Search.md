@@ -51,7 +51,7 @@
 * Search on the page for any text by entering your query into the input area and pressing the <kbd>Enter</kbd> key, or click on the previous result, next result or either of the toggle buttons.
 * Searches can also be initialized through the url: http://mottie.github.io/tablesorter/docs/?q=array&index=10
   * Find "array" on the page
-  * Start on the 10th result (this parameter is options, it defaults to start on the first result)
+  * Start on the 10th result (this parameter is optional, it defaults to start on the first result)
 * Using toggle button combinations: If searching for "Key"
   * "Word" + "Ab" (case sensitive) will not find any results, because it is basically looking for an exact match the word.
   * "Word" + "ab" (case-insensitive) will find more than eight results (at the time of this writing).

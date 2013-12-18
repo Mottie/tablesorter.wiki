@@ -52,6 +52,7 @@ Use these demos to try out the available options.
 * Dealing with [anchors inside of a table with stickyHeaders](http://jsfiddle.net/Mottie/abkNM/896/) (Updated for version 2.4).
 * Initializing & applying zebra widget [within jQuery UI tabs](http://jsfiddle.net/Mottie/abkNM/794/).
 * [Custom pager controls](http://jsfiddle.net/Mottie/4mVfu/411/) - from of [this StackOverflow question](http://stackoverflow.com/q/16841861/145346).
+* [Tablesorter in jQuery UI tabs]()
 
 ### Plugins (3rd party)
 * [quicksearch](https://github.com/riklomas/quicksearch) plugin - [with pager](http://jsfiddle.net/Mottie/ZFZNF/16/) &amp; [without pager](http://jsfiddle.net/Mottie/ZFZNF/15/).
