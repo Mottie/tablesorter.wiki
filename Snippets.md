@@ -1,5 +1,3 @@
-# Code Snippets
-
 ## Widgets
 
 ### General
