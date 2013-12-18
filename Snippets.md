@@ -19,3 +19,6 @@
 * [Knockout + Tablesorter](https://gist.github.com/tater9104/2255674) by [tater9104](https://gist.github.com/tater9104)
 * [Basic makeTable code](https://gist.github.com/sbisbee/1411024) by [sbisbee](https://gist.github.com/sbisbee)
 * [Code used by http://bankmanagergame.de](https://gist.github.com/lucash/259133) by [lucash](https://gist.github.com/lucash)
+* [Highlight search result](http://stackoverflow.com/q/20654462/145346)* by [Mottie](https://github.com/Mottie)
+
+\* code for original tablesorter
