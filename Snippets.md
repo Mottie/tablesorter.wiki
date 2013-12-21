@@ -13,6 +13,7 @@
 
 * [DDMMYY date parser](https://gist.github.com/vivaserver/3201752) by [vivaserver](https://gist.github.com/vivaserver)
 * [Brazil Currency, cubic meters &amp; date parsers](https://gist.github.com/h3nrique/2656424) by [h3nrique](https://gist.github.com/h3nrique)
+* [IPv4 CIDR notation parser](https://gist.github.com/sathomas/3983860) by [sathomas](https://gist.github.com/sathomas)
 
 ## Miscellaneous
 
