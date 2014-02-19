@@ -1,6 +1,29 @@
-Milestones: <a href="#m2.14">2.14</a> | <a href="#m2.13">2.13</a> | <a href="#m2.12">2.12</a> | <a href="#m2.11">2.11</a> | <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0">2.0.6+ (fork created)</a>
+Milestones: <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2.13">2.13</a> | <a href="#m2.12">2.12</a> | <a href="#m2.11">2.11</a> | <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0">2.0.6+ (fork created)</a>
 
 # Pager Change Log
+
+## <a name="m2.15">Version 2.15</a>
+
+#### <a name="v2.15">Version 2.15.0</a> (2/19/2014)
+
+* Pager (plugin &amp; widget):
+  * Fixed pager issues with empty tables
+      * When existing rows are removed from the table, the pager display will no properly update to show zero total rows.
+      * When starting from an empty table and content is added, all widgets are refreshed
+      * When updating the table via an update method, the filter search will now be applied properly.
+      * Fixes issues [#426](https://github.com/Mottie/tablesorter/issues/426) &amp; [#455](https://github.com/Mottie/tablesorter/issues/455)
+  * Correct page calculation. Fixes [issue #468](https://github.com/Mottie/tablesorter/issues/468).
+  * Added custom storage keys. Thanks to [eire1130](https://github.com/eire1130); see [pull request #480](https://github.com/Mottie/tablesorter/pull/480) & [issue #481](https://github.com/Mottie/tablesorter/issues/481).
+  * Added a public show error function `$.tablesorter.showError( table, message );`
+      * Pass this function the table DOM element or jQuery object in `table`
+      * The message can either be a string with a message ("table refuses to cooperate")
+      * or, the message can be an HTML string of an entire table row (`'<tr><td colspan="' + table.config.columns + '">yeah, instead of showing your data... I am taking a nap</td></tr>'`)
+      * If the message is blank, all error rows are removed
+      * Fulfills [issue #486](https://github.com/Mottie/tablesorter/issues/486)
+      * Please note that this function was added to both the pager widget &amp; pager plugin; In the next major release, this function will be separate from both, and can be included in the build.
+      * All theme files included a minor update with this change.
+  * Added accessibility attributes to the pager.
+  * Fix jsHint warnings.
 
 ## <a name="m2.14">Version 2.14</a>
 
