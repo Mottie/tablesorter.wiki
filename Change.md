@@ -2,6 +2,23 @@ Milestones: <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2
 
 ## <a name="m2.15">Version 2.15</a>
 
+#### <a name="v2.15.2">Version 2.15.2</a> (2/20/2014)
+
+* Filter widget
+  * Fix js error on empty tables & multiple rows in thead while managing `c.parsers`. Fixes [issue #507](https://github.com/Mottie/tablesorter/issues/507).
+  * `filter-onlyAvail` now updates all selects properly. Fixes [issue #473](https://github.com/Mottie/tablesorter/issues/473).
+  * Fix annoying filter search caret jumping to end while typing
+* Doc updates
+  * Added `delayInit` demo ([pull #504](https://github.com/Mottie/tablesorter/issues/473)) - thanks [Infeligo](https://github.com/Infeligo)!
+  * Fixed some markup issues &amp; rearranged some links
+  * Updated minified widget file date. Fixes [issue #505](https://github.com/Mottie/tablesorter/issues/505)
+
+#### <a name="v2.15.1">Version 2.15.1</a> (2/19/2014)
+
+* Filter widget
+  * Switched method of saving last search times, as cloned table parts would not include saved data
+  * Fixes [issue #473](https://github.com/Mottie/tablesorter/issues/473).
+
 #### <a name="v2.15">Version 2.15.0</a> (2/19/2014)
 
 * Core
