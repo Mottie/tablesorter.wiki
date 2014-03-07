@@ -4,6 +4,13 @@ Milestones: <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2
 
 ## <a name="m2.15">Version 2.15</a>
 
+#### <a name="v2.15.6">Version 2.15.6</a> (3/7/2014)
+
+* Filter widget
+  * Preset filter searches (set by `data-value` on the header) work again. Fixes issues [#511](https://github.com/Mottie/tablesorter/issues/511) &amp; [#525](https://github.com/Mottie/tablesorter/issues/525).
+  * Add note to docs about adding a placeholder. Fixes [issue #522](https://github.com/Mottie/tablesorter/issues/522).
+  * Filter build select function no longer causes a javascript error on empty tables. Fixes [issue #528](https://github.com/Mottie/tablesorter/issues/528).
+
 #### <a name="v2.15.2">Version 2.15.2</a> (2/20/2014)
 
 * Filter widget

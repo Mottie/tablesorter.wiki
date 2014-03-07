@@ -4,6 +4,31 @@ Milestones: <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2
 
 ## <a name="m2.15">Version 2.15</a>
 
+#### <a name="v2.15.6">Version 2.15.6</a> (3/7/2014)
+
+* Pager (addon & widget)
+  * Ensure empty array `[]` and array of empty strings `['', '', '']` evaluate as the same when checking if the filters have changed. Fixes [issue #202](https://github.com/Mottie/tablesorter/issues/202) (again).
+  * Compare `totalRows` vs. `totalPages` when preventing an ajax call.
+  * Changes to make the `updateComplete` event fire, but because of the asynchronous nature of ajax, it fires before any `sortEnd` events. It may take some more work to resolve this, if it becomes a concern.
+  * Attempted to fix pager row count issue. See [issue #455](https://github.com/Mottie/tablesorter/issues/455).
+
+* Miscellaneous
+  * Pager custom controls (beta) now shows no pages on a single page. Fixes [issue #518](https://github.com/Mottie/tablesorter/issues/518)
+
+#### <a name="v2.15.5">Version 2.15.5</a> (2/23/2014)
+
+* Pager widget now initializes properly when using ajax. Fixes [issue #510](https://github.com/Mottie/tablesorter/issues/510).
+
+#### <a name="v2.15.4">Version 2.15.4</a> (2/22/2014)
+
+* Add "updateCache" method
+  * This method updates the parsers, if undefined, then updates the internal cache.
+  * Used by the pager (addon &amp; widget) to update the internal cache after an ajax update.
+* Pager (addon &amp; widget)
+  * Fixed several undefined variable javascript errors. Fixes [issue #509](https://github.com/Mottie/tablesorter/issues/509).
+  * Fixed an issue with recursion in the pager widget - removed several unnecessary "applyWidget" methods.
+  * Now uses the "updateCache" method after the table is rendered using ajax.
+
 #### <a name="v2.15">Version 2.15.0</a> (2/19/2014)
 
 * Pager (plugin &amp; widget):
