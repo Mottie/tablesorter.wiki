@@ -22,7 +22,7 @@ Use these demos to try out the available options.
 
 * Other
   * [Currency Number (php) format](http://jsfiddle.net/Mottie/abkNM/8/) (updated 6/2/2012) - currency symbol follows the value (thanks to [locationRoura](http://wowmotty.blogspot.com/2011/06/jquery-tablesorter-missing-docs.html#bc_0_34B))
-  * Feet/inches &amp; fractions - [basic demo](http://jsfiddle.net/Mottie/abkNM/6/) &amp; [full demo](http://jsfiddle.net/Mottie/abkNM/154/) - these demos were made to answer this [StackOverflow question](http://stackoverflow.com/questions/9451777/jquery-tablesorter-parser-for-height-and-fractions).
+  * Feet/inches &amp; fractions - [basic demo](http://jsfiddle.net/Mottie/abkNM/6/) &amp; [full demo](http://jsfiddle.net/Mottie/abkNM/154/) - these demos were made to answer this [Stackoverflow question](http://stackoverflow.com/questions/9451777/jquery-tablesorter-parser-for-height-and-fractions).
   * [File types](http://jsfiddle.net/Mottie/abkNM/1542/)
   * [Metric numbers](http://jsfiddle.net/Mottie/abkNM/382/) (including binary sizes, e.g. 1 Mb)
   * [Title parser](http://jsfiddle.net/Mottie/abkNM/5/) - Ignore "The", "A" and "An" in book and movie titles.
@@ -32,30 +32,32 @@ Use these demos to try out the available options.
   * [External Control of filter widget select](http://jsfiddle.net/Mottie/abkNM/11/)
   * [Date range select](http://jsfiddle.net/Mottie/abkNM/12/)
   * [Save filters on reload](http://jsfiddle.net/Mottie/abkNM/898/); see [issue #146](https://github.com/Mottie/tablesorter/issues/146).
-  * [Filter toggle buttons](http://jsfiddle.net/Mottie/abkNM/182/embedded/result/) - allows multiple filters; see [StackOverflow](http://stackoverflow.com/questions/13440772/tablesorter-sort-multiple-checkboxes-multiple-columns/13514749).
+  * [Filter toggle buttons](http://jsfiddle.net/Mottie/abkNM/182/embedded/result/) - allows multiple filters; see [Stackoverflow](http://stackoverflow.com/questions/13440772/tablesorter-sort-multiple-checkboxes-multiple-columns/13514749).
   * [Modify the filters sent to server](http://jsfiddle.net/4mVfu/2063/) - this demo shows how you can modify the filters for MySQL to use `filter_startsWith` (or ends with) searchs; see [issue #526](https://github.com/Mottie/tablesorter/issues/526).
+  * [Bootstrap-daterangepicker](http://jsfiddle.net/abkNM/2188/) - uses [dangrossman/bootstrap-daterangepicker](https://github.com/dangrossman/bootstrap-daterangepicker) plugin.
 
 * Other
-  * Automatic Row numbering ([with pager](http://jsfiddle.net/Mottie/4mVfu/1162/) &amp; [without pager](http://jsfiddle.net/Mottie/abkNM/9/)); see [StackOverflow](http://stackoverflow.com/questions/18763027/jquery-tablesorter-index-column-insert).
-  * [Add a spacer after groups of same content](http://jsfiddle.net/Mottie/abkNM/10/) (updated 6/2/2012); see [StackOverflow](http://stackoverflow.com/questions/9251256/jquery-tablesorter-possible-to-group-sorted-rows/9355781#9355781).
+  * Automatic Row numbering ([with pager](http://jsfiddle.net/Mottie/4mVfu/1162/) &amp; [without pager](http://jsfiddle.net/Mottie/abkNM/9/)); see [Stackoverflow](http://stackoverflow.com/questions/18763027/jquery-tablesorter-index-column-insert).
+  * [Add a spacer after groups of same content](http://jsfiddle.net/Mottie/abkNM/10/) (updated 6/2/2012); see [Stackoverflow](http://stackoverflow.com/questions/9251256/jquery-tablesorter-possible-to-group-sorted-rows/9355781#9355781).
 
 ### Sorting
 * Block sort (set sorter false) on a variable number of columns by [setting header class name](http://stackoverflow.com/a/9592289/145346) or [setting the `headers` option](http://jsfiddle.net/Mottie/abkNM/13/); see [issue #205](https://github.com/Mottie/tablesorter/issues/205).
 * [External links that toggle sort direction](http://jsfiddle.net/Mottie/abkNM/109/)
-* [Sort table using a dropdown list](http://jsfiddle.net/Mottie/abkNM/166/) - from [this StackOverflow](http://stackoverflow.com/a/9440400/145346) question; but updated to allow toggling of the sort.
+* [Sort table using a dropdown list](http://jsfiddle.net/Mottie/abkNM/166/) - from [this Stackoverflow](http://stackoverflow.com/a/9440400/145346) question; but updated to allow toggling of the sort.
 * [Disable sorting when less than a minimum number of rows are present](http://jsfiddle.net/Mottie/abkNM/179/) and [remove ALL styling](http://jsfiddle.net/Mottie/abkNM/180/); see [issue #209](https://github.com/Mottie/tablesorter/issues/209).
 * Change sorter to emulate [sugar.js' sort](http://sugarjs.com/sorting) ([demo](http://jsfiddle.net/Mottie/abkNM/189/); see [issue #212](https://github.com/Mottie/tablesorter/issues/212#issuecomment-12081478)).
 * [Sort and filter multiple tables at once](http://jsfiddle.net/Mottie/abkNM/897/).
-* [Sort a column containing a range of numbers](http://jsfiddle.net/Mottie/abkNM/901/) -  from [this StackOverflow](http://stackoverflow.com/questions/16852837/range-of-numbers-in-a-column-with-tablesorter) question.
-* [Move checked rows into a non-sortable tbody](http://jsbin.com/igijer/2/edit?js,output) - from [this StackOverflow](http://stackoverflow.com/q/16365368/145346) question.
+* [Sort a column containing a range of numbers](http://jsfiddle.net/Mottie/abkNM/901/) -  from [this Stackoverflow](http://stackoverflow.com/questions/16852837/range-of-numbers-in-a-column-with-tablesorter) question.
+* [Move checked rows into a non-sortable tbody](http://jsbin.com/igijer/2/edit?js,output) - from [this Stackoverflow](http://stackoverflow.com/q/16365368/145346) question.
 
 ### Misc
 * [A basic demo](http://jsfiddle.net/Mottie/vCTHw/729/) that totals up columns and rows - it utilizes multiple tbodies in the table
 * [Handling rowspans](http://jsfiddle.net/Mottie/abkNM/14/) in the data area of the table by replacing them with single cells
 * Dealing with [anchors inside of a table with stickyHeaders](http://jsfiddle.net/Mottie/abkNM/896/) (Updated for version 2.4).
 * Initializing & applying zebra widget [within jQuery UI tabs](http://jsfiddle.net/Mottie/abkNM/794/).
-* [Custom pager controls](http://jsfiddle.net/Mottie/4mVfu/411/) - from of [this StackOverflow question](http://stackoverflow.com/q/16841861/145346).
-* [Tablesorter in jQuery UI tabs]()
+* [Custom pager controls](http://jsfiddle.net/Mottie/4mVfu/411/) - from [this Stackoverflow question](http://stackoverflow.com/q/16841861/145346).
+* [Tablesorter in jQuery UI tabs](http://jsfiddle.net/Mottie/abkNM/786/) - from [this Stackoverflow question](http://stackoverflow.com/q/16677472/145346).
+* [Scroll to id with sticky headers](http://jsfiddle.net/abkNM/2178/)
 
 ### Plugins (3rd party)
 * [quicksearch](https://github.com/riklomas/quicksearch) plugin - [with pager](http://jsfiddle.net/Mottie/ZFZNF/16/) &amp; [without pager](http://jsfiddle.net/Mottie/ZFZNF/15/).
