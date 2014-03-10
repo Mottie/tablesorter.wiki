@@ -25,7 +25,7 @@ Use these demos to try out the available options.
   * Feet/inches &amp; fractions - [basic demo](http://jsfiddle.net/Mottie/abkNM/6/) &amp; [full demo](http://jsfiddle.net/Mottie/abkNM/154/) - these demos were made to answer this [Stackoverflow question](http://stackoverflow.com/questions/9451777/jquery-tablesorter-parser-for-height-and-fractions).
   * [File types](http://jsfiddle.net/Mottie/abkNM/1542/)
   * [Metric numbers](http://jsfiddle.net/Mottie/abkNM/382/) (including binary sizes, e.g. 1 Mb)
-  * [Title parser](http://jsfiddle.net/Mottie/abkNM/5/) - Ignore "The", "A" and "An" in book and movie titles.
+  * Title parser: ([basic](http://jsfiddle.net/Mottie/abkNM/5/) &amp; [extendable language support](http://mottie.github.io/tablesorter/docs/example-parsers-ignore-articles.html)) version - Ignore "The", "A" and "An" in book and movie titles.
 
 ### Widgets
 * Filter Widget
