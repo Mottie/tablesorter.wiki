@@ -4,6 +4,13 @@ Milestones: <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2
 
 ## <a name="m2.15">Version 2.15</a>
 
+#### <a name="v2.15.8">Version 2.15.8</a> (3/12/2014)
+
+* Filter widget
+  * Search delay is no longer ignored.
+  * Fixes issues [#544](https://github.com/Mottie/tablesorter/issues/544) &amp; [#545](https://github.com/Mottie/tablesorter/pull/545)
+  * Thanks to [@dturkenk](https://github.com/dturkenk) for this contribution!
+
 #### <a name="v2.15.7">Version 2.15.7</a> (1/25/2014)
 
 * Filter widget
