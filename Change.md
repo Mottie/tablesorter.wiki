@@ -17,7 +17,7 @@ Milestones: <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2
   * Added this widget to help align cell content on a character (space, decimal, etc).
   * Check out [the demo](http://mottie.github.io/tablesorter/docs/example-widget-align-character.html)!
 
-#### <a name="v2.15.7">Version 2.15.7</a> (1/25/2014)
+#### <a name="v2.15.7">Version 2.15.7</a> (3/9/2014)
 
 * Core
   * Minor natural sort algorithm optimization

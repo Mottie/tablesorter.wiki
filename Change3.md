@@ -15,7 +15,7 @@ Milestones: <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2
   * Fixes issues [#544](https://github.com/Mottie/tablesorter/issues/544) &amp; [#545](https://github.com/Mottie/tablesorter/pull/545)
   * Thanks to [@dturkenk](https://github.com/dturkenk) for this contribution!
 
-#### <a name="v2.15.7">Version 2.15.7</a> (1/25/2014)
+#### <a name="v2.15.7">Version 2.15.7</a> (3/9/2014)
 
 * Filter widget
   * Use the new `namespace` option to use with event listeners. Fixes [issue #535](https://github.com/Mottie/tablesorter/issues/535).
