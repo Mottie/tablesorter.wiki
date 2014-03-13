@@ -4,6 +4,10 @@ Milestones: <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2
 
 ## <a name="m2.15">Version 2.15</a>
 
+#### <a name="v2.15.9">Version 2.15.9</a> (3/12/2014)
+
+* jQuery UI Filter formatter scripts work again (broken since adding unique namespaces in v2.15.7).
+
 #### <a name="v2.15.8">Version 2.15.8</a> (3/12/2014)
 
 * Filter widget
