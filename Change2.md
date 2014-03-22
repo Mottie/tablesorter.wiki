@@ -4,6 +4,10 @@ Milestones: <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2
 
 ## <a name="m2.15">Version 2.15</a>
 
+#### <a name="v2.15.11">Version 2.15.11</a> (3/18/2014)
+
+* Fix table reset on pagination change. Fixes [issue #548](https://github.com/Mottie/tablesorter/pull/548). Thanks [evanboho](https://github.com/evanboho)!
+
 #### <a name="v2.15.6">Version 2.15.6</a> (3/7/2014)
 
 * Pager (addon & widget)
