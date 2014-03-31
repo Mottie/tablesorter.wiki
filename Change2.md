@@ -4,6 +4,14 @@ Milestones: <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2
 
 ## <a name="m2.15">Version 2.15</a>
 
+#### <a name="v2.15.12">Version 2.15.12</a> (3/31/2014)
+
+* Child row updates
+  * Added <code>tablesorter-hasChildRow</code> class name to all parents of child rows.
+  * Added `.tablesorter .filtered { display: none; }` to every included theme; needed to properly hide child rows
+  * Fixed pager so that if the last pager row has any child rows, they are now included. Fixes part of [issue #396](https://github.com/Mottie/tablesorter/issues/396).
+  * Fixes [issue #556](https://github.com/Mottie/tablesorter/issues/556).
+
 #### <a name="v2.15.11">Version 2.15.11</a> (3/18/2014)
 
 * Fix table reset on pagination change. Fixes [issue #548](https://github.com/Mottie/tablesorter/pull/548). Thanks [evanboho](https://github.com/evanboho)!

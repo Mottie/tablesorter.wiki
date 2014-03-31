@@ -4,6 +4,14 @@ Milestones: <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2
 
 ## <a name="m2.15">Version 2.15</a>
 
+#### <a name="v2.15.12">Version 2.15.12</a> (3/31/2014)
+
+* Child row updates
+  * Added <code>tablesorter-hasChildRow</code> class name to all parents of child rows.
+  * Added `.tablesorter .filtered { display: none; }` to every included theme; needed to properly hide child rows
+  * Fixed pager so that if the last pager row has any child rows, they are now included. Fixes part of [issue #396](https://github.com/Mottie/tablesorter/issues/396).
+  * Fixes [issue #556](https://github.com/Mottie/tablesorter/issues/556).
+
 #### <a name="v2.15.9">Version 2.15.9</a> (3/12/2014)
 
 * jQuery UI Filter formatter scripts work again (broken since adding unique namespaces in v2.15.7).
