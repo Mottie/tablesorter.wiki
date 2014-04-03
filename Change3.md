@@ -4,6 +4,10 @@ Milestones: <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2
 
 ## <a name="m2.15">Version 2.15</a>
 
+#### <a name="v2.15.13">Version 2.15.13</a> (4/3/2014)
+
+* Filter widget ignores info tbodies again. Fixes [issue #568](https://github.com/Mottie/tablesorter/issues/568)
+
 #### <a name="v2.15.12">Version 2.15.12</a> (3/31/2014)
 
 * Child row updates

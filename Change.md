@@ -2,6 +2,17 @@ Milestones: <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2
 
 ## <a name="m2.15">Version 2.15</a>
 
+#### <a name="v2.15.13">Version 2.15.13</a> (4/3/2014)
+
+* Core:
+  * Fix widgets not being applied after an update.
+  * Ignore child row class name if it is the first table row
+* Filter widget ignores info tbodies again. Fixes [issue #568](https://github.com/Mottie/tablesorter/issues/568)
+* Docs: show resizable widget update
+* Bootstrap theme:
+  * Fix zebra highlighting for child rows
+  * Thanks to [ilyai](https://github.com/ilyai) - [PR #567](https://github.com/Mottie/tablesorter/pull/567)
+
 #### <a name="v2.15.12">Version 2.15.12</a> (3/31/2014)
 
 * Replaced references to `cell.cellIndex` with `$(cell).index()`
