@@ -46,7 +46,7 @@ Use these demos to try out the available options.
 * [Sort table using a dropdown list](http://jsfiddle.net/Mottie/abkNM/166/) - from [this Stackoverflow](http://stackoverflow.com/a/9440400/145346) question; but updated to allow toggling of the sort.
 * [Disable sorting when less than a minimum number of rows are present](http://jsfiddle.net/Mottie/abkNM/179/) and [remove ALL styling](http://jsfiddle.net/Mottie/abkNM/180/); see [issue #209](https://github.com/Mottie/tablesorter/issues/209).
 * Change sorter to emulate [sugar.js' sort](http://sugarjs.com/sorting) ([demo](http://jsfiddle.net/Mottie/abkNM/189/); see [issue #212](https://github.com/Mottie/tablesorter/issues/212#issuecomment-12081478)).
-* [Sort and filter multiple tables at once](http://jsfiddle.net/Mottie/abkNM/897/).
+* [Sort and filter multiple tables at once](http://jsfiddle.net/Mottie/abkNM/2485/).
 * [Sort a column containing a range of numbers](http://jsfiddle.net/Mottie/abkNM/901/) -  from [this Stackoverflow](http://stackoverflow.com/questions/16852837/range-of-numbers-in-a-column-with-tablesorter) question.
 * [Move checked rows into a non-sortable tbody](http://jsbin.com/igijer/2/edit?js,output) - from [this Stackoverflow](http://stackoverflow.com/q/16365368/145346) question.
 
