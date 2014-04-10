@@ -4,6 +4,10 @@ Milestones: <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2
 
 ## <a name="m2.15">Version 2.15</a>
 
+#### <a name="v2.15.14">Version 2.15.14</a> (4/10/2014)
+
+* Pager `processAjaxOnInit` now works with jQuery objects. Fixes [issue #572](https://github.com/Mottie/tablesorter/issues/572).
+
 #### <a name="v2.15.12">Version 2.15.12</a> (3/31/2014)
 
 * Child row updates
