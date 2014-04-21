@@ -1,6 +1,27 @@
-Milestones: <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2.13">2.13</a> | <a href="#m2.12">2.12</a> | <a href="#m2.11">2.11</a> | <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.3">2.3</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0.6">2.0.6+ (fork created)</a>
+Milestones: <a href="#m2.16">2.16</a> | <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2.13">2.13</a> | <a href="#m2.12">2.12</a> | <a href="#m2.11">2.11</a> | <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.3">2.3</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0.6">2.0.6+ (fork created)</a>
 
 # Filter Widget Change Log
+
+## <a name="m2.16">Version 2.16</a>
+
+#### <a name="v2.16.0">Version 2.16.0-beta</a> (4/20/2014)
+
+* Filter widget
+  * Updated to use the new modified internal cache format.
+       * Now usable with the pager with the `removeRows` option set to `true`.
+       * Fixes [issue #515](https://github.com/Mottie/tablesorter/issues/515).
+  * Add `filter_placeholder` global settings. Fixes [issue #582](https://github.com/Mottie/tablesorter/issues/582).
+  * Add `filter_selectSource` option.
+       * Allows add filter select options from an alternate source (e.g. ajax), or customizing options from the set column contents.
+       * Fixes [issue #328](https://github.com/Mottie/tablesorter/issues/328).
+  * Include `th`'s in the tbody.
+  * Fix build select tbody indexing.
+  * Filter reset (`filter_reset`) now accepts a jQuery object.
+
+* Filter formatter
+  * Add to &amp; from date placeholders to date range. Fixes [issue #582](https://github.com/Mottie/tablesorter/issues/582).
+  * Fix saved Datepicker range values. Fixes [issue #512](https://github.com/Mottie/tablesorter/issues/512).
+  * Add select2 filter formatter code. May fix [issue #534](https://github.com/Mottie/tablesorter/issues/534) - [see demo](http://mottie.github.io/tablesorter/docs/example-widget-filter-formatter-select2.html)
 
 ## <a name="m2.15">Version 2.15</a>
 
