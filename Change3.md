@@ -4,6 +4,10 @@ Milestones: <a href="#m2.16">2.16</a> | <a href="#m2.15">2.15</a> | <a href="#m2
 
 ## <a name="m2.16">Version 2.16</a>
 
+#### <a name="v2.16.1">Version 2.16.1-beta</a> (4/22/2014)
+
+* Filter widget: setFilters now supports passing it a jQuery table object
+
 #### <a name="v2.16.0">Version 2.16.0-beta</a> (4/20/2014)
 
 * Filter widget
