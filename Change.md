@@ -2,6 +2,12 @@ Milestones: <a href="#m2.16">2.16</a> | <a href="#m2.15">2.15</a> | <a href="#m2
 
 ## <a name="m2.16">Version 2.16</a>
 
+#### <a name="v2.16.1">Version 2.16.1</a> (4/24/2014)
+
+* Core: 
+  * Fixed an issue where ajax loaded data would cause a javascript error because of improper ignoring of data.
+  * Ajax loaded data will now be parsed and cached - so stuff like the grouping widget will work properly.
+
 #### <a name="v2.16.0">Version 2.16.0</a> (4/23/2014)
 
 * Docs
