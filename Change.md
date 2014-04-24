@@ -2,7 +2,31 @@ Milestones: <a href="#m2.16">2.16</a> | <a href="#m2.15">2.15</a> | <a href="#m2
 
 ## <a name="m2.16">Version 2.16</a>
 
-#### <a name="v2.16.1">Version 2.16.1-beta</a> (4/22/2014)
+#### <a name="v2.16.0">Version 2.16.0</a> (4/23/2014)
+
+* Docs
+  * Add notice to readme about upgrading to v2.16.
+  * Add question section to readme about where to ask questions, including the new IRC channel.
+  * Update jQuery UI accordion code to reapply widgets to tables within the section, when open.
+
+* Build widget
+  * Now works with HTML in the data
+  * Add zebra widget to demos.
+
+* Core
+  * Check more than the first tbody when detecting parsers. Fixes [issue #589](https://github.com/Mottie/tablesorter/issues/589).
+  * Apply widgets on table initialization after a short delay.
+
+* Filter widget:
+  * Fix search already filtered rows
+  * Fix `filteredRows` count &amp; cleanup.
+  * SetFilters now behaves more like a triggered search. Fixes [issue #588](https://github.com/Mottie/tablesorter/issues/588).
+  * Filterformatter - Fix both datepicker scripts to work properly with non-U.S. formats. Fixes [issue #587](https://github.com/Mottie/tablesorter/issues/587).
+
+* Pager: Now stays on the same page after updating. Fixes [issue #590](https://github.com/Mottie/tablesorter/issues/590).
+* Testing: Add some preliminary tests for the filter widget.
+
+#### <a name="v2.16.1-beta">Version 2.16.1-beta</a> (4/22/2014)
 
 * Docs:
   * Add note about using buttons in forms (include `type="button"`). Fixes [issue #543](https://github.com/Mottie/tablesorter/issues/543).
@@ -12,7 +36,7 @@ Milestones: <a href="#m2.16">2.16</a> | <a href="#m2.15">2.15</a> | <a href="#m2
   * Add more inline comments
   * Fix issue with not repositioning static row properly within mutliple tbodies.
 
-#### <a name="v2.16.0">Version 2.16.0-beta</a> (4/20/2014)
+#### <a name="v2.16.0-beta">Version 2.16.0-beta</a> (4/20/2014)
 
 * Doc & testing updates
   * More version numbers added - when certain variable & functions were added or last updated.

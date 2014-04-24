@@ -4,7 +4,11 @@ Milestones: <a href="#m2.16">2.16</a> | <a href="#m2.15">2.15</a> | <a href="#m2
 
 ## <a name="m2.16">Version 2.16</a>
 
-#### <a name="v2.16.0">Version 2.16.0-beta</a> (4/20/2014)
+#### <a name="v2.16.0">Version 2.16.0</a> (4/23/2014)
+
+* Pager: Now stays on the same page after updating. Fixes [issue #590](https://github.com/Mottie/tablesorter/issues/590).
+
+#### <a name="v2.16.0-beta">Version 2.16.0-beta</a> (4/20/2014)
 
 * Pager
   * The `ajaxObject` success function will no longer be called twice on initialization. Fixes [issue #540](https://github.com/Mottie/tablesorter/issues/540).
