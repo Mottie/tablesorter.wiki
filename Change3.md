@@ -4,6 +4,13 @@ Milestones: <a href="#m2.16">2.16</a> | <a href="#m2.15">2.15</a> | <a href="#m2
 
 ## <a name="m2.16">Version 2.16</a>
 
+#### <a name="v2.16.2">Version 2.16.2</a> (4/27/2014)
+
+* Filter widget:
+  * Search already filtered rows when not exactly matching content. Fixes [issue #593](https://github.com/Mottie/tablesorter/issues/593).
+  * Ensure `filter_functions` option is not `null`. Fixes [issue #593](https://github.com/Mottie/tablesorter/issues/593).
+  * Filter formatter: set datepicker to `null`. Fixes [issue #512](https://github.com/Mottie/tablesorter/issues/512).
+
 #### <a name="v2.16.0">Version 2.16.0</a> (4/23/2014)
 
 * Filter widget:
