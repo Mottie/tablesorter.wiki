@@ -36,6 +36,7 @@ Use these demos to try out the available options.
   * [Modify the filters sent to server](http://jsfiddle.net/4mVfu/2063/) - this demo shows how you can modify the filters for MySQL to use `filter_startsWith` (or ends with) searchs; see [issue #526](https://github.com/Mottie/tablesorter/issues/526).
   * [Bootstrap-daterangepicker](http://jsfiddle.net/abkNM/2188/) - uses [dangrossman/bootstrap-daterangepicker](https://github.com/dangrossman/bootstrap-daterangepicker) plugin.
   * [No filter result message](http://jsfiddle.net/Mottie/4mVfu/2377/) - see [Stackoverflow](http://stackoverflow.com/questions/23129215/tablefilter-plugin-with-null-data).
+  * [Select option sorts using a custom parser](http://jsfiddle.net/Mottie/abkNM/2645/)
 
 * Other
   * Automatic Row numbering ([with pager](http://jsfiddle.net/Mottie/4mVfu/1162/) &amp; [without pager](http://jsfiddle.net/Mottie/abkNM/9/)); see [Stackoverflow](http://stackoverflow.com/questions/18763027/jquery-tablesorter-index-column-insert).
