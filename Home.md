@@ -7,6 +7,8 @@ Use these demos to try out the available options.
 * [tablesorter Bootstrap with pager](http://jsfiddle.net/Mottie/e3V9V/) - test out Bootstrap with the pager plugin
 * [tablesorter with pager](http://jsfiddle.net/Mottie/4mVfu/1/) - test tablesorter with the pager plugin
 * tablesorter [LESS theme](http://codepen.io/Mottie/pen/eqBbn) -  modify the colors dynamically in this LESS theme demo!
+* tablesorter [Bootstrap LESS theme](http://codepen.io/Mottie/pen/Ltzpi/) - modify the colors dynamically.
+* tablesorter [Metro LESS theme](http://codepen.io/Mottie/details/gCslk/) - inspired by the [jTable.org](http://www.jtable.org/) metro styles.
 
 ## More demos
 
@@ -53,6 +55,7 @@ Use these demos to try out the available options.
 * [Sort and filter multiple tables at once](http://jsfiddle.net/Mottie/abkNM/2485/).
 * [Sort a column containing a range of numbers](http://jsfiddle.net/Mottie/abkNM/901/) -  from [this Stackoverflow](http://stackoverflow.com/questions/16852837/range-of-numbers-in-a-column-with-tablesorter) question.
 * [Move checked rows into a non-sortable tbody](http://jsbin.com/igijer/2/edit?js,output) - from [this Stackoverflow](http://stackoverflow.com/q/16365368/145346) question.
+* [Make sort arrows separate](http://jsfiddle.net/abkNM/2658/) - See [issue #601](https://github.com/Mottie/tablesorter/issues/601).
 
 ### Misc
 * [A basic demo](http://jsfiddle.net/Mottie/vCTHw/729/) that totals up columns and rows - it utilizes multiple tbodies in the table

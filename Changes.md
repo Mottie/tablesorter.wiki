@@ -4,6 +4,49 @@
 
 ## <a name="m2.16">Version 2.16</a>
 
+#### <a name="v2.16.4">Version 2.16.4</a> (5/5/2014)
+
+* Docs
+  * Fix stickyHeaders scroll position adjustment.
+  * Update [sticky headers widget demo](http://mottie.github.io/tablesorter/docs/example-widget-sticky-header.html) to include the `stickyHeaders_filteredToTop` option
+
+* ColumnSelector widget: updated css to include print media for the new print widget.
+
+* cssStickyHeaders widget: add `cssStickyHeaders_filteredToTop` option.
+
+* Filter widget
+  * Search operators (`< <= >= >`) now properly uses the parser.
+  * Range, not matches (`!`) &amp; search operators now search all rows as needed.
+  * Add filter language option, set the lanuage of `to`, `or` and `and`. Fixes [issue #602](https://github.com/Mottie/tablesorter/issues/602).
+  * Prevent form submission when pressing enter within the filter.
+  * Prevent javascript error if `delayInit` is set to `true`.
+  * Add a bunch of filter tests.
+
+* Math widget
+  * Add `math_prefix` and `math_suffix` options.
+  * The demo now includes a bunch of mask examples and an interactive example.
+
+* Output widget
+  * Add `output_encoding` option to allow setting the encoding to support accented characters in Excel.
+  * See [the demo page](http://mottie.github.io/tablesorter/docs/example-widget-output.html) for more details.
+  * See [this Stackoverflow question](http://stackoverflow.com/q/23388490/145346) & [issue #606](https://github.com/Mottie/tablesorter/issues/606).
+
+* Pager:
+  * Updated custom pager controls code to show the correct number of pages when the table is filtered.
+  * Fixes [issue #605](https://github.com/Mottie/tablesorter/issues/605).
+
+* Print widget (new)
+  * The user can print all, visible or filtered rows. And, choose to print all, visible or selected columns (using the columnSelector widget).
+  * By default, the widget is set to only print filtered rows &amp; visible columns.
+  * Note this required an update to the columnSelector widget to include print media.
+  * Try out the [print widget demo](http://mottie.github.io/tablesorter/docs/example-widget-print.html).
+
+* Miscellaneous
+  * Add Metro dark theme css file &amp; [demo](http://mottie.github.io/tablesorter/docs/example-option-theme-metro-style.html)
+  * Add Metro LESS file - see this [interactive demo](http://codepen.io/Mottie/pen/gCslk).
+  * Add Bootstrap LESS file - see this [interactive demo](http://codepen.io/Mottie/pen/Ltzpi).
+  * Metro style includes encoded images. The images & psd have also been included.
+
 #### <a name="v2.16.3">Version 2.16.3</a> (4/30/2014)
 
 * Docs:
