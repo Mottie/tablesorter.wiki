@@ -43,6 +43,7 @@ Use these demos to try out the available options.
 
 * Other
   * Automatic Row numbering ([with pager](http://jsfiddle.net/Mottie/4mVfu/1162/) &amp; [without pager](http://jsfiddle.net/Mottie/abkNM/9/)); see [Stackoverflow](http://stackoverflow.com/questions/18763027/jquery-tablesorter-index-column-insert).
+  * Automatic Row numbering with [values instead of an index](http://jsfiddle.net/Mottie/abkNM/2829/). See [issue #](https://github.com/Mottie/tablesorter/issues/616).
   * [Add a spacer after groups of same content](http://jsfiddle.net/Mottie/abkNM/10/) (updated 6/2/2012); see [Stackoverflow](http://stackoverflow.com/questions/9251256/jquery-tablesorter-possible-to-group-sorted-rows/9355781#9355781).
   * Output widget: [most basic setup](http://jsfiddle.net/Mottie/abkNM/2617/)
 
