@@ -14,7 +14,7 @@ Use these demos to try out the available options.
 
 ### Parsers
 * Forms
-  * [Dynamic checkbox sorting](http://jsfiddle.net/Mottie/abkNM/163/) (12/25/2012); [updated for jQuery 1.7+](http://jsfiddle.net/Mottie/abkNM/542/) (3/21/2013).
+  * [Dynamic checkbox sorting](http://jsfiddle.net/Mottie/abkNM/2889/) (12/25/2012); [updated for jQuery 1.7+](http://jsfiddle.net/Mottie/abkNM/2890/) (3/21/2013).
   * [Dynamic checkbox sorting w/pager plugin](http://jsfiddle.net/Mottie/abkNM/165/).
   * [Dynamic input value sorting](http://jsfiddle.net/Mottie/abkNM/4/).
 
