@@ -41,7 +41,7 @@ Use these demos to try out the available options.
 
   * [Date range select](http://jsfiddle.net/Mottie/abkNM/12/) - using `filter_functions`.
   * [Bootstrap-daterangepicker](http://jsfiddle.net/abkNM/2188/) - uses [dangrossman/bootstrap-daterangepicker](https://github.com/dangrossman/bootstrap-daterangepicker) plugin.
-  * [jQuery Date Range Picker](http://jsfiddle.net/Mottie/abkNM/2912/) - uses [longbill/jquery-date-range-picker](https://github.com/longbill/jquery-date-range-picker) plugin.
+  * [jQuery Date Range Picker](http://jsfiddle.net/Mottie/abkNM/2919/) - uses [longbill/jquery-date-range-picker](https://github.com/longbill/jquery-date-range-picker) plugin.
   * [jQuery Datepicker](http://jsfiddle.net/Mottie/abkNM/2914/) - uses [keith wood datepicker](http://keith-wood.name/datepick.html#range) plugin.
   * [jQUery Filament Group Datepicker](http://jsfiddle.net/Mottie/abkNM/2915/) - uses [Filament Group Date Range Picker](http://filamentgroup.com/lab/date-range-picker-using-jquery-ui-16-and-jquery-ui-css-framework.html) plugin.
 

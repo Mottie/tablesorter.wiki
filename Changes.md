@@ -4,6 +4,31 @@
 
 ## <a name="m2.17">Version 2.17</a>
 
+#### <a name="v2.17.1">Version 2.17.1</a> (5/28/2014)
+
+* Docs:
+  * Add some missing examples &amp; updated some version number comments for the last update
+  * Reflow widget: Fix demo to use preset widths &amp; css transitions instead of forcing users to manually resize the examples.
+  * Output widget: add note about modifying the `.htaccess` file to enable downloading in both IE &amp; Firefox.
+
+* Core
+  * Allow use of select &amp; buttons within header cells. Previously only inputs were allowed. Fixes [issue #625](https://github.com/Mottie/tablesorter/issues/625).
+  * Add `parser-false` setting to prevent extracting &amp; parsing of content from set columns. Fixes [issue #629](https://github.com/Mottie/tablesorter/issues/629).
+
+* Filter widget
+  * Add a not-exact-match (`!=`) filter type (e.g. `!"Bruce"` or `!Bruce=` will show all rows that don't exactly match `Bruce`). See [issue #628](https://github.com/Mottie/tablesorter/issues/628).
+
+* Math widget
+  * Values are now obtained from data-attributes first, then the actual cell content. This will allow making calculations with higher precision values. Fixes [issue #624](https://github.com/Mottie/tablesorter/issues/624).
+
+* Pager (addon &amp; widget)
+  * The `ajaxProcessing` function now includes the jqxhr parameter. Thanks [JuarezTurrini](https://github.com/JuarezTurrini)! See [pull #626](https://github.com/Mottie/tablesorter/pull/626)
+  * Update the custom controls example to properly work with the pager widget. Fixes [issue #631](https://github.com/Mottie/tablesorter/issues/631).
+  * Fix widgets sometimes not being applied after page change.
+
+* Parser
+  * input-select parser no longer binds to non-tablesorter tables. Fixes [issue #633](https://github.com/Mottie/tablesorter/issues/633).
+
 #### <a name="v2.17.0">Version 2.17.0</a> (5/22/2014)
 
 * Overall
