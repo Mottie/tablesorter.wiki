@@ -71,7 +71,7 @@ Use these demos to try out the available options.
 * [Tablesorter in jQuery UI tabs](http://jsfiddle.net/Mottie/abkNM/786/) - from [this Stackoverflow question](http://stackoverflow.com/q/16677472/145346).
 * [Scroll to id with sticky headers](http://jsfiddle.net/abkNM/2178/)
 * [Save child row state on page refresh](http://jsfiddle.net/Mottie/abkNM/2624/) - see [issue #595](https://github.com/Mottie/tablesorter/issues/595).
-* [Make child rows sortable within a parent](http://jsfiddle.net/Mottie/abkNM/2987/) - see [issue #636](https://github.com/Mottie/tablesorter/issues/636#issuecomment-45022019) for limitations.
+* [Make child rows manually sortable within a parent](http://jsfiddle.net/Mottie/abkNM/2987/) - see [issue #636](https://github.com/Mottie/tablesorter/issues/636#issuecomment-45022019) for limitations.
 
 ### Plugins (3rd party)
 * [quicksearch](https://github.com/riklomas/quicksearch) plugin - [with pager](http://jsfiddle.net/Mottie/ZFZNF/16/) &amp; [without pager](http://jsfiddle.net/Mottie/ZFZNF/15/).
