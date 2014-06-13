@@ -32,19 +32,19 @@ Use these demos to try out the available options.
 
 ### Widgets
 * Filter Widget
-  * [External Control of filter widget select](http://jsfiddle.net/Mottie/abkNM/11/)
+  * [External Control of filter widget select](http://jsfiddle.net/Mottie/abkNM/11/).
   * [Save filters on reload](http://jsfiddle.net/Mottie/abkNM/898/); see [issue #146](https://github.com/Mottie/tablesorter/issues/146).
   * [Filter toggle buttons](http://jsfiddle.net/Mottie/abkNM/182/embedded/result/) - allows multiple filters; see [Stackoverflow](http://stackoverflow.com/questions/13440772/tablesorter-sort-multiple-checkboxes-multiple-columns/13514749).
   * [Modify the filters sent to server](http://jsfiddle.net/4mVfu/2063/) - this demo shows how you can modify the filters for MySQL to use `filter_startsWith` (or ends with) searchs; see [issue #526](https://github.com/Mottie/tablesorter/issues/526).
   * [No filter result message](http://jsfiddle.net/Mottie/4mVfu/2377/) - see [Stackoverflow](http://stackoverflow.com/questions/23129215/tablefilter-plugin-with-null-data).
-  * [Select option sorts using a custom parser](http://jsfiddle.net/Mottie/abkNM/2645/)
-  * [Populate select from a list in the cell](http://jsfiddle.net/Mottie/abkNM/3080/) - see [this Stackoverflow question](http://stackoverflow.com/questions/24193481/tablesorter-select-box-with-a-custom-match-function).
+  * [Select option sorts using a custom parser](http://jsfiddle.net/Mottie/abkNM/2645/).
+  * [Populate select from a list in the cell](http://jsfiddle.net/Mottie/abkNM/3080/) - see [Stackoverflow](http://stackoverflow.com/questions/24193481/tablesorter-select-box-with-a-custom-match-function).
 
   * [Date range select](http://jsfiddle.net/Mottie/abkNM/12/) - using `filter_functions`.
   * [Bootstrap-daterangepicker](http://jsfiddle.net/abkNM/2188/) - uses [dangrossman/bootstrap-daterangepicker](https://github.com/dangrossman/bootstrap-daterangepicker) plugin.
   * [jQuery Date Range Picker](http://jsfiddle.net/Mottie/abkNM/2919/) - uses [longbill/jquery-date-range-picker](https://github.com/longbill/jquery-date-range-picker) plugin.
   * [jQuery Datepicker](http://jsfiddle.net/Mottie/abkNM/2914/) - uses [keith wood datepicker](http://keith-wood.name/datepick.html#range) plugin.
-  * [jQUery Filament Group Datepicker](http://jsfiddle.net/Mottie/abkNM/2915/) - uses [Filament Group Date Range Picker](http://filamentgroup.com/lab/date-range-picker-using-jquery-ui-16-and-jquery-ui-css-framework.html) plugin.
+  * [jQuery Filament Group Datepicker](http://jsfiddle.net/Mottie/abkNM/2915/) - uses [Filament Group Date Range Picker](http://filamentgroup.com/lab/date-range-picker-using-jquery-ui-16-and-jquery-ui-css-framework.html) plugin.
 
 * Other
   * Automatic Row numbering ([with pager](http://jsfiddle.net/Mottie/4mVfu/1162/) &amp; [without pager](http://jsfiddle.net/Mottie/abkNM/9/)); see [Stackoverflow](http://stackoverflow.com/questions/18763027/jquery-tablesorter-index-column-insert).
