@@ -39,7 +39,6 @@ Use these demos to try out the available options.
   * [No filter result message](http://jsfiddle.net/Mottie/4mVfu/2377/) - see [Stackoverflow](http://stackoverflow.com/questions/23129215/tablefilter-plugin-with-null-data).
   * [Select option sorts using a custom parser](http://jsfiddle.net/Mottie/abkNM/2645/).
   * [Populate select from a list in the cell](http://jsfiddle.net/Mottie/abkNM/3080/) - see [Stackoverflow](http://stackoverflow.com/questions/24193481/tablesorter-select-box-with-a-custom-match-function).
-
   * [Date range select](http://jsfiddle.net/Mottie/abkNM/12/) - using `filter_functions`.
   * [Bootstrap-daterangepicker](http://jsfiddle.net/abkNM/2188/) - uses [dangrossman/bootstrap-daterangepicker](https://github.com/dangrossman/bootstrap-daterangepicker) plugin.
   * [jQuery Date Range Picker](http://jsfiddle.net/Mottie/abkNM/2919/) - uses [longbill/jquery-date-range-picker](https://github.com/longbill/jquery-date-range-picker) plugin.
