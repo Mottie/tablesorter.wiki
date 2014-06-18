@@ -4,6 +4,41 @@
 
 ## <a name="m2.17">Version 2.17</a>
 
+#### <a name="v2.17.2">Version 2.17.2</a> (6/18/2014)
+
+* Docs
+  * Added more details about using pager ajax options.
+
+* Core
+  * The `clearTableBody` function now detaches rows instead of incorrectly detaching the tbody.
+
+* Editable widget:
+  * Corrected document option name typo. Fixes [issue #635](https://github.com/Mottie/tablesorter/issues/635). Thanks [shobute](https://github.com/shobute)!
+
+* Filter widget:
+  * The `selectSource` option now correctly handles parsed values that return zero.
+  * Filter formatter for jQuery UI datepicker now remembers the correct date.
+  * Corrected filter events & prevent table manipulation if filters are empty on initialization. Fixes [issue #645](https://github.com/Mottie/tablesorter/issues/645).
+
+* Pager addon/widget:
+
+  * Specifically target rows to prevent issues with ember scripts. Fixes [issue #638](https://github.com/Mottie/tablesorter/issues/638).
+  * Correctly detach and append jQuery rows provided by the `ajaxProcessing` function. Fixes [issue #650](https://github.com/Mottie/tablesorter/issues/650).
+
+* Print
+  * jQuery requirement modified to support jQuery v1.2+ (previously it was v1.7+).
+  * Popup now automatically closes with print dialog. Fixes [issue #643](https://github.com/Mottie/tablesorter/issues/643).
+
+* Scroller widget:
+  * The `thead` width is now set in IE. Fixes [issue #637](https://github.com/Mottie/tablesorter/issues/637).
+  * Set column widths are now maintained, including Bootstrap. Fixes issues [#634](https://github.com/Mottie/tablesorter/issues/634) &amp; [#380](https://github.com/Mottie/tablesorter/issues/380).
+  * Change default scroll bar width to `18`. Fixes [issue #363](https://github.com/Mottie/tablesorter/issues/363).
+  * Scroller now behaves properly with horizontal overflow scroll, column alignments, and hidden cells. Fixes issues [#340](https://github.com/Mottie/tablesorter/issues/340) &amp; [#333](https://github.com/Mottie/tablesorter/issues/333).
+
+* Themes
+  * Bootstrap white unsorted icon now shows when the `icon-white` class is added. See [issue #648](https://github.com/Mottie/tablesorter/issues/648).
+  * Remove auto height settings from filter elements.
+
 #### <a name="v2.17.1">Version 2.17.1</a> (5/28/2014)
 
 * Docs:
