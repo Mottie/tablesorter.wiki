@@ -29,6 +29,7 @@ Use these demos to try out the available options.
   * [File types](http://jsfiddle.net/Mottie/abkNM/1542/)
   * [Metric numbers](http://jsfiddle.net/Mottie/abkNM/382/) (including binary sizes, e.g. 1 Mb)
   * Title parser: ([basic](http://jsfiddle.net/Mottie/abkNM/5/) &amp; [extendable language support](http://mottie.github.io/tablesorter/docs/example-parsers-ignore-articles.html)) version - Ignore "The", "A" and "An" in book and movie titles.
+  * [Generic version parser](http://jsfiddle.net/Mottie/abkNM/3156/) - see [Stackoverflow](http://stackoverflow.com/q/24329707/145346).
 
 ### Widgets
 * Filter Widget
@@ -40,6 +41,7 @@ Use these demos to try out the available options.
   * [Select option sorts using a custom parser](http://jsfiddle.net/Mottie/abkNM/2645/).
   * [Populate select from a LIST in the cell](http://jsfiddle.net/Mottie/abkNM/3080/) - see [Stackoverflow](http://stackoverflow.com/questions/24193481/tablesorter-select-box-with-a-custom-match-function).
   * [Populate select from a TABLE within the cell](http://jsfiddle.net/Mottie/abkNM/3081/).
+  * [Show/hide rows from the filter](http://jsfiddle.net/Mottie/abkNM/3155/) - see [Stackoverflow](http://stackoverflow.com/q/24316468/145346).
   <p>Date Pickers
   * [Date range select](http://jsfiddle.net/Mottie/abkNM/12/) - using `filter_functions`.
   * [Bootstrap-daterangepicker](http://jsfiddle.net/abkNM/2188/) - uses [dangrossman/bootstrap-daterangepicker](https://github.com/dangrossman/bootstrap-daterangepicker) plugin.
@@ -63,6 +65,7 @@ Use these demos to try out the available options.
 * [Sort a column containing a range of numbers](http://jsfiddle.net/Mottie/abkNM/901/) -  from [this Stackoverflow](http://stackoverflow.com/questions/16852837/range-of-numbers-in-a-column-with-tablesorter) question.
 * [Move checked rows into a non-sortable tbody](http://jsbin.com/igijer/2/edit?js,output) - from [this Stackoverflow](http://stackoverflow.com/q/16365368/145346) question.
 * [Make sort arrows separate](http://jsfiddle.net/abkNM/2658/) - See [issue #601](https://github.com/Mottie/tablesorter/issues/601).
+* [Dynamic `sortAppend`](http://jsfiddle.net/Mottie/abkNM/3267/) - see [issue #3](https://github.com/Mottie/tablesorter/issues/3).
 
 ### Misc
 * [A basic demo](http://jsfiddle.net/Mottie/vCTHw/729/) that totals up columns and rows - it utilizes multiple tbodies in the table
