@@ -14,8 +14,8 @@ Use these demos to try out the available options.
 
 ### Parsers
 * Forms
-  * [Dynamic checkbox sorting](http://jsfiddle.net/Mottie/abkNM/2889/) (12/25/2012); [updated for jQuery 1.7+](http://jsfiddle.net/Mottie/abkNM/2890/) (3/21/2013).
-  * [Dynamic checkbox sorting w/pager plugin](http://jsfiddle.net/Mottie/abkNM/165/).
+  * [Dynamic checkbox sorting](http://jsfiddle.net/Mottie/abkNM/2889/) (12/25/2012); [updated for jQuery 1.7+](http://jsfiddle.net/Mottie/abkNM/3386/) (7/8/2014).
+  * [Dynamic checkbox sorting w/pager plugin](http://jsfiddle.net/Mottie/abkNM/165/); [updated to include filter widget](http://jsfiddle.net/Mottie/abkNM/3387/) (7/8/2014).
   * [Dynamic input value sorting](http://jsfiddle.net/Mottie/abkNM/4/).
 
 * Dates
@@ -42,6 +42,7 @@ Use these demos to try out the available options.
   * [Populate select from a LIST in the cell](http://jsfiddle.net/Mottie/abkNM/3080/) - see [Stackoverflow](http://stackoverflow.com/questions/24193481/tablesorter-select-box-with-a-custom-match-function).
   * [Populate select from a TABLE within the cell](http://jsfiddle.net/Mottie/abkNM/3081/).
   * [Show/hide rows from the filter](http://jsfiddle.net/Mottie/abkNM/3155/) - see [Stackoverflow](http://stackoverflow.com/q/24316468/145346).
+  * [Add custom filters](http://jsfiddle.net/Mottie/abkNM/3374/) - add custom filter types to search from beginning or end of the content.
   <p>Date Pickers
   * [Date range select](http://jsfiddle.net/Mottie/abkNM/12/) - using `filter_functions`.
   * [Bootstrap-daterangepicker](http://jsfiddle.net/abkNM/2188/) - uses [dangrossman/bootstrap-daterangepicker](https://github.com/dangrossman/bootstrap-daterangepicker) plugin.
