@@ -14,7 +14,7 @@ Use these demos to try out the available options.
 
 ### Parsers
 * Forms
-  * [Dynamic checkbox sorting](http://jsfiddle.net/Mottie/abkNM/2889/) (12/25/2012); [updated for jQuery 1.7+](http://jsfiddle.net/Mottie/abkNM/3386/) (7/8/2014).
+  * [Dynamic checkbox sorting](http://jsfiddle.net/Mottie/abkNM/2889/) (12/25/2012); [updated for jQuery 1.7+](http://jsfiddle.net/Mottie/abkNM/3390/) (7/8/2014).
   * [Dynamic checkbox sorting w/pager plugin](http://jsfiddle.net/Mottie/abkNM/165/); [updated to include filter widget](http://jsfiddle.net/Mottie/abkNM/3387/) (7/8/2014).
   * [Dynamic input value sorting](http://jsfiddle.net/Mottie/abkNM/4/).
 
@@ -67,6 +67,7 @@ Use these demos to try out the available options.
 * [Move checked rows into a non-sortable tbody](http://jsbin.com/igijer/2/edit?js,output) - from [this Stackoverflow](http://stackoverflow.com/q/16365368/145346) question.
 * [Make sort arrows separate](http://jsfiddle.net/abkNM/2658/) - See [issue #601](https://github.com/Mottie/tablesorter/issues/601).
 * [Dynamic `sortAppend`](http://jsfiddle.net/Mottie/abkNM/3267/) - see [issue #3](https://github.com/Mottie/tablesorter/issues/3).
+* Sort column content two different ways (by name or percentage); two methods: [method 1](http://jsfiddle.net/Mottie/abkNM/3393/) and [method 2](http://jsfiddle.net/Mottie/abkNM/3394/) (by [Banana](http://stackoverflow.com/users/2801037/banana)) - see [this Stackoverflow](http://stackoverflow.com/q/24636761/145346) question.
 
 ### Misc
 * [A basic demo](http://jsfiddle.net/Mottie/vCTHw/729/) that totals up columns and rows - it utilizes multiple tbodies in the table
