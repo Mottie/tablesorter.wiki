@@ -4,6 +4,40 @@
 
 ## <a name="m2.17">Version 2.17</a>
 
+#### <a name="v2.17.5">Version 2.17.5</a> (7/17/2014)
+
+* Core
+  * Update `config.totalRows` variable before initialization. Fixes [issue #670](https://github.com/Mottie/tablesorter/issues/670).
+  * Add `config.table` variable; useful for functions that only pass the `config`.
+  * Ensure widget init functions are only called once; and set indicator for all widgets, not just ones with options (for `hasWidget`).
+
+* Docs
+  * Add [custom filter widget search types demo](http://mottie.github.io/tablesorter/docs/example-filter-custom-search.html).
+  * Add `imgAttr` parser "utility option" instructions.
+
+* Filter
+  * Force cache build on initial search when `delayInit` is `true`. Fixes [issue #678](https://github.com/Mottie/tablesorter/issues/678).
+  * Make `config.filteredRows` count available within `filterInit` event. Fixes [issue #670](https://github.com/Mottie/tablesorter/issues/670).
+  * Selects now obtain parsed data when it is set for a particular column. Fixes [issue #684](https://github.com/Mottie/tablesorter/issues/684).
+  * Ignore change event if input value hasn't changed, otherwise it interferes with other events within the table. Fixes [issue #685](https://github.com/Mottie/tablesorter/issues/685).
+  * Ensure search query is parsed for both specific filter types and non-filter type searches, if the column is set to use parsed data.
+  * Filter initialization ("filterInit") event is now delayed to prevent filterStart &amp; filterEnd event spamming. Fixes [issue #668](https://github.com/Mottie/tablesorter/issues/668).
+  * Filter formatter functions are now required to call a function after initialization to delay "filterInit" event. Fixes [issue #668](https://github.com/Mottie/tablesorter/issues/668).
+
+* Output
+  * Update download method which allows downloading files without modifying the server htaccess. Fixes [issue #681](https://github.com/Mottie/tablesorter/issues/681).
+
+* Pager
+  * Initialize without building cache when `delayInit` is `true`. Fixes [issue #678](https://github.com/Mottie/tablesorter/issues/678).
+
+* Parsers
+  * Update input/select element binding
+  * Add image alt parser; set `config.imgAttr` with attribute to target (default is `"alt"`).
+  * Add `select-text` parser which grabs the currently selected option text instead of the select value.
+
+* Resizable
+  * Remove unused grip code
+
 #### <a name="v2.17.4">Version 2.17.4</a> (7/4/2014)
 
 * Docs
