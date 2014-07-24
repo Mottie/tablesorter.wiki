@@ -1,6 +1,7 @@
 \* Note: the three periods or digits preceding the text refers to the associated issue #.
 
 ## High Priority
+* [ ] ... add extraction methods for parsing, so an element can still use built-in parsers (input + date parser)
 * [ ] ... output widget to get parsed data (inputs, select, checkboxes, etc)
 * [ ] ... make stickyHeaders attach to a div and make that sticky instead of the actual table
 * [ ] ... jQuery UI selectmenu filterFormatter
