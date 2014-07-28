@@ -24,6 +24,7 @@
 * [ ] [410](https://github.com/Mottie/tablesorter/issues/410) Hierarchical sorting
 * [ ] [396](https://github.com/Mottie/tablesorter/issues/396) filter child row specific column
 * [ ] [311](https://github.com/Mottie/tablesorter/issues/311) filter completely custom row demo
+* [ ] [215](https://github.com/Mottie/tablesorter/issues/215) scroller + resizable
 * [ ] [195](https://github.com/Mottie/tablesorter/issues/195) Widget - sort tbodies
 * [ ] ... Add removeRows method (needed for pager with removeRows true)
 * [ ] ... build table from array (paged) - http://stackoverflow.com/q/22942176/145346
