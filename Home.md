@@ -6,6 +6,7 @@ Use these demos to try out the available options.
 * [tablesorter UI theme](http://jsfiddle.net/Mottie/abkNM/325/) - test out the jQuery UI theme widget; separate because of the different stylesheets.
 * [tablesorter Bootstrap with pager](http://jsfiddle.net/Mottie/e3V9V/) - test out Bootstrap with the pager plugin
 * [tablesorter with pager](http://jsfiddle.net/Mottie/4mVfu/1/) - test tablesorter with the pager plugin
+* [tablesorter with ajax pager](http://jsfiddle.net/Mottie/uwZc2/) - this demo uses filltext.com, so there is no sorting or filtering.
 * tablesorter [LESS theme](http://codepen.io/Mottie/pen/eqBbn) -  modify the colors dynamically in this LESS theme demo!
 * tablesorter [Bootstrap LESS theme](http://codepen.io/Mottie/pen/Ltzpi/) - modify the colors dynamically.
 * tablesorter [Metro LESS theme](http://codepen.io/Mottie/details/gCslk/) - inspired by the [jTable.org](http://www.jtable.org/) metro styles.
