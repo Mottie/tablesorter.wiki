@@ -8,6 +8,7 @@
 * [ ] [574](https://github.com/Mottie/tablesorter/issues/574) filter search through cell array (child rows, multiple values in cell) - http://stackoverflow.com/a/22916973/145346
 * [ ] ... update core to allow loading an array of rows & not build them into DOM
 * [ ] ... update scroller widget to allow scrolling through an array of rows; building them into DOM as necessary (using [this code](http://jlongster.com/Removing-User-Interface-Complexity,-or-Why-React-is-Awesome) - scroll 1/2 way down until "Foo Bar ###" is seen)
+* [ ] ... filter_type option to set default filter type per column http://stackoverflow.com/q/25275912/145346
 
 ## Med Priority
 * [ ] [658](https://github.com/Mottie/tablesorter/issues/658) disable natural sort chunking.
