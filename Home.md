@@ -56,6 +56,7 @@ Use these demos to try out the available options.
   * Automatic Row numbering with [values instead of an index](http://jsfiddle.net/Mottie/abkNM/2829/). See [issue #616](https://github.com/Mottie/tablesorter/issues/616).
   * [Add a spacer after groups of same content](http://jsfiddle.net/Mottie/abkNM/10/) (updated 6/2/2012); see [Stackoverflow](http://stackoverflow.com/questions/9251256/jquery-tablesorter-possible-to-group-sorted-rows/9355781#9355781).
   * Output widget: [most basic setup](http://jsfiddle.net/Mottie/abkNM/2617/)
+  * [Editable widget + jQuery UI Autocomplete](http://codepen.io/anon/pen/kcwKp) - thanks @TheSin-!
 
 ### Sorting
 * Block sort (set sorter false) on a variable number of columns by [setting header class name](http://stackoverflow.com/a/9592289/145346) or [setting the `headers` option](http://jsfiddle.net/Mottie/abkNM/13/); see [issue #205](https://github.com/Mottie/tablesorter/issues/205).
