@@ -43,7 +43,7 @@ Use these demos to try out the available options.
   * [Populate select from a LIST in the cell](http://jsfiddle.net/Mottie/abkNM/3080/) - see [Stackoverflow](http://stackoverflow.com/questions/24193481/tablesorter-select-box-with-a-custom-match-function).
   * [Populate select from a TABLE within the cell](http://jsfiddle.net/Mottie/abkNM/3081/).
   * [Show/hide rows from the filter](http://jsfiddle.net/Mottie/abkNM/3155/) - see [Stackoverflow](http://stackoverflow.com/q/24316468/145346).
-  * [Add custom filters](http://jsfiddle.net/Mottie/abkNM/3374/) - add custom filter types to search from beginning or end of the content.
+  * [Add custom filters](http://jsfiddle.net/Mottie/abkNM/3825/) - add custom filter types to search from beginning or end of the content.
   <p>Date Pickers
   * [Date range select](http://jsfiddle.net/Mottie/abkNM/12/) - using `filter_functions`.
   * [Bootstrap-daterangepicker](http://jsfiddle.net/abkNM/2188/) - uses [dangrossman/bootstrap-daterangepicker](https://github.com/dangrossman/bootstrap-daterangepicker) plugin.
