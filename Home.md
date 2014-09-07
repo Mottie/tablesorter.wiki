@@ -35,6 +35,7 @@ Use these demos to try out the available options.
 ### Widgets
 * Filter Widget
   * [External Control of filter widget select](http://jsfiddle.net/Mottie/abkNM/11/).
+  * [External multi-select](http://jsfiddle.net/abkNM/3935/); see [issue #717](https://github.com/Mottie/tablesorter/issues/717).
   * [Save filters on reload](http://jsfiddle.net/Mottie/abkNM/898/); see [issue #146](https://github.com/Mottie/tablesorter/issues/146).
   * [Filter toggle buttons](http://jsfiddle.net/Mottie/abkNM/182/embedded/result/) - allows multiple filters; see [Stackoverflow](http://stackoverflow.com/questions/13440772/tablesorter-sort-multiple-checkboxes-multiple-columns/13514749).
   * [Modify the filters sent to server](http://jsfiddle.net/4mVfu/2063/) - this demo shows how you can modify the filters for MySQL to use `filter_startsWith` (or ends with) searchs; see [issue #526](https://github.com/Mottie/tablesorter/issues/526).
