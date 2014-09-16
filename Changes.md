@@ -4,6 +4,57 @@
 
 ## <a name="m2.17">Version 2.17</a>
 
+#### <a name="v2.17.8">Version 2.17.8</a> (9/15/2014)
+
+* Core
+  * Fix `widthFixed` option to ignore info block tbodies.
+  * Make `emptyTo` & `stringTo` settings case insensitive.
+  * An empty string `headerTemplate` option will now prevent adding an inner div to the header.
+* Docs
+  * Fix setting active accordion from hash script.
+  * Add `emptyTo` clarification.
+  * Main readme: Add related projects section.
+* Editable
+  * Autoresort true no longer breaks the table.
+  * Update demo to use row id instead of index.
+  * Update validate function to allow setting it per column.
+  * Add `editable_focus`, `editable_blur` and `editable_selectAll` options. See [issue #708](//github.com/Mottie/tablesorter/issues/708).
+  * Add `editable_wrapContent` option.
+  * Add `editable_trimContent` option.
+  * Validate function now includes a contenteditable element parameter.
+  * All text callback parameters are now trimmed.
+  * Trim everything & revert widget changes.
+  * Refocus edited element after resort only.
+  * Switch form focus to focusout.
+* Filter
+  * Add `filter_defaultFilter` option.
+      * fix issue with using class selectors.
+      * Make happy with spaces within the query.
+      * Will override exact/partial select filters. Fixes [issue #721](//github.com/Mottie/tablesorter/issues/721).
+      * Fixes [issue #704](//github.com/Mottie/tablesorter/issues/704).
+  * Add `filter_excludeFilter` option; add multiple exclusions separated by spaces, not commas.
+  * Prevent multiple searches during initialization.
+  * Ensure initial filter settings get applied.
+  * Selects will exactly match the selected option unless "filter-match" class is set. Fixes [issue #721](//github.com/Mottie/tablesorter/issues/721).
+* Pager
+  * Update cache & rows copy. Fixes [issue #703](//github.com/Mottie/tablesorter/issues/703).
+  * Use native javascript to populate & set the goto select. Fixes [issue #711](//github.com/Mottie/tablesorter/issues/711).
+  * Custom pager controls. Fix control updates for multiple tables.
+  * Fix pager widget to be properly applied after a page move.
+* StickyHeaders: Fix issue so it works with jQuery v1.2.6 again.
+* Zebra: Apply style to one row. Fixes [issue #715](//github.com/Mottie/tablesorter/issues/715).
+* Parser
+  * Duration parser - added with [demo](//mottie.github.io/tablesorter/docs/example-parsers-duration.html).
+  * Select parser - Fix for IE10+ not allowing select options to be clicked.
+  * IgnoreArticles parser - Added `ignoreArticlesExcept` option.
+  * url parser - ensure it is used by the filter widget.
+
+#### <a name="v2.17.7">Version 2.17.7</a> (8/9/2014)
+
+* Core: Do not detach rows before appending to prevent ajax rows from disappearing. Fixes [issue #701](//github.com/Mottie/tablesorter/issues/701).
+* Docs: Fix change log links.
+* Filter: attached external select causing javascript errors. Fixes [issue #702](//github.com/Mottie/tablesorter/issues/702).
+
 #### <a name="v2.17.6">Version 2.17.6</a> (8/1/2014)
 
 * Core
