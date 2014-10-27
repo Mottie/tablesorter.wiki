@@ -1,6 +1,83 @@
 **Wiki**: [[Home]] | [[FAQ]] | [[Snippets]] | [[Search]] | [[Language]] | [[Changes]] | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 
-**Milestones**: <a href="#m2.17">2.17</a> | <a href="#m2.16">2.16</a> | <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2.13">2.13</a> | <a href="#m2.12">2.12</a> | <a href="#m2.11">2.11</a> | <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.3">2.3</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0.6">2.0.6+ (fork created)</a> | <a href="#m2.0.5">2.0.5 (original)</a>
+**Milestones**: <a href="#m2.18">2.18</a> | <a href="#m2.17">2.17</a> | <a href="#m2.16">2.16</a> | <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2.13">2.13</a> | <a href="#m2.12">2.12</a> | <a href="#m2.11">2.11</a> | <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.3">2.3</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0.6">2.0.6+ (fork created)</a> | <a href="#m2.0.5">2.0.5 (original)</a>
+
+## <a name="m2.18">Version 2.18</a>
+
+#### <a name="v2.18.0">Version 2.18.0</a> (10/26/2014)
+
+* Core
+  * Move "ipAddress" parser into `parser-network.js` parser file.
+  * Add "image" parser to core.
+  * Add `widgetClass` option
+      * Allows adding widgets to the table by adding a table class name.
+      * Fix debug logs for applying widgets.
+      * Fixes [issue #743](https://github.com/Mottie/tablesorter/issues/743).
+  * Add `$cell` parameter to parser detection `is` function (`is: function(s, table, cell, $cell) { /* ... */ }`).
+  * Add `$table` parameter to `onRenderHeader` function (`onRenderHeader: function (index, config, $table){ /* ... */ }`).
+  * Fix ARIA caption label reference.
+  * Get column index from data-attribute when sorting.
+  * The `aria-labelledby` attribute is no longer to all nested captions.
+  * Update `widgetClass` option matching. See [issue #743](https://github.com/Mottie/tablesorter/issues/743).
+* Themes
+  * Include caption element in metro theme; update various demo theme selectors to include the metro theme.
+  * Fix zebra striping in nested tables.
+* Parsers
+  * Created `parser-network.js` parser
+      * Removed "ipAddress" parser from core.
+      * Move "ipAddress" parser into this file; a duplicate of the parser named "ipv4Address" is included.
+      * Moved "ipv6Address" parser into this file.
+      * Added new MAC parser.
+  * Update all date parsers to ensure a valid date is being parsed.
+  * Add named number parser & demo.
+* Column Selector widget
+  * Prevent adding a media query when no priorities are set.
+  * `col` element will now be hidden along with the column. Fixes [issues #740](https://github.com/Mottie/tablesorter/issues/740).
+* Editable widget
+  * Make updatable so this widget works with the pager. Fixes [issue #732](https://github.com/Mottie/tablesorter/issues/732).
+* Filter widget
+  * Fix wildcard match logic to behave logically. Fixes [issue #727](https://github.com/Mottie/tablesorter/issues/727).
+  * Add `filter_cellFilter` option. Fixes [issue #731](https://github.com/Mottie/tablesorter/issues/731).
+  * External inputs can now target multiple columns (e.g. `data-column="0-2,4,6-7"`); see [this Stackoverflow question](http://stackoverflow.com/q/26470602/145346).
+  * Any match filters now properly uses `filter_ignoreCase`. Fixes [issue #748](https://github.com/Mottie/tablesorter/issues/748).
+  * Fix saved filter updates to multiple or "any" column inputs.
+* Grouping widget
+  * Add "monthyear" grouping to dates. Fixes [issue #744](https://github.com/Mottie/tablesorter/issues/744).
+* Pager addon & widget
+  * Use a sample of page number links for large collections.
+      * Add `maxOptionSize` option
+      * Tweak code & fix problems introduces in [pull #711](https://github.com/Mottie/tablesorter/pull/711).
+      * Thanks [camallen](https://github.com/camallen)!
+  * Fix ouput display not updating on initialization.
+  * Add url check to allow ajax updating of table. Fixes [issue #730](https://github.com/Mottie/tablesorter/issues/730).
+  * Check for dynamically changing `ajaxUrl` option.
+  * Add `ajaxObject` to the `table.config.pager` variable.
+  * IE requires a value attribute for every option. Fixes [issue #734](https://github.com/Mottie/tablesorter/issues/734).
+  * Revert some code modified for large collections to use jQuery instead of native javascript (more IE issues).
+  * Ensure `pager.filteredRows` is current on page move. See [issue #745](https://github.com/Mottie/tablesorter/issues/745).
+  * Fix empty table select showing 0 & 1 pages.
+  * The `fixedHeight` option is now working properly. Fixes [issue #742](https://github.com/Mottie/tablesorter/issues/742) & [issue #729](https://github.com/Mottie/tablesorter/issues/729).
+  * Widget cleanup & only use the last search data.
+  * Add note about including an ajax `success` function within the `ajaxObject` definition. See [issue #749](https://github.com/Mottie/tablesorter/issues/749).
+* RepeatHeaders widget
+  * Now works with filtered & nested tables.
+* Resizable widget
+  * Make it work inside of an overflow container. Fixes [issue #737](https://github.com/Mottie/tablesorter/issues/737).
+* Scroller widget
+  * Remove `scroller_idPrefix` in lieu of a unique namespace id.
+* StickyHeaders widget
+  * Now stacks when within a nested table.
+  * Wrapped sticky header components (`thead` & `caption`) in a sticky div.
+  * Added `stickyHeaders_xScroll` and `stickyHeaders_yScroll` options.
+  * Removed jQuery UI selection from the demo to allow the accordion to be properly themed.
+* CssStickyHeaders widget
+  * Now stacks when within a nested table.
+  * Removed `cssStickyHeaders_zIndex` option as the widget no longer uses relative positioning (it wasn't necessary)
+  * Please note that **using this widget on nested tables does not work properly in ALL versions of IE** (including IE11).
+* UITheme
+  * Ignore nested tables.
+  * Add method to remove previous theme.
+  * Fix multiple header row sort icons.
 
 ## <a name="m2.17">Version 2.17</a>
 
