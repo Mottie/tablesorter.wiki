@@ -3,14 +3,12 @@
 ## High Priority
 * [ ] ... output widget to get parsed data (inputs, select, checkboxes, etc)
 * [ ] ... make stickyHeaders attach to a div and make that sticky instead of the actual table
-* [ ] ... jQuery UI selectmenu filterFormatter
 * [ ] [574](https://github.com/Mottie/tablesorter/issues/574) filter search through cell array (child rows, multiple values in cell) - http://stackoverflow.com/a/22916973/145346
 * [ ] ... update core to allow loading an array of rows & not build them into DOM
 * [ ] ... update scroller widget to allow scrolling through an array of rows; building them into DOM as necessary (using [this code](http://jlongster.com/Removing-User-Interface-Complexity,-or-Why-React-is-Awesome) - scroll 1/2 way down until "Foo Bar ###" is seen)
 
 ## Med Priority
 * [ ] [658](https://github.com/Mottie/tablesorter/issues/658) disable natural sort chunking.
-* [ ] [641](https://github.com/Mottie/tablesorter/issues/641) stickyHeaders use `onRenderHeader`
 * [ ] [618](https://github.com/Mottie/tablesorter/issues/618) addSorter
 * [ ] ... fix getData, pass it a value (e.g. "filter", "parsed") and it returns true; needed when `<th class="filter-false filter-parsed">`
 * [ ] [535](https://github.com/Mottie/tablesorter/issues/535) external search not updating
@@ -71,6 +69,8 @@
 * [ ] [110](https://github.com/Mottie/tablesorter/issues/110) & [485](https://github.com/Mottie/tablesorter/issues/485) Rowspan functionality
 
 ## Done
+* [x] [641](https://github.com/Mottie/tablesorter/issues/641) stickyHeaders use `onRenderHeader`
+* [x] ... jQuery UI selectmenu <del>filterFormatter</del> (no `filterFormatter` function needed, see [this demo](http://jsfiddle.net/Mottie/abkNM/4406/))
 * [x] ... filter using ^ or $ alone
 * [x] ... $.tablesorter.hasWidget('pager');
 * [x] [662](https://github.com/Mottie/tablesorter/issues/662) throttle resize mousemove
