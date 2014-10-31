@@ -33,6 +33,8 @@ Use these demos to try out the available options.
   * [Generic version parser](http://jsfiddle.net/Mottie/abkNM/3156/) - see [Stackoverflow](http://stackoverflow.com/q/24329707/145346).
 
 ### Widgets
+* Pager
+  * [Custom Pager with Progress bar](http://codepen.io/TheSin/pen/vGnAa) by [TheSin-](https://github.com/TheSin-).
 * Filter Widget
   * [External Control of filter widget select](http://jsfiddle.net/Mottie/abkNM/11/).
   * [External multi-select](http://jsfiddle.net/abkNM/3935/); see [issue #717](https://github.com/Mottie/tablesorter/issues/717).
@@ -58,7 +60,7 @@ Use these demos to try out the available options.
   * Automatic Row numbering with [values instead of an index](http://jsfiddle.net/Mottie/abkNM/2829/). See [issue #616](https://github.com/Mottie/tablesorter/issues/616).
   * [Add a spacer after groups of same content](http://jsfiddle.net/Mottie/abkNM/10/) (updated 6/2/2012); see [Stackoverflow](http://stackoverflow.com/questions/9251256/jquery-tablesorter-possible-to-group-sorted-rows/9355781#9355781).
   * Output widget: [most basic setup](http://jsfiddle.net/Mottie/abkNM/2617/)
-  * [Editable widget + jQuery UI Autocomplete](http://codepen.io/TheSin/pen/kFrBj) - thanks @TheSin-!
+  * [Editable widget + jQuery UI Autocomplete](http://codepen.io/TheSin/pen/kFrBj) - thanks @[TheSin-](https://github.com/TheSin-)!
 
 ### Sorting
 * Block sort (set sorter false) on a variable number of columns by [setting header class name](http://stackoverflow.com/a/9592289/145346) or [setting the `headers` option](http://jsfiddle.net/Mottie/abkNM/13/); see [issue #205](https://github.com/Mottie/tablesorter/issues/205).
