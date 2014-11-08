@@ -2,7 +2,6 @@
 
 ## High Priority
 * [ ] ... output widget to get parsed data (inputs, select, checkboxes, etc)
-* [ ] ... make stickyHeaders attach to a div and make that sticky instead of the actual table
 * [ ] [574](https://github.com/Mottie/tablesorter/issues/574) filter search through cell array (child rows, multiple values in cell) - http://stackoverflow.com/a/22916973/145346
 * [ ] ... update core to allow loading an array of rows & not build them into DOM
 * [ ] ... update scroller widget to allow scrolling through an array of rows; building them into DOM as necessary (using [this code](http://jlongster.com/Removing-User-Interface-Complexity,-or-Why-React-is-Awesome) - scroll 1/2 way down until "Foo Bar ###" is seen)
@@ -26,6 +25,7 @@
 * [ ] ... build table from array (paged) - http://stackoverflow.com/q/22942176/145346
 * [ ] ... update build widget docs - include <head> files - http://stackoverflow.com/questions/22274379/table-not-building
 * [ ] ... setFilter should set last filter data if no filters are found?
+* [ ] ... Add options to sort child rows - see https://github.com/christianbach/tablesorter/pull/49
 
 ## Low Priority
 * [ ] [495](https://github.com/Mottie/tablesorter/issues/495) Scroller widget + resizable/reorder
@@ -39,8 +39,8 @@
 * [ ] [335](https://github.com/Mottie/tablesorter/issues/335) Resize + stickyHeaders
 * [ ] ... config.debug, config.pager.debug, config.core.debug, config.filter.debug, etc... reduce console spam (debug: true, false, all, "pager")
 * [ ] ... integrate DISCUQ into docs
-
 ---
+* [ ] [634](https://github.com/Mottie/tablesorter/issues/634) Make themes work with a fixed table layout
 * [ ] [413](https://github.com/Mottie/tablesorter/issues/413) Bootstrap responsive theme
 * [ ] [410](https://github.com/Mottie/tablesorter/issues/410) Hierarchical sorting
 * [ ] [273](https://github.com/Mottie/tablesorter/issues/273) Tablesorter with large data sets
@@ -69,6 +69,7 @@
 * [ ] [110](https://github.com/Mottie/tablesorter/issues/110) & [485](https://github.com/Mottie/tablesorter/issues/485) Rowspan functionality
 
 ## Done
+* [x] [724](https://github.com/Mottie/tablesorter/issues/724) make stickyHeaders attach to a div and make that sticky instead of the actual table.
 * [x] [641](https://github.com/Mottie/tablesorter/issues/641) stickyHeaders use `onRenderHeader`
 * [x] ... jQuery UI selectmenu <del>filterFormatter</del> (no `filterFormatter` function needed, see [this demo](http://jsfiddle.net/Mottie/abkNM/4406/))
 * [x] ... filter using ^ or $ alone
