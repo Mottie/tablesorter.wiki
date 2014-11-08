@@ -4,6 +4,17 @@
 
 ## <a name="m2.18">Version 2.18</a>
 
+#### <a name="v2.18.3">Version 2.18.3</a> (11/7/2014)
+
+* Core
+  * Add class names to the header icons: `cssIconNone`, `cssIconAsc` & `cssIconDesc` to indicate the sort status.
+  * The `widthFixed` option will no longer target nested table `colgroup` elements to determine if it needs to add a new `colgroup`.
+* Docs
+  * Updated Bootstrap theme example.
+  * Pager widget option comment corrections.
+* Themes: update all themes to hide all elements in the filter row when the `filter_hideFilters` option is `true`
+* CssStickyHeaders widget: tables with a caption now work properly in Firefox.
+
 #### <a name="v2.18.2">Version 2.18.2</a> (11/3/2014)
 
 * Filter widget
@@ -27,7 +38,7 @@
   * Update to Bootstrap 3.3.0.
   * Update QUnit & fixed testing errors.
   * Various updates to version numbers & corrections.
-  
+
 * ColumnSelector widget:
   * Remove breakpoint sorting. See [pull #759](https://github.com/Mottie/tablesorter/pull/759). Thanks [yelly](https://github.com/yelly)!
 
@@ -589,7 +600,7 @@
 
 #### <a name="v2.16.1">Version 2.16.1</a> (4/24/2014)
 
-* Core: 
+* Core:
   * Fixed an issue where ajax loaded data would cause a javascript error because of improper ignoring of data.
   * Ajax loaded data will now be parsed and cached - so stuff like the grouping widget will work properly.
 
@@ -919,7 +930,7 @@
 * Core
   * Add accessibility attributes to tablesorter (aria).
   * Make header's `bindEvent` function public to allow easier binding to cloned table headers.
-  * Add an unsorted header class name option `cssNone` (empty string by default) and now all unsorted headers will have a class name of `tablesorter-headerUnSorted` applied; updated destroy method to remove header unsorted class name. 
+  * Add an unsorted header class name option `cssNone` (empty string by default) and now all unsorted headers will have a class name of `tablesorter-headerUnSorted` applied; updated destroy method to remove header unsorted class name.
   * Ensure only "updateRow" is triggered within the pager plugin to prevent issues with Proptype.js, see [issue #217](https://github.com/Mottie/tablesorter/issues/217).
   * Clean up all public API functions to accept `table` as either a DOM element or a jQuery table object.
   * The log will now display console errors and/or warnings based on those key words.
@@ -1641,7 +1652,7 @@
 
       * The only option that gets overwritten is the `url` option. It is set by the `ajaxUrl` and `customAjaxUrl` options.
       * Fulfills [issue #280](https://github.com/Mottie/tablesorter/pull/280).
-  
+
   * Updated `ajaxProcessing` to now make returning rows optional, or it can now accept the rows as a jQuery object instead of an array. The addon triggers an "update" event internally, so no need to include that.
       * Return a jQuery object
 
@@ -2280,7 +2291,7 @@
   * If an option has `selected="selected"` as an attribute, it will override the pager `size` option.
   * Pager `size` option is no longer ignored even if no option in the page size select is selected.
   * Fixes an problem brought up in [issue #122](https://github.com/Mottie/tablesorter/issues/122#issuecomment-9791538).
-* The pager plugin will now update when an `updateComplete` or `filterEnd` event is triggered on the table. 
+* The pager plugin will now update when an `updateComplete` or `filterEnd` event is triggered on the table.
   * Added to make the pager plugin work with this [quicksearch](https://github.com/riklomas/quicksearch) plugin.
   * To make them work together, filtered rows need to get a class name of `filtered` before triggering the updateComplete event.
   * See [issue #160](https://github.com/Mottie/tablesorter/issues/160) for more details.
@@ -2503,7 +2514,7 @@
 
 * Pager addon changes:
     * The pager plugin now plays nice with the filter widget.
-    
+
     Fixes [issue #6](https://github.com/Mottie/tablesorter/issues/6).
     * Added `cssGoto` option which contains a jQuery selector pointing to a page select dropdown. Updated the pager demo with an example.
     * Updated pager addon to now work with the filter and advanced filter widgets.
@@ -2549,8 +2560,8 @@
         callback = function(table){
             alert('new sort applied to ' + table.id);
         };
-    // Note that the sort value below is inside of another array (inside another set of square brackets) 
-    // A callback method was added in 2.3.9. 
+    // Note that the sort value below is inside of another array (inside another set of square brackets)
+    // A callback method was added in 2.3.9.
     $("table").trigger("sorton", [sort, callback]);
     ```
 
@@ -2640,7 +2651,7 @@
   * Rows hidden by the filter widget will not reappear. I may work on an option to fix that in the future.
   * The "tablesorter" class is removed from the table; but if you want to leave this class, then use this example: `$('table').trigger('destroy', [false]);`.
 * Fixed percent parser to not be automatically applied to text columns. Fix for [issue #67](https://github.com/Mottie/tablesorter/issues/67).
-* Fixed filter widget not working in v2.3.1. It was actually a problem with getting jQuery data breaking the widget. 
+* Fixed filter widget not working in v2.3.1. It was actually a problem with getting jQuery data breaking the widget.
 * The first tbody can now be an info block.
   * Change suggested by [kristerkari](https://github.com/kristerkari) in [pull request #68](https://github.com/Mottie/tablesorter/pull/68).
   * Updated [multiple tbodies demo](http://mottie.github.io/tablesorter/docs/example-multiple-tbodies.html).
@@ -2661,7 +2672,7 @@
   * [`lockedOrder`](http://mottie.github.io/tablesorter/docs/index.html#headers) - no demo.
   * [`sortInitialOrder`](http://mottie.github.io/tablesorter/docs/index.html#sortinitialorder)
   * [`filter`](http://mottie.github.io/tablesorter/docs/index.html#headers) widget - no demo.
-* Added the ability to set the `sortList` via jQuery data. See the updated [sortList](http://mottie.github.io/tablesorter/docs/index.html#sortlist) documents on how to use it 
+* Added the ability to set the `sortList` via jQuery data. See the updated [sortList](http://mottie.github.io/tablesorter/docs/index.html#sortlist) documents on how to use it
 * Fixed date parsers (isoDate, usLongDate, shortDate and time) which did not handle empty cell data properly.
 
 #### <a name="v2.3">Version 2.3</a> (5/8/2012)
@@ -2900,9 +2911,9 @@
         // [ total_rows (number), rows (array of arrays), headers (array; optional) ]
         // example:
         [
-          // total # rows contained in the database 
+          // total # rows contained in the database
           100,
-          // row data: array of arrays; each internal array has the table data 
+          // row data: array of arrays; each internal array has the table data
           [
             [ "row1cell1", "row1cell2", ... "row1cellN" ],
             [ "row2cell1", "row2cell2", ... "row2cellN" ],
@@ -2989,7 +3000,7 @@
         var val = { "mywidget" : "data1" }; // valid JSON uses double quotes
         // $.tablesorter.storage(table, key, val);
         $.tablesorter.storage(table, 'tablesorter-mywidget', val);
-    
+
         // *** Get data: $.tablesorter.storage(table, key); ***
         v = $.tablesorter.storage(table, 'tablesorter-mywidget');
         // val may be empty, so also check for your data
