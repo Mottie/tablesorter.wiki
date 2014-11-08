@@ -39,6 +39,7 @@
 * [ ] [335](https://github.com/Mottie/tablesorter/issues/335) Resize + stickyHeaders
 * [ ] ... config.debug, config.pager.debug, config.core.debug, config.filter.debug, etc... reduce console spam (debug: true, false, all, "pager")
 * [ ] ... integrate DISCUQ into docs
+
 ---
 * [ ] [634](https://github.com/Mottie/tablesorter/issues/634) Make themes work with a fixed table layout
 * [ ] [413](https://github.com/Mottie/tablesorter/issues/413) Bootstrap responsive theme
