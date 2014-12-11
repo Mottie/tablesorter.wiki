@@ -23,6 +23,7 @@ Use these demos to try out the available options.
   * [Parse two digit years](http://jsfiddle.net/Mottie/abkNM/25/) (using "ddmmyy" format).
   * [Parse Dates with Sugar](http://jsfiddle.net/Mottie/abkNM/1446/); see [issue #247](https://github.com/Mottie/tablesorter/issues/247).
   * [Parse Month &amp; Weekday](http://jsfiddle.net/Mottie/abkNM/1541/).
+  * [Parse counter times](http://jsfiddle.net/abkNM/4630/) (e.g. `10:30:40` 10 hours 30 minutes & 40 seconds); see this [Stackoverflow question](http://stackoverflow.com/questions/27021789/sorting-time-hhmmss-with-tablesorter-plugin).
 
 * Other
   * [Currency Number (php) format](http://jsfiddle.net/Mottie/abkNM/8/) (updated 6/2/2012) - currency symbol follows the value (thanks to [locationRoura](http://wowmotty.blogspot.com/2011/06/jquery-tablesorter-missing-docs.html#bc_0_34B))
@@ -61,6 +62,7 @@ Use these demos to try out the available options.
   * [Add a spacer after groups of same content](http://jsfiddle.net/Mottie/abkNM/10/) (updated 6/2/2012); see [Stackoverflow](http://stackoverflow.com/questions/9251256/jquery-tablesorter-possible-to-group-sorted-rows/9355781#9355781).
   * Output widget: [most basic setup](http://jsfiddle.net/Mottie/abkNM/2617/)
   * [Editable widget + jQuery UI Autocomplete](http://codepen.io/TheSin/pen/kFrBj) - thanks @[TheSin-](https://github.com/TheSin-)!
+  * [CssStickyHeaders widget inside of a Magnific popup window](http://jsfiddle.net/abkNM/4615/); See [Stackoverflow](http://stackoverflow.com/q/26889280/145346).
 
 ### Sorting
 * Block sort (set sorter false) on a variable number of columns by [setting header class name](http://stackoverflow.com/a/9592289/145346) or [setting the `headers` option](http://jsfiddle.net/Mottie/abkNM/13/); see [issue #205](https://github.com/Mottie/tablesorter/issues/205).

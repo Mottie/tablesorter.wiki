@@ -30,7 +30,7 @@
 
 * Core
   * Add `cssAllowClicks` option; setting "tablesorter-allowClicks" on a header cell will allow clicks to bubble up.
-  * A column can now be targetted using a class name within the header cell as well as the header cell itself; this only applies to previous options that could use a class name/id to target the header cell.
+  * A column can now be targeted using a class name within the header cell as well as the header cell itself; this only applies to previous options that could use a class name/id to target the header cell.
 
 * Docs
   * Emphasize that this is a fork of tablesorter. Fixes [issue #758](https://github.com/Mottie/tablesorter/issues/758).
@@ -47,7 +47,7 @@
   * Nested tables now work properly in IE.
 
 * Pager addon & widget
-  * Fix `selectorRemove` class name parseing.
+  * Fix `selectorRemove` class name parsing.
   * A `pagerComplete` event now fires off immediately after initialization & once again fires on non-ajax tables.
   * Fix double `pagerComplete` events firing on init & initial filter settings.
   * Fix pager initialization with filter widget & displaying page output. Fixes [issue #755](https://github.com/Mottie/tablesorter/issues/755) &amp; [issue #757](https://github.com/Mottie/tablesorter/issues/757).
@@ -100,7 +100,7 @@
       * Add `maxOptionSize` option
       * Tweak code & fix problems introduces in [pull #711](https://github.com/Mottie/tablesorter/pull/711).
       * Thanks [camallen](https://github.com/camallen)!
-  * Fix ouput display not updating on initialization.
+  * Fix output display not updating on initialization.
   * Add url check to allow ajax updating of table. Fixes [issue #730](https://github.com/Mottie/tablesorter/issues/730).
   * Check for dynamically changing `ajaxUrl` option.
   * Add `ajaxObject` to the `table.config.pager` variable.
@@ -220,7 +220,7 @@
   * Add `role="row"` to the filter row. Fixes [issue #697](https://github.com/Mottie/tablesorter/issues/697).
   * Any match inputs now follow the `filter_startsWith` setting. See [this Stackoverflow](http://stackoverflow.com/q/25070448/145346) question.
 * Pager
-  * The `ouput` option can now include user modifiable `startRow` (`{startRow:input}`) or `page` (`{page:input}`) inputs within the output.
+  * The `output` option can now include user modifiable `startRow` (`{startRow:input}`) or `page` (`{page:input}`) inputs within the output.
   * Remove selected attribute from page selector options. Fixes [issue #700](https://github.com/Mottie/tablesorter/issues/700).
 * Resizable
   * Update `$.tablesorter.addHeaderResizeEvent` function's first parameter `table` to accept table DOM elements as well as jQuery objects. Fixes [issue #687](https://github.com/Mottie/tablesorter/issues/687).
@@ -828,7 +828,7 @@
 
 * headerTitles widget
   * Sorry for all of these breaking changes, I should have left this widget in beta.
-  * The `headerTitle_prefix`, `headerTitle_text`, `headerTitle_numeric` options has been replaced, in lieu of the new ouput options; sorry for no deprecation notice.
+  * The `headerTitle_prefix`, `headerTitle_text`, `headerTitle_numeric` options has been replaced, in lieu of the new output options; sorry for no deprecation notice.
   * Added `headerTitle_useAria`, `headerTitle_tooltip`, `headerTitle_output_sorted`, `headerTitle_output_unsorted`, `headerTitle_output_nosort`, `headerTitle_cur_text`, `headerTitle_cur_numeric`, `headerTitle_nxt_text`, `headerTitle_nxt_numeric`, `headerTitle_type` &amp; `headerTitle_callback` options. See the [headerTitles widget demo](http://mottie.github.io/tablesorter/docs/example-widget-header-titles.html) for more details.
   * Added `"refreshHeaderTitle"` method to force the widget to update.
 
@@ -965,7 +965,7 @@
   * The column priorities range from 1 to 6, with 1 having the highest priority. As the browser window shrinks, lower priority (higher numbers) columns will be hidden first until all numbered priority columns are hidden.
   * Any named data-priority, other than the numbers 1 - 6, (e.g. "critical" or "persistent") will be treated as a column which *will not be included* in the column selector.
   * With the addition of some basic selector markup and css, this widget will also allow selecting (hiding or showing) table columns.
-  * Popups can also be targetted for addition of these selectors; [the demo](http://mottie.github.io/tablesorter/docs/example-widget-column-selector.html) includes a Bootstrap popover sample.
+  * Popups can also be targeted for addition of these selectors; [the demo](http://mottie.github.io/tablesorter/docs/example-widget-column-selector.html) includes a Bootstrap popover sample.
   * Css selectors are used to hide/show columns for optimal speed and therefore will not work in IE8 and older browsers.
   * jQuery version 1.7+ and tablesorter verison 2.8+ are needed for this widget to work properly.
   * Check out the [demo](http://mottie.github.io/tablesorter/docs/example-widget-column-selector.html) with more details on how to setup this widget!
@@ -1863,8 +1863,8 @@
   * Added all pager plugin options within the [widget options table](http://mottie.github.io/tablesorter/docs/index.html#Widget-options) on the main documentation page.
   * Added a better example of how to use the `customAjaxUrl` function.
   * Updated the `{page}` tag used withing the `ajaxUrl` option:
-      * Previously `{page}` was replaced with a zero-based index of the targetted page number, now this format can also be used `{page+1}`.
-      * A tag of `{page+1}` will be replaced with the targetted page number plus one, making it a one-based index.
+      * Previously `{page}` was replaced with a zero-based index of the targeted page number, now this format can also be used `{page+1}`.
+      * A tag of `{page+1}` will be replaced with the targeted page number plus one, making it a one-based index.
       * Actually any number can be added, or subtracted, from the page number using this format: `{page+2}`, `{page-1}`, `{page+10}`, etc.
   * The `List` portion of the `{sortList:col}` and `{filterList:fcol}` tag are now optional:
       * These tags are used within the `ajaxUrl` option.
@@ -2044,7 +2044,7 @@
 
 #### <a name="v2.7.9">Version 2.7.9</a> (2/20/2013)
 
-* Fixed an issue with the pager targetting an incorrect page when the table starts out empty.
+* Fixed an issue with the pager targeting an incorrect page when the table starts out empty.
 * Get the correct number of columns when `widthFixed` is `true` and the first row contains a table. See [issue #238](https://github.com/Mottie/tablesorter/issues/238).
 
 #### <a name="v2.7.8">Version 2.7.8</a> (2/17/2013)
@@ -2389,7 +2389,7 @@
       * The icon can also be shown using the API: `$.tablesorter.isProcessing(table, toggle, $ths);`
           * The `table` parameter is the table to target.
           * `toggle` is a boolean which when `true` will add the `cssProcessing` option class name to the header.
-          * The last parameter `$ths` is optional. When set it will target specific header cells. If undefined, only the sorted headers will be targetted.
+          * The last parameter `$ths` is optional. When set it will target specific header cells. If undefined, only the sorted headers will be targeted.
       * Note that for small tables, this processing icon may quickly flash and may be distracting. In larger tables, it will be more visible, but may not animate. I believe this is because of all the javascript processing going on (single threaded) prevents the animation from occurring - I'll try to find a better solution.
 
 * Parsers:
