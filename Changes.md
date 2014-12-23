@@ -4,6 +4,30 @@
 
 ## <a name="m2.18">Version 2.18</a>
 
+#### <a name="v2.18.4">Version 2.18.4</a> (12/22/2014)
+
+* Docs
+  * Add link to demo showing how to apply jQuery selectmenu widget to a filter
+  * Update theme switcher linked styles
+  * Add clarification on using jQuery selectors that target the header cell. Fixes [issue #766](https://github.com/Mottie/tablesorter/issues/766).
+  * Fix various typos. Thanks [seanhussey](https://github.com/seanhussey)!
+  * Add `cssIgnoreRow` docs.
+* Core
+  * Add `cssIgnoreRow` option. Added to a header row that is to be ignored & not added to the `config.$headers` variable.
+  * Allow passing alternate headers to `getColumnData` function.
+* ColumnSelector widget
+  * Add `columnUpdate` event when columnSelector is updated.
+  * Add `columnSelector_cssChecked` option - css class name added to checkboxes.
+* Pager (addon & widget)
+  * Ensure `filteredRows` variable gets updated before the move to page function is called. Fixes [issue #778](https://github.com/Mottie/tablesorter/issues/778).
+* StickyHeaders widget
+  * Make `includeCaption` option dynamic; add note of new jQuery requirement.
+  * Add popup window demo to sticky headers example.
+* Themes
+  * Style filter input & selects only.
+  * Only style `<i>` tags from tablesorter on theme Bootstrap v2 & less file. Thanks [frodrigo](https://github.com/frodrigo)!
+  * Modify theme Dropbox & grey to also only target icon class name for css styling.
+
 #### <a name="v2.18.3">Version 2.18.3</a> (11/7/2014)
 
 * Core
