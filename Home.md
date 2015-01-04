@@ -63,6 +63,7 @@ Use these demos to try out the available options.
   * Output widget: [most basic setup](http://jsfiddle.net/Mottie/abkNM/2617/)
   * [Editable widget + jQuery UI Autocomplete](http://codepen.io/TheSin/pen/kFrBj) - thanks @[TheSin-](https://github.com/TheSin-)!
   * [CssStickyHeaders widget inside of a Magnific popup window](http://jsfiddle.net/abkNM/4615/); See [Stackoverflow](http://stackoverflow.com/q/26889280/145346).
+  * [Column Reorder](http://jsfiddle.net/Mottie/abkNM/4870/) using [dragtable widget](http://akottr.github.io/dragtable/) (jQuery UI sortable widget required)
 
 ### Sorting
 * Block sort (set sorter false) on a variable number of columns by [setting header class name](http://stackoverflow.com/a/9592289/145346) or [setting the `headers` option](http://jsfiddle.net/Mottie/abkNM/13/); see [issue #205](https://github.com/Mottie/tablesorter/issues/205).
