@@ -21,9 +21,9 @@ then target the date using the [`textExtraction` option](http://mottie.github.io
 
 ```js
 textExtraction: {
-    1: function (node) {
-        return $(node).find('span').text();
-    }
+  1: function (node) {
+    return $(node).find('span').text();
+  }
 }
 ```
 
@@ -37,9 +37,9 @@ Then modify the text extraction function like this ([demo](http://jsfiddle.net/M
 
 ```js
 textExtraction: {
-    1: function (node) {
-        return node.childNodes[0].nodeType === 3 ? node.childNodes[0].nodeValue : $(node).text();
-    }
+  1: function (node) {
+    return node.childNodes[0].nodeType === 3 ? node.childNodes[0].nodeValue : $(node).text();
+  }
 }
 ```
 
@@ -47,20 +47,25 @@ Or, write your own custom parser ([demo](http://jsfiddle.net/Mottie/abkNM/865/))
 
 ```js
 $.tablesorter.addParser({
-    id: 'dates',
-    is: function (s) { return false; }, // don't auto detect this parser
-    format: function (s, table) {
-        // match dates in this format: 'Mmm dd, yyyy hh:mm:ss AM'
-        var date = s.match(/^[A-Z]{3,10}\.?\s+\d{1,2},?\s+(?:\d{4})(?:\s+\d{1,2}:\d{2}(?::\d{2})?(?:\s+[AP]M)?)?/i)[0];
-        return date ? $.tablesorter.formatFloat((new Date(date).getTime() || ''), table) || s : s;
-    },
-    type: 'numeric'
+  id: 'dates',
+  is: function (s) { return false; }, // don't auto detect this parser
+  format: function (s, table) {
+    // match dates in this format: 'Mmm dd, yyyy hh:mm:ss AM'
+    var date,
+      isDate = s ? s.match(/^[A-Z]{3,10}\.?\s+\d{1,2},?\s+(?:\d{4})(?:\s+\d{1,2}:\d{2}(?::\d{2})?(?:\s+[AP]M)?)?/i) : s;
+    if ( isDate ) {
+      date = new Date( isDate[0] );
+      return date instanceof Date && isFinite( date ) ? date.getTime() : s;
+    }
+    return s;
+  },
+  type: 'numeric'
 });
 
 $('table').tablesorter({
-    headers : {
-        1 : { sorter : 'dates' }
-    }
+  headers : {
+    1 : { sorter : 'dates' }
+  }
 });
 ```
 
@@ -74,9 +79,9 @@ The easiest solution would be to use the tab, popup or dialog callback which is 
 
 ```js
 $('#tabs').on('tabsactivate', function(event, ui){
-	// make sure zebra widget is applied
-	// after the tab becomes active
-	ui.newPanel.find('table').trigger('applyWidgets');
+  // make sure zebra widget is applied
+  // after the tab becomes active
+  ui.newPanel.find('table').trigger('applyWidgets');
 });
 ```
 
@@ -84,14 +89,14 @@ and for the jQuery UI Dialog, do this:
 
 ```js
 $('#dialog')
-	// initialize dialog widget
-	.dialog()
-	// use open callback to update the zebra widget
-	.on('dialogopen', function(event, ui){
-		// make sure zebra widget is applied after
-		// the dialog is visible
-		$(this).find('table').trigger('applyWidgets');
-	});
+  // initialize dialog widget
+  .dialog()
+  // use open callback to update the zebra widget
+  .on('dialogopen', function(event, ui){
+    // make sure zebra widget is applied after
+    // the dialog is visible
+    $(this).find('table').trigger('applyWidgets');
+  });
 ```
 
 ##**<a name="slow">Why is this fork slower than the original on very large tables?</a>**
@@ -118,8 +123,9 @@ So, to break it down. Some of the little things that add to the initialization t
   * Adding the following two optimizations cuts the overall time to about 3600ms:
 
     ```js
-    // when true, the table cache is not built initially. The cache is built if the table has an initial sort, initial
-    // filter settings, or once the user clicks on a header cell to sort the table
+    // when true, the table cache is not built initially. The cache is built
+    // if the table has an initial sort, initial filter settings, or once
+    // the user clicks on a header cell to sort the table
     delayInit: true,
     // Simplified text extraction method
     textExtraction: function(node){
