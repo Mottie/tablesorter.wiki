@@ -98,7 +98,7 @@ $('#dialog')
 
 Well, to be fair, this fork does do a lot more stuff during initialization.
 
-Here is a tested example:
+### Example 1:
 
 Say you have a page with 90 tables each 19 columns by around 20 rows; that ends up being around 32,000 table cells to process!
 
@@ -155,3 +155,59 @@ I tried to get the time better than this, but the rest of the code is all stuff 
 With more optimization and using native javascript instead of jQuery in critical places might speed up the code even more... I'll see what I can do when I have the time.
 
 But really the bottom line is huge tables, or many many tables on one page is just too much. That tested HTML file with around 32,000 table cells was over 400kb in size, which is too much for a mobile device/network to handle.
+
+### Example 2:
+
+The following section only applies to large tables. As eluded to above, this definition does not depend on the number or rows or columns, but the actual number of table cells.
+
+A table with 2 columns and 1000 rows (2000 cells) does not have significant performace issues, even in Internet Explorer.
+
+But a table with 20 columns and 1000 rows (20,000 cells) will have a more noticable lag during initialization and sorting.
+
+Sometimes the performance issue can be overcome by fixing some or all of the following factors (the relative impact of each block is shown with plus signs, one plus `+` being minimal impact on performace up to three pluses `+++` showing a more significant impact):
+
+#### Setup
+
+* **Options**
+  * `+` Defining plugin `header` options is faster than adding a class name, data-attribute or jQuery data to define an attribute for a column.
+  * `+` When using the `headers` option, using the zero-based column index (`0 : { sorter : false }`) is more efficent than using a class name (`'.disabled' : { sorter : false }`).
+  * `+` Defining a parser in the `headers` option would be faster then using a class name, data-attribute or predefined jQuery data (`0 : { sorter : 'text' }`) -  see the "Parsers" block below.
+  * `++` Setting the `headerTemplate` option to an empty string (`''`) skips the code that adds extra elements to each header cell - see the "Markup" block below.
+  * `+` Leave the `widthFixed` option as its default of `false`. When `true`, it measures the width of every header cell and calculates a percentage of total table width. It then creates a `<colgroup>` with `<col>` elements set to the percentage width.
+  * `+++` Defining an initial sort in the `sortList` or `data-sortlist` attribute will execute the table sort code, adding to the initialization time.
+  * `+++` Setting the `delayInit` option to `true` is essential in speeding up initialization time when the page contains a large or numerous tables. When `true`, the internal parser cache, which contains the parsed data from every table cell, is not built unless the table has an initial sort, or the user sorts or filters the table.
+  * `++` The more widgets that are defined in the `widgets` option will add to the initialization time. Some widgets may even force the table to build the cache thus skipping the benefit of setting the `delayInit` option to `false`. For example, if the filter widget were included with an initial query, the cache would be built before the search was performed.
+* **Parsers**
+  * `+` When the plugin auto-detects the parser, it needs to gather data from the table, so if your table has something like 50 columns, initialization time can be improved by simply pre-defining a parser for each column. This can be as simple as adding a `headers` option (e.g. `0 : { sorter : 'text' }`) for each header cell.
+  * `+` The more empty cells there are near the top of the table (within a column), the further down in rows the parser detection code needs to search to find usable content; so an empty column - a column would "appear" empty if it was filled with checkboxes, or inputs - would have the parser detection code search every row!
+* **Markup** - setting up your headers in the markup can also speed up initialization time:
+  * `++` If you are just using a basic theme, one that doesn't require any extra elements to be added to the `th`, then set the `headerTemplate` option to an empty string (`''`).
+  * `+` If you are using Bootstrap, jQuery UI or some other theme that does require extra markup. Add it yourself! Do something like this:
+
+    ```html
+    <th>
+      <div class="tablesorter-wrapper">
+        <div class="tablesorter-header-inner">
+          {header name}
+          <i class="tablesorter-icon"></i>
+        </div>
+      </div>
+    </th>
+    ```
+
+    Please note:
+      * There is an issue with Firefox (before version 30) not allowing a `position:relative` style to be assigned to a table cell ([ref](http://stackoverflow.com/a/22771922)).
+      * So that's why there must be a div wrapping the content inside the table header cell.
+      * The "tablesorter-wrapper" is added by the uitheme widget & resizable widget.
+
+#### Customization
+ * `+++` Inefficient custom parsers. Feel free to ask for help to optimize the code.
+ * `+++` Inefficient custom `textExtration` functions - `node.textContent` is much more efficient than other methods, for pretty much all versions of IE ([ref](http://jsperf.com/read-innerhtml-vs-innertext-vs-nodevalue-vs-textcontent)). I ended up removing `node.innerText` from the internal code because it was doubling the initialization time in IE!
+ * `++` Widgets that need to apply styles to one or more cells in every row (i.e. the columns widget) - don't use it on large tables!
+ * `++` Widgets that need to apply styles to every row (i.e. zebra widget)
+ * `++` Widgets that need to search the table DOM for text/HTML (i.e. filter widget; but you can make it search through the parsed data, which is much faster)
+ * `+++` Age of the browser (IE7 & 8 will be slow, period); but even the newest versions of IE are not nearly as fast as the other modern browsers.
+
+### The final word on large tables
+
+**Don't do it!**
