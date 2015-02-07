@@ -7,7 +7,6 @@ Use these demos to try out the available options.
 * [tablesorter Bootstrap with pager](http://jsfiddle.net/njj5b5vc/) - test out Bootstrap with the pager plugin
 * [tablesorter with pager addon](http://jsfiddle.net/1a5yu8yq/) - test tablesorter with the pager addon
 * [tablesorter with pager widget](http://jsfiddle.net/yfwwzvL8/) - test tablesorter with the pager widget
-
 * [tablesorter with ajax pager](http://jsfiddle.net/Mottie/uwZc2/) - this demo uses filltext.com, so there is no sorting or filtering.
 * tablesorter [LESS theme](http://codepen.io/Mottie/pen/eqBbn) -  modify the colors dynamically in this LESS theme demo!
 * tablesorter [Bootstrap LESS theme](http://codepen.io/Mottie/pen/Ltzpi/) - modify the colors dynamically.
