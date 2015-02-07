@@ -2,10 +2,12 @@
 ## Tablesorter Playgrounds
 Use these demos to try out the available options.
 
-* [tablesorter basic](http://jsfiddle.net/Mottie/4mVfu/) - test all options & widgets (except the uitheme widget).
-* [tablesorter UI theme](http://jsfiddle.net/Mottie/abkNM/325/) - test out the jQuery UI theme widget; separate because of the different stylesheets.
-* [tablesorter Bootstrap with pager](http://jsfiddle.net/Mottie/e3V9V/) - test out Bootstrap with the pager plugin
-* [tablesorter with pager](http://jsfiddle.net/Mottie/4mVfu/1/) - test tablesorter with the pager plugin
+* [tablesorter basic](http://jsfiddle.net/856bzzeL/) - test all options & widgets (except the uitheme widget).
+* [tablesorter UI theme](http://jsfiddle.net/jp7z62ok/) - test out the jQuery UI theme widget; separate because of the different stylesheets.
+* [tablesorter Bootstrap with pager](http://jsfiddle.net/njj5b5vc/) - test out Bootstrap with the pager plugin
+* [tablesorter with pager addon](http://jsfiddle.net/1a5yu8yq/) - test tablesorter with the pager addon
+* [tablesorter with pager widget](http://jsfiddle.net/yfwwzvL8/) - test tablesorter with the pager widget
+
 * [tablesorter with ajax pager](http://jsfiddle.net/Mottie/uwZc2/) - this demo uses filltext.com, so there is no sorting or filtering.
 * tablesorter [LESS theme](http://codepen.io/Mottie/pen/eqBbn) -  modify the colors dynamically in this LESS theme demo!
 * tablesorter [Bootstrap LESS theme](http://codepen.io/Mottie/pen/Ltzpi/) - modify the colors dynamically.
