@@ -1,4 +1,4 @@
-**Wiki**: [[Home]] | [[FAQ]] | [[Snippets]] | [[Search]] | [[Language]] | [[Changes]] | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
+**Wiki**: [[Home]] | [[FAQ]] | [[Customize]] | [[Snippets]] | [[Search]] | [[Language]] | [[Changes]] | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 #**List of FAQ**
 
 * <a href="#sort-once">Why does my column only sort once?</a>

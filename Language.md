@@ -1,4 +1,4 @@
-**Wiki**: [[Home]] | [[FAQ]] | [[Snippets]] | [[Search]] | [[Language]] | [[Changes]] | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
+**Wiki**: [[Home]] | [[FAQ]] | [[Customize]] | [[Snippets]] | [[Search]] | [[Language]] | [[Changes]] | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 
 **Languages**: <a href="#icelandic">Icelandic</a> | <a href="#polish">Polish</a>
 
@@ -32,7 +32,7 @@ Thanks!
 
     ```javascript
     $(function(){
-    
+
       /* sortBy functions & helpers extracted and slightly modified from
       * Sugar Library v1.3.7
       * Freely distributable and licensed under the MIT-style license.
@@ -43,17 +43,17 @@ Thanks!
         AlphanumericSortIgnoreCase  : true,
         AlphanumericSortEquivalents : {}
       },
-    
+
       // order = 'AÁÀÂÃĄBCĆČÇDĎÐEÉÈĚÊËĘFGĞHıIÍÌİÎÏJKLŁMNŃŇÑOÓÒÔPQRŘSŚŠŞTŤUÚÙŮÛÜVWXYÝZŹŻŽÞÆŒØÕÅÄÖ',
       // equiv = 'AÁÀÂÃ,CÇ,EÉÈÊË,IÍÌİÎÏ,OÓÒÔ,Sß,UÚÙÛÜ',
       // modified order to match Icelandic sorting - see https://github.com/Mottie/tablesorter/issues/212
       order = 'AÁBCDÐEÉĘFGHIÍJKLMNOÓPQRSTUÚVWXYÝZÞÆÖ',
       equiv = '',
-    
+
       sortBy = function(a,b){
         return typeof a === "string" && typeof b === "string" ? collateStrings(a,b) : a < b ? -1 : a > b ? 1 : 0;
       },
-    
+
       // Alphanumeric collation helpers
       collateStrings = function(a, b) {
         var aValue, bValue, aChar, bChar, aEquiv, bEquiv, index = 0, tiebreaker = 0;
@@ -78,30 +78,30 @@ Thanks!
         if (aValue === bValue) return tiebreaker;
         return aValue < bValue ? -1 : 1;
       },
-    
+
       getCollationReadyString = function(str) {
         if (array.AlphanumericSortIgnoreCase) {
           str = str.toLowerCase();
         }
         return str.replace(array.AlphanumericSortIgnore, '');
       },
-    
+
       getCollationCharacter = function(str, index) {
         var chr = str.charAt(index), eq = array.AlphanumericSortEquivalents || {};
         return eq[chr] || chr;
       },
-    
+
       getCollationValue = function(chr){
         var order = array.AlphanumericSortOrder;
         return chr ? order.indexOf(chr) : null;
       },
-    
+
       equivalents = {};
-    
+
       array.AlphanumericSortOrder = $.map(order.split(''), function(str) {
         return str + str.toLowerCase();
       }).join('');
-    
+
       $.each(equiv.split(','), function(i,set) {
         var equivalent = set.charAt(0);
         $.each(set.slice(1).split(''), function(i,chr) {
@@ -109,7 +109,7 @@ Thanks!
           equivalents[chr.toLowerCase()] = equivalent.toLowerCase();
         });
       });
-    
+
       $('table.tablesorter').tablesorter({
         widgets    : ['zebra'],
         textSorter : sortBy

@@ -1,4 +1,4 @@
-**Wiki**: [[Home]] | [[FAQ]] | [[Snippets]] | [[Search]] | [[Language]] | [[Changes]] | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
+**Wiki**: [[Home]] | [[FAQ]] | [[Customize]] | [[Snippets]] | [[Search]] | [[Language]] | [[Changes]] | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 ## Search Documentation
 
 ### Why use it?
@@ -26,7 +26,7 @@
 
 ### Search buttons
 
-* Clear search button 
+* Clear search button
   * Clears the search in the input and all highlighted results.
 * Previous result button
   * Moves the highlight to the previous search result. If on the first result, it wraps to the last.
@@ -58,7 +58,7 @@
   * "Word" + "ab" (case-insensitive) will find more than eight results (at the time of this writing).
   * "Letter" + "Ab" (case sensitive) will find eight results (includes `shiftKey`, `ctrlKey`, etc)
   * "Letter" + "ab" (case-insensitive) finds twenty results
- 
+
 #### Successful searches:
 
 * A result count will be shown within the search input (i.e. `33/50`)
@@ -66,7 +66,7 @@
 * All search results will be highlighted on the page (even in hidden content).
 * The current search result (`10/20`) will be highlighted in a different color on the page.
 * Clicking on any search result will update the search counter.
- 
+
 #### Unsuccessful searches:
 
 * Searches that have no results will show a count of `0/0` within the search input
