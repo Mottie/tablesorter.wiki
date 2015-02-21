@@ -68,6 +68,17 @@ The contents of the json file will look like this:
     grunt custom:example.json
     ```
 
+## What happens during a build:
+
+  * `jquery.tablesorter.js` is copied to the `dist/js` folder.
+  * All `less` files are copied to the `dist/css/less` folder.
+  * All images, including the pager icons, is copied into the `dist/css/images` folder.
+  * A `jquery.tablesorter.widgets.js` file is created from the selected widgets into the `dist/js` folder, then copied back to the `js` folder to allow jsFiddle demos to continue working.
+  * A `.min.js` file is created for the core & widget file in the `dist/js` folder, then all parsers & widgets are compressed separately in the `dist/js/parsers` and `dist/js/widgets` folder, respectively.
+  * A `.min.css` file is created for all themes, dragtable, filter-formatter & pager styles.
+  * The version number of the core and minified core is updated to match the `package.json` value.
+  * The black-ice theme within the distribution folder is renamed to `theme.blackice.min.css` (no dash). See [issue #785](https://github.com/Mottie/tablesorter/issues/785).
+
 ## Testing a Build
 
 * The following command will perform jshint & qunit tests on the files
@@ -78,7 +89,7 @@ The contents of the json file will look like this:
 
 * Please note that several of the asynchronous qunit tests are fickle (or maybe poorly written by me) and require re-running the test before they work properly.
 
-## Build Process File Changes
+## File changes made for the build update (v2.20.0):
 
 * The following changes to files have been made (this might break a few jsFiddle demos):
   * `jquery.metadata.js` has been moved into the `js/extras` folder.
