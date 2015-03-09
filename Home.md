@@ -37,6 +37,7 @@ Use these demos to try out the available options.
 ### Widgets
 * Pager
   * [Custom Pager with Progress bar](http://codepen.io/TheSin/pen/vGnAa) by [TheSin-](https://github.com/TheSin-).
+  * Pager widget + [simplePagination.js](https://github.com/flaviusmatis/simplePagination.js); see [demo](http://jsfiddle.net/Mottie/yfwwzvL8/1/) & [Stackoverflow](http://stackoverflow.com/q/28950624/145346).
 * Filter Widget
   * [External Control of filter widget select](http://jsfiddle.net/Mottie/abkNM/11/).
   * [External multi-select](http://jsfiddle.net/abkNM/3935/); see [issue #717](https://github.com/Mottie/tablesorter/issues/717).
