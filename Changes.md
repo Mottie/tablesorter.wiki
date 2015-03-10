@@ -4,6 +4,20 @@
 
 ## <a name="m2.21">Version 2.21</a>
 
+#### <a name="v2.21.1">Version 2.21.1</a> (3/10/2015)
+
+* Core:
+  * Optimize `getColumnData` function.
+  * Use `:last` instead of `.last()` to maintain jQuery v1.2.6 compatibility.
+  * Allow multiple icon class names in the `cssIcon` definition.
+* Docs
+  * Remove initial sort on first table to avoid confusion.
+  * Miscellaneous tweaks.
+* Build
+  * Add UMD wrapper to built "jquery.tablesorter.widgets.js" file. Thanks to [nburlett](https://github.com/nburlett) ([pull #837](https://github.com/Mottie/tablesorter/pull/837))!
+* Scroller
+  * Properly adjust column widths; fixes [issue #836](https://github.com/Mottie/tablesorter/issues/836).
+
 #### <a name="v2.21.0">Version 2.21.0</a> (3/5/2015)
 
 * Core
