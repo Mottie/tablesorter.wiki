@@ -26,7 +26,12 @@ Thanks!
 
 ## **<a name="czech">Czech</a>**
 
-* We'll need to switch the sort text code from [sugar.js' sort](http://sugarjs.com/sorting) to sort the Czech alphabet in specific order: `AaÁáÄäBbCcČčDdĎďEeÉéĚěFfGgHh-CHCh-IiÍíJjKkLlMmNnŇňOoÓóÖöPpQqRrŘřSsŠšTtŤťUuÚúŮůÜüVvWwXxYyÝýZzŽž`
+* We'll need to switch the sort text code from [sugar.js' sort](http://sugarjs.com/sorting) to sort the Czech alphabet in specific order:
+
+    ```js
+    AaÁáÄäBbCcČčDdĎďEeÉéĚěFfGgHh-CHCh-IiÍíJjKkLlMmNnŇňOoÓóÖöPpQqRrŘřSsŠšTtŤťUuÚúŮůÜüVvWwXxYyÝýZzŽž
+    ```
+
 * But Sugarjs doesn't allow defining multiple characters in the sort order variable like "CH" which is in the Czech alphabet.
 * So we need to add a special `textExtraction` function to replace the `CH` with a single character placeholder. In this example, we will replace "CH" with "Æ" and "ch" with "æ" (in case you need a case sensitive sort).
 * See [this Stackoverflow thread](http://stackoverflow.com/q/29063847/145346) &amp; [this demo](http://jsfiddle.net/Mottie/Gk43v/23/) for more details.
