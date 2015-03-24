@@ -5,6 +5,7 @@
 * A `dist` folder is dynamically created and updated with `.min.js` and `.min.css` versions of all the files.
 * The `jquery.tablesorter.js` file is copied as-is from the source directory.
 * A custom `jquery.tablesorter.widgets.js` file is created using npm &amp; grunt; this file also includes a compressed version.
+* This custom file places all included widgets within a UMD (Universal Module Definition) wrapper, for RequireJS, AMD & CommonJS compatibility.
 * If you need a source (uncompressed/developement) version of the file, look in the `js/`, `css/` or `addons/` folders.
 
 ## Installing Node.js & Grunt
@@ -40,12 +41,13 @@
 
 ### json File
 
-The contents of the json file will look like this:
+The contents of the json file may look like this (`example.json` contents are shown):
 
 ```js
 {
   "widgets" : "filter stickyHeaders uitheme",
-  "includeDependencies" : false
+  "includeDependencies" : false,
+  "destFileName" : "jquery.tablesorter.custom-widgets.js"
 }
 ```
 
@@ -54,12 +56,17 @@ The contents of the json file will look like this:
 * `widgets` option:
   * The `widgets` option will be a list of widget names taken from the file name between the "widget-" and the ".js" (`widget-{name}.js`), e.g. use "filter-formatter-jui" for the jQuery UI specific filter formatter file named "widget-filter-formatter-jui.js".
   * For ease of entry, this value is a string of space separated widget names, extra spaces will be ignored.
+  * If no widgets names are included in the custom options, the build will abort.
 * `includeDependencies` option:
   * This option adds any widget dependencies to the custom widget file during the build when set to `true`.
   * For example, several widgets need the storage widget to save data, so if you include the "saveSort" widget, the "storage" widget will automatically be included when this option is `true`.
   * Another example is if you include the "filter-formatter-jui" widget, it will automatically include the "filter" widget.
   * Setting this option to `false` will flag the build to not include dependencies within the `jquery.tablesorter.widgets.js` file; just be aware that the included widgets might still need that dependency.
   * Not setting or including this option will make it default to `true`.
+* `destFileName` option:
+  * Set to add a destination file name for the custom widgets.
+  * If no file name is provided, the file name will default to "jquery.tablesorter.custom-widgets.js".
+  * This file will be created in the `dist/js` folder, along with a `.min` version; and a copy will be made in the `js/` folder.
 * To use the custom options:
   * Run `grunt custom:{file-name}` to create the custom file.
   * This example shows how to use the included `example.json` set up.
@@ -73,7 +80,10 @@ The contents of the json file will look like this:
   * `jquery.tablesorter.js` is copied to the `dist/js` folder.
   * All `less` files are copied to the `dist/css/less` folder.
   * All images, including the pager icons, is copied into the `dist/css/images` folder.
-  * A `jquery.tablesorter.widgets.js` file is created from the selected widgets into the `dist/js` folder, then copied back to the `js` folder to allow jsFiddle demos to continue working.
+  * A combined widget file is created:
+    * For a standard build, a `jquery.tablesorter.widgets.js` file is created in the `dist/js` folder.
+    * Custom builds will create a `jquery.tablesorter.custom-widgets.js` file (or customized name from the settings) of the selected widgets in the `dist/js` folder.
+    * This file is then copied back to the `js` folder.
   * A `.min.js` file is created for the core & widget file in the `dist/js` folder, then all parsers & widgets are compressed separately in the `dist/js/parsers` and `dist/js/widgets` folder, respectively.
   * A `.min.css` file is created for all themes, dragtable, filter-formatter & pager styles.
   * The version number of the core and minified core is updated to match the `package.json` value.
@@ -87,8 +97,6 @@ The contents of the json file will look like this:
     grunt test
     ```
 
-* Please note that several of the asynchronous qunit tests are fickle (or maybe poorly written by me) and require re-running the test before they work properly.
-
 ## File changes made for the build update (v2.20.0):
 
 * The following changes to files have been made (this might break a few jsFiddle demos):
@@ -101,5 +109,9 @@ The contents of the json file will look like this:
     * Renamed to `widget-filter-formatter-select2.js`
   * `jquery.tablesorter.widgets.js`
     * Has been broken up into separate widget files: `widget-column.js`, `widget-filter.js`, `widget-resizable.js`, `widget-saveSort.js`, `widget-stickyHeaders.js`, `widget-storage.js` and `widget-uitheme.js`.
-    * A default build creates a file of the above widgets combined in the `dist/js` folder.
+    * A standard build creates a file of the above widgets combined in the `dist/js` folder.
     * A copy of this newly created combined widget file is then copied back to the `js/` folder to allow external demos (jsFiddle) to still work.
+
+## Build Change Log
+
+* v2.21.3: Added `destFileName` option within the build json file. This allows naming the custom widget build file.
