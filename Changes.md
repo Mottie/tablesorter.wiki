@@ -4,6 +4,19 @@
 
 ## <a name="m2.21">Version 2.21</a>
 
+#### <a name="v2.21.4">Version 2.21.4</a> (3/28/2015)
+
+* Core
+  * Add a utility [`$.tablesorter.getColumnText()` function](http://mottie.github.io/tablesorter/docs/#function-getcolumntext).
+    * This function will provide a centralized method of obtaining column data (raw & parsed text from cells) and allow processing cells.
+    * I plan to update all widgets that need to interact or obtain column data to use this function in v2.22.0.
+* Build
+  * The build process now includes selected parsers (added `parsers` option to build json).
+  * A new `jquery.tablesorter.combined.js` file is created which will contain the core plugin along with all selected widgets & parsers; a default build does not have any selected parsers.
+  * This will work around, but not resolve, [issue #855](https://github.com/Mottie/tablesorter/issues/855).
+* Extras
+  * Update `semver.js` & `semver-mod.js` to v4.3.3.
+
 #### <a name="v2.21.3">Version 2.21.3</a> (3/26/2015)
 
 * Core
