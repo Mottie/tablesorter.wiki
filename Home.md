@@ -51,6 +51,7 @@ Use these demos to try out the available options.
   * [Show/hide rows from the filter](http://jsfiddle.net/Mottie/abkNM/3155/) - see [Stackoverflow](http://stackoverflow.com/q/24316468/145346).
   * [Add custom filters](http://jsfiddle.net/Mottie/abkNM/3825/) - add custom filter types to search from beginning or end of the content.
   * [Add jQuery selectmenu widget](http://jsfiddle.net/Mottie/abkNM/4406/) - apply a jQuery selectmenu widget to the filter row.
+  * [Filter empty cells](http://jsfiddle.net/Mottie/856bzzeL/117/) - uses `filter_selectSource` along with `filter_functions`; see [Stackoverflow](http://stackoverflow.com/q/29482927/145346).
   <p>Date Pickers
   * [Date range select](http://jsfiddle.net/Mottie/abkNM/12/) - using `filter_functions`.
   * [Bootstrap-daterangepicker](http://jsfiddle.net/abkNM/2188/) - uses [dangrossman/bootstrap-daterangepicker](https://github.com/dangrossman/bootstrap-daterangepicker) plugin.
