@@ -2,12 +2,27 @@
 ## Tablesorter Playgrounds
 Use these demos to try out the available options.
 
+### Basic demos
 * [tablesorter basic](http://jsfiddle.net/856bzzeL/) - test all options & widgets (except the uitheme widget).
 * [tablesorter UI theme](http://jsfiddle.net/jp7z62ok/) - test out the jQuery UI theme widget; separate because of the different stylesheets.
 * [tablesorter Bootstrap with pager](http://jsfiddle.net/njj5b5vc/) - test out Bootstrap with the pager plugin
-* [tablesorter with pager addon](http://jsfiddle.net/1a5yu8yq/) - test tablesorter with the pager addon
-* [tablesorter with pager widget](http://jsfiddle.net/yfwwzvL8/) - test tablesorter with the pager widget
-* [tablesorter with ajax pager](http://jsfiddle.net/Mottie/uwZc2/) - this demo uses filltext.com, so there is no sorting or filtering.
+* [tablesorter + pager addon](http://jsfiddle.net/1a5yu8yq/) - test tablesorter with the pager addon
+* [tablesorter + pager addon (ajax)](http://jsfiddle.net/Mottie/uwZc2/) - this demo uses filltext.com, so there is no sorting or filtering.
+
+### Basic Widget Demos
+* [alignChar](http://jsfiddle.net/6w3d7r17/) (vertically align text by a specified character).
+* [build-table](http://jsfiddle.net/hnzph5us/) (build table from csv, json, etc).
+* [chart](http://jsfiddle.net/w6yw39s9/) (chart data using Google, Highcharts or FusionCharts).
+* [columns](http://jsfiddle.net/1wxxgynh/) (highlight sorted columns).
+* [columnSelector](http://jsfiddle.net/9hLref4s/) (toggle viewed columns).
+* [dragtable](http://jsfiddle.net/u29ofxhk/).
+* [editable](http://jsfiddle.net/xxmha2Ly/) (make columns contenteditable).
+* [output](http://jsfiddle.net/Mottie/abkNM/2617/).
+* [pager](http://jsfiddle.net/yfwwzvL8/).
+* [scroller](http://jsfiddle.net/Mottie/mqv16pd4/)
+
+
+### LESS Themes
 * tablesorter [LESS theme](http://codepen.io/Mottie/pen/eqBbn) -  modify the colors dynamically in this LESS theme demo!
 * tablesorter [Bootstrap LESS theme](http://codepen.io/Mottie/pen/Ltzpi/) - modify the colors dynamically.
 * tablesorter [Metro LESS theme](http://codepen.io/Mottie/details/gCslk/) - inspired by the [jTable.org](http://www.jtable.org/) metro styles.
@@ -35,9 +50,12 @@ Use these demos to try out the available options.
   * [Generic version parser](http://jsfiddle.net/Mottie/abkNM/3156/) - see [Stackoverflow](http://stackoverflow.com/q/24329707/145346).
 
 ### Widgets
-* Pager
-  * [Custom Pager with Progress bar](http://codepen.io/TheSin/pen/vGnAa) by [TheSin-](https://github.com/TheSin-).
-  * Pager widget + [simplePagination.js](https://github.com/flaviusmatis/simplePagination.js); see [demo](http://jsfiddle.net/Mottie/yfwwzvL8/1/) & [Stackoverflow](http://stackoverflow.com/q/28950624/145346).
+
+* Dragtable
+  * [Dragtable widget](http://akottr.github.io/dragtable/) (jQuery UI sortable widget required).
+  * [Dragtable plugin](http://jsfiddle.net/Mottie/abkNM/4870/) (original demo before the widget was made)
+* Editable
+  * [Editable widget + jQuery UI Autocomplete](http://codepen.io/TheSin/pen/kFrBj) - thanks @[TheSin-](https://github.com/TheSin-)!
 * Filter Widget
   * [External Control of filter widget select](http://jsfiddle.net/Mottie/abkNM/11/).
   * [External multi-select](http://jsfiddle.net/abkNM/3935/); see [issue #717](https://github.com/Mottie/tablesorter/issues/717).
@@ -59,14 +77,20 @@ Use these demos to try out the available options.
   * [jQuery Datepicker](http://jsfiddle.net/Mottie/abkNM/2914/) - uses [keith wood datepicker](http://keith-wood.name/datepick.html#range) plugin.
   * [jQuery Filament Group Datepicker](http://jsfiddle.net/Mottie/abkNM/2915/) - uses [Filament Group Date Range Picker](http://filamentgroup.com/lab/date-range-picker-using-jquery-ui-16-and-jquery-ui-css-framework.html) plugin.
 
+* Pager
+  * [Custom Pager with Progress bar](http://codepen.io/TheSin/pen/vGnAa) by [TheSin-](https://github.com/TheSin-).
+  * Pager widget + [simplePagination.js](https://github.com/flaviusmatis/simplePagination.js); see [demo](http://jsfiddle.net/Mottie/yfwwzvL8/1/) & [Stackoverflow](http://stackoverflow.com/q/28950624/145346).
+
+* Scroller
+  * [scroller with dynamic height](http://jsfiddle.net/Mottie/txLp4xuk/2/)
+
+* Sticky Headers
+  * [CssStickyHeaders widget inside of a Magnific popup window](http://jsfiddle.net/abkNM/4615/); See [Stackoverflow](http://stackoverflow.com/q/26889280/145346).
+
 * Other
   * Automatic Row numbering ([with pager](http://jsfiddle.net/Mottie/4mVfu/1162/) &amp; [without pager](http://jsfiddle.net/Mottie/abkNM/9/)); see [Stackoverflow](http://stackoverflow.com/questions/18763027/jquery-tablesorter-index-column-insert).
   * Automatic Row numbering with [values instead of an index](http://jsfiddle.net/Mottie/abkNM/2829/). See [issue #616](https://github.com/Mottie/tablesorter/issues/616).
   * [Add a spacer after groups of same content](http://jsfiddle.net/Mottie/abkNM/10/) (updated 6/2/2012); see [Stackoverflow](http://stackoverflow.com/questions/9251256/jquery-tablesorter-possible-to-group-sorted-rows/9355781#9355781).
-  * Output widget: [most basic setup](http://jsfiddle.net/Mottie/abkNM/2617/)
-  * [Editable widget + jQuery UI Autocomplete](http://codepen.io/TheSin/pen/kFrBj) - thanks @[TheSin-](https://github.com/TheSin-)!
-  * [CssStickyHeaders widget inside of a Magnific popup window](http://jsfiddle.net/abkNM/4615/); See [Stackoverflow](http://stackoverflow.com/q/26889280/145346).
-  * [Column Reorder](http://jsfiddle.net/Mottie/abkNM/4870/) using [dragtable widget](http://akottr.github.io/dragtable/) (jQuery UI sortable widget required)
 
 ### Sorting
 * Block sort (set sorter false) on a variable number of columns by [setting header class name](http://stackoverflow.com/a/9592289/145346) or [setting the `headers` option](http://jsfiddle.net/Mottie/abkNM/13/); see [issue #205](https://github.com/Mottie/tablesorter/issues/205).
@@ -94,4 +118,4 @@ Use these demos to try out the available options.
 * [Make child rows manually sortable within a parent](http://jsfiddle.net/Mottie/abkNM/2987/) - see [issue #636](https://github.com/Mottie/tablesorter/issues/636#issuecomment-45022019) for limitations.
 
 ### Plugins (3rd party)
-* [quicksearch](https://github.com/riklomas/quicksearch) plugin - [with pager](http://jsfiddle.net/Mottie/ZFZNF/16/) &amp; [without pager](http://jsfiddle.net/Mottie/ZFZNF/15/).
+* No longer supported: <del>[quicksearch](https://github.com/riklomas/quicksearch) plugin - [with pager](http://jsfiddle.net/Mottie/ZFZNF/16/) &amp; [without pager](http://jsfiddle.net/Mottie/ZFZNF/15/)</del>.
