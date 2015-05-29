@@ -1,8 +1,7 @@
+# Priorities
 \* Note: Priorities listed as A-D (A is highest), issue number and description.
 
-# PRIORITIES
-
-## CORE
+## Core
 * [ ] C [746](https://github.com/Mottie/tablesorter/issues/746) Core: rowspan/colspan
 * [ ] C [485](https://github.com/Mottie/tablesorter/issues/485) Core: colspan for entire column not working.
 * [ ] C [110](https://github.com/Mottie/tablesorter/issues/110) Core: rowspan/colspan
@@ -13,17 +12,17 @@
 * [ ] C ... Core: debug/ debug.pager or debug.filter - show only debug info for specific widget or overall
 * [ ] B ... Core: remove inner wrapper & inner; move position relative to header cell
 * [ ] C ... Core: multiple character equivalents? http://stackoverflow.com/questions/29063847/tablesorter-sorting-the-czech-alphabet
-* [ ] C ... build table from array (paged) - http://stackoverflow.com/q/22942176/145346; see #458
-* [ ] D ... Add removeRows method (needed for pager with removeRows true)
+* [ ] C ... build table from array (paged) - http://stackoverflow.com/q/22942176/145346; see [458](https://github.com/Mottie/tablesorter/issues/458)
+* [ ] D ... Add removeRows method (needed for pager with removeRows true).
 
-## NEW/CONSIDERING
+## New/considering
 * [ ] C [410](https://github.com/Mottie/tablesorter/issues/410) Hierarchical sorting
 * [ ] B [464](https://github.com/Mottie/tablesorter/issues/464) tablesorter toolbar
 * [ ] C [413](https://github.com/Mottie/tablesorter/issues/413) Responsive theme/menu
 * [ ] C [195](https://github.com/Mottie/tablesorter/issues/195) Widget - sort tbodies
 * [ ] C ... Scroller2: New scroller widget to allow scrolling through an array of rows; building them into DOM as necessary (using [this code](http://jlongster.com/Removing-User-Interface-Complexity,-or-Why-React-is-Awesome) - scroll 1/2 way down until "Foo Bar ###" is seen)
 
-## WIDGETS
+## Widgets
 * [ ] C ... Build: update docs - include <head> files - http://stackoverflow.com/questions/22274379/table-not-building
 
 * [ ] B [501](https://github.com/Mottie/tablesorter/issues/501) ColumnSelector with multiple headers
@@ -61,8 +60,7 @@
 * [ ] C [907](https://github.com/Mottie/tablesorter/issues/907) Scroller full height
 * [ ] C [920](https://github.com/Mottie/tablesorter/issues/920) Scroller + stickyHeaders (no idea why this is needed)
 
-
-## ABELT or NEXT MAJOR UPDATE (VERSION 3)
+## Abelt or next major update (v3)
 * [ ] ... use MutationObserver instead of forcing dev to use "update" method.
 * [ ] ... events return config (always)
 * [ ] ... rename rows ( visible + hidden + filtered = total )
