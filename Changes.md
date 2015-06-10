@@ -2,7 +2,7 @@
 
 **Milestones**: <a hrefe="#m2.22">2.22</a> | <a hrefe="#m2.21">2.21</a> | <a href="#m2.20">2.20</a> | <a href="#m2.19">2.19</a> | <a href="#m2.18">2.18</a> | <a href="#m2.17">2.17</a> | <a href="#m2.16">2.16</a> | <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2.13">2.13</a> | <a href="#m2.12">2.12</a> | <a href="#m2.11">2.11</a> | <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.3">2.3</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0.6">2.0.6+ (fork created)</a> | <a href="#m2.0.5">2.0.5 (original)</a>
 
-## <a name="m2.21">Version 2.21</a>
+## <a name="m2.22">Version 2.22</a>
 
 #### <a name="v2.22.1">Version 2.22.1</a> (5/17/2015)
 
@@ -3153,13 +3153,13 @@
   * When this option is `true`, the text parsed from table cells will convert accented characters to their equivalent to allow the alphanumeric sort to properly sort.
   * If `false` (default), any accented characters are treated as their value in the standard unicode order.
   * The following characters are replaced for both upper and lower case (information obtained from [sugar.js sorting equivalents](http://sugarjs.com/sorting) table):
-     * `áàâãä` replaced with `a`
-     * `ç` replaced with `c`
-     * `éèêë` replaced with `e`
-     * `íìIîï` replaced with `i`
-     * `óòôõö` replaced with `o`
-     * `úùûü` replaced with `u`
-     * `ß` replaced with `S`
+     * `Ã¡Ã Ã¢Ã£Ã¤` replaced with `a`
+     * `Ã§` replaced with `c`
+     * `Ã©Ã¨ÃªÃ«` replaced with `e`
+     * `Ã­Ã¬IÃ®Ã¯` replaced with `i`
+     * `Ã³Ã²Ã´ÃµÃ¶` replaced with `o`
+     * `ÃºÃ¹Ã»Ã¼` replaced with `u`
+     * `ÃŸ` replaced with `S`
   * If you would like to continuing using the `String.localeCompare` method, then set the `sortLocaleCompare` option to `false` and use the new `textSorter` option as follows:
 
      ```javascript
