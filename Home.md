@@ -17,10 +17,10 @@ Use these demos to try out the available options.
 * [columnSelector](http://jsfiddle.net/9hLref4s/) (toggle viewed columns).
 * [dragtable](http://jsfiddle.net/u29ofxhk/).
 * [editable](http://jsfiddle.net/xxmha2Ly/) (make columns contenteditable).
+* [grouping](http://jsfiddle.net/Mottie/4ac5kr3o/).
 * [output](http://jsfiddle.net/Mottie/abkNM/2617/).
 * [pager](http://jsfiddle.net/yfwwzvL8/).
-* [scroller](http://jsfiddle.net/Mottie/mqv16pd4/)
-
+* [scroller](http://jsfiddle.net/Mottie/mqv16pd4/).
 
 ### LESS Themes
 * tablesorter [LESS theme](http://codepen.io/Mottie/pen/eqBbn) -  modify the colors dynamically in this LESS theme demo!
