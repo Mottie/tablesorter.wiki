@@ -21,6 +21,7 @@ Use these demos to try out the available options.
 * [output](http://jsfiddle.net/Mottie/abkNM/2617/).
 * [pager](http://jsfiddle.net/yfwwzvL8/).
 * [scroller](http://jsfiddle.net/Mottie/mqv16pd4/).
+* [stickyHeaders](http://jsfiddle.net/Mottie/f36416oy/).
 
 ### LESS Themes
 * tablesorter [LESS theme](http://codepen.io/Mottie/pen/eqBbn) -  modify the colors dynamically in this LESS theme demo!
@@ -31,8 +32,8 @@ Use these demos to try out the available options.
 
 ### Parsers
 * Forms
-  * [Dynamic checkbox sorting](http://jsfiddle.net/Mottie/abkNM/2889/) (12/25/2012); [updated for jQuery 1.7+](http://jsfiddle.net/Mottie/abkNM/4226/) (10/2/2014).
-  * [Dynamic checkbox sorting w/pager plugin](http://jsfiddle.net/Mottie/abkNM/165/); [updated to include filter widget](http://jsfiddle.net/Mottie/abkNM/3387/) (7/8/2014).
+  * [Dynamic checkbox sorting w/pager plugin & filter](http://jsfiddle.net/abkNM/6163/) (6/23/2015).
+  * Older version: [Dynamic checkbox sorting](http://jsfiddle.net/Mottie/abkNM/2889/) (12/25/2012); [updated for jQuery 1.7+](http://jsfiddle.net/Mottie/abkNM/4226/) (10/2/2014).
   * [Dynamic input value sorting](http://jsfiddle.net/Mottie/abkNM/4/).
 
 * Dates
