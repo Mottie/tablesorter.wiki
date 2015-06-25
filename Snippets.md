@@ -5,10 +5,10 @@
 
 * [Scroller widget](https://gist.github.com/bradlucas/5708933) by [bradlucas](https://gist.github.com/bradlucas)
 
+## Filter Formatter
 
-### Filter Formatter
-
-* [Bootstrap Date range picker](https://gist.github.com/mohitmayank/8007958#file-gistfile1-js) by [mohitmayank](https://gist.github.com/mohitmayank)
+* [Bootstrap Date range picker](https://gist.github.com/mohitmayank/8007958#file-gistfile1-js) by [mohitmayank](https://gist.github.com/mohitmayank).
+* [Two number-type input range](http://jsfiddle.net/Mottie/856bzzeL/522/); see [Stackoverflow](http://stackoverflow.com/q/31006813/145346).
 
 ## Parsers
 
