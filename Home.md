@@ -52,6 +52,9 @@ Use these demos to try out the available options.
 
 ### Widgets
 
+* ColumnSelector
+  * [Multiple column selection in popup](http://jsfiddle.net/Mottie/9hLref4s/3/), using radio buttons.
+
 * Dragtable
   * [Dragtable widget](http://akottr.github.io/dragtable/) (jQuery UI sortable widget required).
   * [Dragtable plugin](http://jsfiddle.net/Mottie/abkNM/4870/) (original demo before the widget was made)
