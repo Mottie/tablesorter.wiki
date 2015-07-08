@@ -1,6 +1,6 @@
 **Wiki**: [[Home]] | [[FAQ]] | [[Customize]] | [[Snippets]] | [[Search]] | [[Language]] | [[Changes]] | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 ## Tablesorter Playgrounds
-Use these demos to try out the available options.
+Use these demos to try out the available options. *NOTE* some of these demos will not work over an **HTTPS protocol**!
 
 ### Basic demos
 * [tablesorter basic](http://jsfiddle.net/856bzzeL/) - test all options & widgets (except the uitheme widget).
@@ -20,6 +20,7 @@ Use these demos to try out the available options.
 * [grouping](http://jsfiddle.net/Mottie/4ac5kr3o/).
 * [output](http://jsfiddle.net/Mottie/abkNM/2617/).
 * [pager](http://jsfiddle.net/yfwwzvL8/).
+* [resizable](http://jsfiddle.net/Mottie/em87cupL/).
 * [scroller](http://jsfiddle.net/Mottie/mqv16pd4/).
 * [stickyHeaders](http://jsfiddle.net/Mottie/f36416oy/).
 
