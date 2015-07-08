@@ -1,6 +1,7 @@
 **Wiki**: [[Home]] | [[FAQ]] | [[Customize]] | [[Snippets]] | [[Search]] | [[Language]] | [[Changes]] | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 ## Tablesorter Playgrounds
-Use these demos to try out the available options. *NOTE* some of these demos will not work over an **HTTPS protocol**!
+Use these demos to try out the available options.
+*NOTE* some of these demos will not work over an **HTTPS** protocol!
 
 ### Basic demos
 * [tablesorter basic](http://jsfiddle.net/856bzzeL/) - test all options & widgets (except the uitheme widget).
