@@ -35,6 +35,7 @@ Use these demos to try out the available options.
 ### Parsers
 * Forms
   * [Dynamic checkbox sorting w/pager plugin & filter](http://jsfiddle.net/abkNM/6163/) (6/23/2015).
+  * [Dynamic checkbox sorting w/scroller widget](http://jsfiddle.net/h3z153hw/2/) (7/26/2015); see [issue #977](https://github.com/Mottie/tablesorter/issues/977).
   * Older version: [Dynamic checkbox sorting](http://jsfiddle.net/Mottie/abkNM/2889/) (12/25/2012); [updated for jQuery 1.7+](http://jsfiddle.net/Mottie/abkNM/4226/) (10/2/2014).
   * [Dynamic input value sorting](http://jsfiddle.net/Mottie/abkNM/4/).
 
