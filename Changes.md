@@ -2,7 +2,18 @@
 
 **Milestones**: <a href="#m2.23">2.23</a> | <a href="#m2.22">2.22</a> | <a href="#m2.21">2.21</a> | <a href="#m2.20">2.20</a> | <a href="#m2.19">2.19</a> | <a href="#m2.18">2.18</a> | <a href="#m2.17">2.17</a> | <a href="#m2.16">2.16</a> | <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2.13">2.13</a> | <a href="#m2.12">2.12</a> | <a href="#m2.11">2.11</a> | <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.3">2.3</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0.6">2.0.6+ (fork created)</a> | <a href="#m2.0.5">2.0.5 (original)</a>
 
-## <a name="m2.23">Version 2.23</a>
+#### <a name="v2.23.1">Version 2.23.1</a> (8/19/2015)
+
+* Pager
+  * Include `settings` parameter from ajaxError method, between the `xhr` and `exception` parameters to match the order of parameters returned by jQuery [`.ajaxError()` method](http://api.jquery.com/ajaxError/).
+
+    ```js
+    ajaxError: function( config, xhr, settings, exception ){ return exception; };
+    ```
+
+    I didn't bump the minor version as this is somewhat on the edge of calling this a breaking change.
+
+  * Prevent js error when `$.tablesorter.showError()` is called without a string. Fixes [issue #997](https://github.com/Mottie/tablesorter/issues/997).
 
 #### <a name="v2.23.0">Version 2.23.0</a> (8/17/2015)
 
