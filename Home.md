@@ -15,7 +15,7 @@ Use these demos to try out the available options.
 * [build-table](http://jsfiddle.net/hnzph5us/) (build table from csv, json, etc).
 * [chart](http://jsfiddle.net/w6yw39s9/) (chart data using Google, Highcharts or FusionCharts).
 * [columns](http://jsfiddle.net/1wxxgynh/) (highlight sorted columns).
-* [columnSelector](http://jsfiddle.net/9hLref4s/) (toggle viewed columns).
+* [columnSelector](https://jsfiddle.net/Mottie/mcn8o3yu/) (toggle viewed columns).
 * [dragtable](http://jsfiddle.net/u29ofxhk/).
 * [editable](http://jsfiddle.net/xxmha2Ly/) (make columns contenteditable).
 * [grouping](http://jsfiddle.net/Mottie/4ac5kr3o/).
