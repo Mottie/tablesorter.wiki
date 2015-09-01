@@ -2,6 +2,20 @@
 
 **Milestones**: <a href="#m2.23">2.23</a> | <a href="#m2.22">2.22</a> | <a href="#m2.21">2.21</a> | <a href="#m2.20">2.20</a> | <a href="#m2.19">2.19</a> | <a href="#m2.18">2.18</a> | <a href="#m2.17">2.17</a> | <a href="#m2.16">2.16</a> | <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2.13">2.13</a> | <a href="#m2.12">2.12</a> | <a href="#m2.11">2.11</a> | <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.3">2.3</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0.6">2.0.6+ (fork created)</a> | <a href="#m2.0.5">2.0.5 (original)</a>
 
+#### <a name="v2.23.3">Version 2.23.3</a> (9/1/2015)
+
+* Docs:
+  * Correction to `dateFormat` demo.
+* Core:
+  * Corrected sorting of col/rowspan in `thead`. Fixes [issue #1005](https://github.com/Mottie/tablesorter/issues/1005).
+  * Correct header sort indicators in row/colspans. Fixes [issue #1005](https://github.com/Mottie/tablesorter/issues/1005).
+* Filter:
+  * Use namespacing when binding reset. Fixes [issue #1001](https://github.com/Mottie/tablesorter/issues/1001).
+  * Restore triggered change namespace & prevent search before init. Fixes [issue #1002](https://github.com/Mottie/tablesorter/issues/1002).
+* Group:
+  * Remove unused variable.
+  * Add `group_forceColumn` & `group_enforceSort` options. Fixes [issue #1000](https://github.com/Mottie/tablesorter/issues/1000).
+
 #### <a name="v2.23.2">Version 2.23.2</a> (8/23/2015)
 
 * Readme
