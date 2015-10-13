@@ -23,6 +23,7 @@ Use these demos to try out the available options.
 * [pager](http://jsfiddle.net/yfwwzvL8/).
 * [resizable](http://jsfiddle.net/Mottie/em87cupL/).
 * [scroller](http://jsfiddle.net/Mottie/mqv16pd4/).
+* [staticRow](http://jsfiddle.net/Mottie/3s60epzt/).
 * [stickyHeaders](http://jsfiddle.net/Mottie/f36416oy/).
 
 ### LESS Themes
