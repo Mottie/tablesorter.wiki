@@ -1,6 +1,93 @@
 **Wiki**: [[Home]] | [[FAQ]] | [[Customize]] | [[Snippets]] | [[Search]] | [[Language]] | [[Changes]] | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 
-**Milestones**: <a href="#m2.23">2.23</a> | <a href="#m2.22">2.22</a> | <a href="#m2.21">2.21</a> | <a href="#m2.20">2.20</a> | <a href="#m2.19">2.19</a> | <a href="#m2.18">2.18</a> | <a href="#m2.17">2.17</a> | <a href="#m2.16">2.16</a> | <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2.13">2.13</a> | <a href="#m2.12">2.12</a> | <a href="#m2.11">2.11</a> | <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.3">2.3</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0.6">2.0.6+ (fork created)</a> | <a href="#m2.0.5">2.0.5 (original)</a>
+**Milestones**: <a href="#m2.24">2.24</a> | <a href="#m2.23">2.23</a> | <a href="#m2.22">2.22</a> | <a href="#m2.21">2.21</a> | <a href="#m2.20">2.20</a> | <a href="#m2.19">2.19</a> | <a href="#m2.18">2.18</a> | <a href="#m2.17">2.17</a> | <a href="#m2.16">2.16</a> | <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2.13">2.13</a> | <a href="#m2.12">2.12</a> | <a href="#m2.11">2.11</a> | <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.3">2.3</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0.6">2.0.6+ (fork created)</a> | <a href="#m2.0.5">2.0.5 (original)</a>
+
+## <a name="m2.24">Version 2.24</a>
+
+#### <a name="v2.24.0">Version 2.24.0</a> (10/27/2015)
+
+* Docs
+  * Fix mixed content using GitHub buttons on main page. See [pull #1029](https://github.com/Mottie/tablesorter/pull/1029); thanks [OmgImAlexis](https://github.com/OmgImAlexis)!
+  * Clarify use of pager `ajaxUrl` option.
+  * Add theme class to tables to prevent FOUC.
+  * Fix left menu push. The body no longer squeezes the content.
+  * Update stickyHeaders after menu close.
+  * Include horizontal scroll while jumping to search result.
+  * Add some examples (`filter_cssFilter`).
+* Global
+  * Call internal functions directly; stop using triggered events.
+* Core
+  * Use plain javascript to set index attribute & remove unused variable. See [issue #1048](https://github.com/Mottie/tablesorter/issues/1048).
+  * Add "entire column `colspan`" support. See issues [#485](https://github.com/Mottie/tablesorter/issues/485), [#746](https://github.com/Mottie/tablesorter/issues/746) & [#1047](https://github.com/Mottie/tablesorter/issues/1047).
+  * Fix parser detect & sortVars on columns that don't exist due to colspan. See issues [#485](https://github.com/Mottie/tablesorter/issues/485), [#746](https://github.com/Mottie/tablesorter/issues/746) & [#1047](https://github.com/Mottie/tablesorter/issues/1047).
+  * Reformat structure & expand variable names.
+  * Add `rowFilter` parameter to `getColumnText` function.
+  * Fix multisort indicators. Fixes [issue #1005](https://github.com/Mottie/tablesorter/issues/1005), again.
+  * `sortAppend` now accepts an object of column references; see [Stackoverflow](http://stackoverflow.com/q/33177910/145346).
+  * Internalize sort counter & fix spanned sorts.
+  * Add `"tablesorter-ready"` event.
+  * Add widget from class before adding widget options.
+  * Maintaining support for IE7-8 until 1/12/16.
+* Chart
+  * Fix `chart_layout` column indexing.
+* ColumnSelector
+  * Add `mediaqueryHidden` option. Resolves [issue #964](https://github.com/Mottie/tablesorter/issues/964).
+  * Extra rows & colspans now supported in `thead` & `tfoot`. Fixes [issue #501](https://github.com/Mottie/tablesorter/issues/501).
+  * Fix jscs reported issues.
+* Filter
+  * Encode/decode filters in case they end up in cookies. See [issue #1026](https://github.com/Mottie/tablesorter/issues/1026).
+  * Add "entire column `colspan`" support. See issues [#485](https://github.com/Mottie/tablesorter/issues/485), [#746](https://github.com/Mottie/tablesorter/issues/746) & [#1047](https://github.com/Mottie/tablesorter/issues/1047).
+  * `hideFilters` applies to stickyHeaders again. Fixes [issue #1050](https://github.com/Mottie/tablesorter/issues/1050).
+  * Prevent error in `formatterUpdated`. Fixes [issue #1056](https://github.com/Mottie/tablesorter/issues/1056).
+* Grouping
+  * Prevent error if `group_forceColumn` is improperly defined. See [issue #1030](https://github.com/Mottie/tablesorter/issues/1030).
+  * Improve compatibility with [jQuery Globalize](https://github.com/jquery/globalize); Find [more details here](http://mottie.github.io/tablesorter/docs/example-widget-grouping.html#globalization).
+  * Update header in pager with `removeRows:true`. Fixes [issue #1035](https://github.com/Mottie/tablesorter/issues/1035).
+* HeaderTitles
+  * Switch to use internalized sort counter.
+* Lazyload
+  * Add new widget. [Demo](http://mottie.github.io/tablesorter/docs/example-widget-lazyload.html)
+* Math
+  * Created new calculation type "below". It works just like "above" except in other direction starting from top to bottom. See [pull #1027](https://github.com/Mottie/tablesorter/pull/1027); thanks [LvLynx](https://github.com/LvLynx)!
+  * Tweak changes & more tweaks for better compression.
+  * Detach table prior to indexing all cells. See [issue #1048](https://github.com/Mottie/tablesorter/issues/1048).
+  * Add `math_none` option.
+  * Include `config` parameter in math equations - needed for `math_none` option.
+* Output
+  * Correct `formatContent` function comment (missing widgetOptions variable)
+  * Do not include nested table headers with parent. Fixes [issue #1040](https://github.com/Mottie/tablesorter/issues/1040).
+* Pager
+  * Clear tbody if no data returned by ajax. See [issue #1032](https://github.com/Mottie/tablesorter/issues/1032).
+  * Add "all" setting for page size methods; includes select option & all methods. See [issue #1055](https://github.com/Mottie/tablesorter/issues/1055).
+  * Fix pager widget demo destroy method.
+  * destroyPager again reveals all rows. Fixes [issue #1055](https://github.com/Mottie/tablesorter/issues/1055).
+  * Parse page numbers to prevent user seeing `NaN`.
+  * Parse page size updates.
+* Print
+  * Internal variable tweaks.
+  * Include css to hide filter rows. Fixes [issue #1046](https://github.com/Mottie/tablesorter/issues/1046).
+  * Add print delay; allows browsers to render print preview.
+* Scroller
+  * Fix `scroller_barWidth` issue in iOS. See [pull #1062](https://github.com/Mottie/tablesorter/pull/1062); thanks [fire-wally](https://github.com/fire-wally)!
+* Sort2Hash
+  * Update to include pager (page & size) and filter parameters.
+* SortTbodies
+  * Moved config string defaults to `$.tablesorter.strings` to match core reformatting.
+* StickyHeaders
+  * `hideFilters` applies to stickyHeaders again. Fixes [issue #1050](https://github.com/Mottie/tablesorter/issues/1050).
+* View
+  * Add new widget. [Demo](http://mottie.github.io/tablesorter/docs/example-widget-view.html).
+  * Fix jscs reported issues.
+* Parsers
+  * Globalize parser now allows a different language per column.
+  * Fix jscs reported issues.
+* Misc
+  * Bower: use correct theme name. Fixes [issue #1028](https://github.com/Mottie/tablesorter/issues/1028).
+  * Readme: Add link to [UserFrosting](https://github.com/alexweissman/UserFrosting) by [alexweissman](https://github.com/alexweissman)
+  * Updated build dependencies x2.
+  * Added development files & directories to bower ignore. See [pull #1063](https://github.com/Mottie/tablesorter/pull/1063); thanks [jdufresne](https://github.com/jdufresne)!
+
+## <a name="m2.23">Version 2.23</a>
 
 #### <a name="v2.23.5">Version 2.23.5</a> (10/4/2015)
 
