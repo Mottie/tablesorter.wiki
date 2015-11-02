@@ -4,6 +4,24 @@
 
 ## <a name="m2.24">Version 2.24</a>
 
+#### <a name="v2.24.1">Version 2.24.1</a> (11/2/2015)
+
+* Core
+  * Cache "shortDate" parser & time parser now extracts the time.
+* Group
+  * Add optimizations from [pull #830](https://github.com/Mottie/tablesorter/pull/830); thanks to [VorontsovIE](https://github.com/VorontsovIE)!
+  * Update [demo](http://mottie.github.io/tablesorter/docs/example-widget-grouping.html) to use new "weekday-index" parser when "group-date-week" is set, and updated "time" parser when "group-date-time" is set.
+* Print
+  * Rows option now accepts custom css selectors.
+* Sort2Hash
+  * Remove history push state as it ignored other tables on the page.
+* Parsers
+  * Globalization parser now caches the `Globalize` object in a same named option.
+  * Convert month & weekday parsers to utilize globalization data.
+  * Add "weekday-index" parser - this parser ignores the actual date but saves the weekday from a date object
+* Misc
+  * Revert bower.json changes in [pull #1063](https://github.com/Mottie/tablesorter/pull/1063); Fixes [issue #1068](https://github.com/Mottie/tablesorter/issues/1068).
+
 #### <a name="v2.24.0">Version 2.24.0</a> (10/31/2015)
 
 * Docs
