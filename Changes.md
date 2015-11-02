@@ -4,6 +4,11 @@
 
 ## <a name="m2.24">Version 2.24</a>
 
+#### <a name="v2.24.2">Version 2.24.2</a> (11/2/2015)
+
+* Misc
+  * Restory empty bower.json ignore setting... bower is installing an empty dist folder.
+
 #### <a name="v2.24.1">Version 2.24.1</a> (11/2/2015)
 
 * Core
