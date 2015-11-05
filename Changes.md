@@ -4,6 +4,19 @@
 
 ## <a name="m2.24">Version 2.24</a>
 
+#### <a name="v2.24.3">Version 2.24.3</a> (11/4/2015)
+
+* Core
+  * jQuery filter element parameter not defined in v1.2.6.
+  * Fix `sortRestart` preventing sort. Fixes [issue #1072](https://github.com/Mottie/tablesorter/issues/1072).
+* Filter
+  * Convert filter array to include all strings. Fixes [issue #1070](https://github.com/Mottie/tablesorter/issues/1070).
+  * `setFilter` "apply" parameter now defaults to `true`. See [issue #1071](https://github.com/Mottie/tablesorter/issues/1071).
+* Resizable
+  * Fix widget bindings after tablesorter "updateAll" event. See [pull #1073](https://github.com/Mottie/tablesorter/pull/1073); thanks [scr34m](https://github.com/scr34m)!
+* Misc
+  * One more attempt at setting `ignore` in bower.json. See [pull #1063](https://github.com/Mottie/tablesorter/pull/1063).
+
 #### <a name="v2.24.2">Version 2.24.2</a> (11/2/2015)
 
 * Misc
