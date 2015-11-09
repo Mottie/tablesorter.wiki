@@ -128,7 +128,7 @@
 #### <a name="v2.23.5">Version 2.23.5</a> (10/4/2015)
 
 * Core:
-  * Remove `tabindex` when sort is disabled. See
+  * Remove `tabindex` when sort is disabled. See [Stackoverflow](http://stackoverflow.com/a/16827628/145346).
 * Docs:
   * Add instructions on how to use the new filter option ([`filter_childWithSibs`](http://mottie.github.io/tablesorter/docs/example-widget-filter-childrows.html)).
   * Include filter reset in above demo.
