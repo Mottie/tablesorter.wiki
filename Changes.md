@@ -4,6 +4,39 @@
 
 ## <a name="m2.24">Version 2.24</a>
 
+#### <a name="v2.24.4">Version 2.24.4</a> (11/10/2015)
+
+* Core
+  * `sortRestart` works again with multi-row headers. Fixes [issue #1074](https://github.com/Mottie/tablesorter/issues/1074).
+  * Add `sortDisabled` language setting; used in aria-labels.
+* Docs
+  * Update `group_formatter` docs. See [issue #1077](https://github.com/Mottie/tablesorter/issues/1077).
+  * Add clarification & missing possible values. See [issue #1070](https://github.com/Mottie/tablesorter/issues/1070).
+  * Fixed mixed content issue, broken links (beta-testing demos) & other stuff.
+  * Add [filter + jQuery UI Selectmenu demo](http://mottie.github.io/tablesorter/docs/example-widget-filter-selectmenu.html). See [issue #1060](https://github.com/Mottie/tablesorter/issues/1060)
+  * Misc updates.
+* Filter
+  * Convert filters to strings using conventional methods.
+  * Prevent "OR" filter type from splitting up regex string. See [issue #1070]https://github.com/Mottie/tablesorter/issues/1070).
+  * `filter_selectSource` option now accepts an array of objects ([demo](http://mottie.github.io/tablesorter/docs/example-widget-filter-selectmenu.html)).
+* Group
+  * Include group & row data parameters in `group_formatter`. Fixes [issue #1077](https://github.com/Mottie/tablesorter/issues/1077).
+* HeaderTitles
+  * Update aria-label usage.
+* Math
+  * Avoid nested table math cells. See [Stackoverflow](http://stackoverflow.com/q/33631298/145346).
+* Pager
+  * Clear `tbody` prior to calling `ajaxProcessing`. This again allows the developer to add the HTML to the table instead of needing to return it.
+* Sort2Hash
+  * Make widget functions accessible.
+  * Add 2 utility functions to simplify hash processing.
+* Toggle
+  * Add new widget to enable/disable sort & filter. See [issue #1075](https://github.com/Mottie/tablesorter/issues/1075).
+* Parser
+  * Add "file-extension" parser.
+* Misc
+  * Grunt: Fix uglify comment removal & update dist folder.
+
 #### <a name="v2.24.3">Version 2.24.3</a> (11/4/2015)
 
 * Core
