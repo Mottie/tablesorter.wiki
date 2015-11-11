@@ -4,6 +4,10 @@
 
 ## <a name="m2.24">Version 2.24</a>
 
+#### <a name="v2.24.5">Version 2.24.5</a> (11/10/2015)
+
+* Pager: Fix javascript error in pager addon when using ajax.
+
 #### <a name="v2.24.4">Version 2.24.4</a> (11/10/2015)
 
 * Core
