@@ -21,6 +21,7 @@ Use these demos to try out the available options.
 * [grouping](http://jsfiddle.net/Mottie/4ac5kr3o/).
 * [output](http://jsfiddle.net/Mottie/abkNM/2617/).
 * [pager](http://jsfiddle.net/yfwwzvL8/).
+* [print](https://jsfiddle.net/Mottie/bdddtbts/).
 * [resizable](http://jsfiddle.net/Mottie/em87cupL/).
 * [scroller](http://jsfiddle.net/Mottie/mqv16pd4/).
 * [staticRow](http://jsfiddle.net/Mottie/3s60epzt/).
@@ -35,10 +36,11 @@ Use these demos to try out the available options.
 
 ### Parsers
 * Forms
-  * [Dynamic checkbox sorting w/pager plugin & filter](http://jsfiddle.net/abkNM/6163/) (6/23/2015).
-  * [Dynamic checkbox sorting w/scroller widget](http://jsfiddle.net/h3z153hw/2/) (7/26/2015); see [issue #977](https://github.com/Mottie/tablesorter/issues/977).
-  * Older version: [Dynamic checkbox sorting](http://jsfiddle.net/Mottie/abkNM/2889/) (12/25/2012); [updated for jQuery 1.7+](http://jsfiddle.net/Mottie/abkNM/4226/) (10/2/2014).
-  * [Dynamic input value sorting](http://jsfiddle.net/Mottie/abkNM/4/).
+  * [Dynamic checkbox sorting w/pager plugin & filter](http://jsfiddle.net/Mottie/y5dmhybr/) (11/14/2015; all necessary code included in `parser-input-select.js` file).
+  * Older versions of parsers (do not use; kept here for reference)
+    * [Dynamic checkbox sorting w/scroller widget](http://jsfiddle.net/h3z153hw/2/) (7/26/2015); see [issue #977](https://github.com/Mottie/tablesorter/issues/977).
+    * [Dynamic checkbox sorting](http://jsfiddle.net/Mottie/abkNM/2889/) (12/25/2012); [updated for jQuery 1.7+](http://jsfiddle.net/Mottie/abkNM/4226/) (10/2/2014).
+    * [Dynamic input value sorting](http://jsfiddle.net/Mottie/abkNM/4/).
 
 * Dates
   * [Parse two digit years](http://jsfiddle.net/Mottie/abkNM/25/) (using "ddmmyy" format).

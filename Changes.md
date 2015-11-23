@@ -4,6 +4,35 @@
 
 ## <a name="m2.24">Version 2.24</a>
 
+#### <a name="v2.24.6">Version 2.24.6</a> (11/22/2015)
+
+* Core
+  * Prevent "tablesorter-ready" event from firing multiple times in a row.
+  * While detecting parsers, use `cssIgnoreRow` &amp; stop after 50 rows.
+* Docs
+  * Update utility options section.
+* Math
+  * Add `math_rowFilter` option. See [issue #1083](https://github.com/Mottie/tablesorter/issues/1083).
+  * Spelling corrections to `math_rowFilter` option.
+  * Ensure internal updating flag gets cleared. Fixes [issue #1083](https://github.com/Mottie/tablesorter/issues/1083).
+* Pager
+  * Initial page no longer ignored (no filter widget). Fixes [issue #1085](https://github.com/Mottie/tablesorter/issues/1085).
+  * Fix other page set issues (no filter widget). Fixes [issue #1085](https://github.com/Mottie/tablesorter/issues/1085).
+  * Fix page set issues (with filter widget). Fixes [issue #1085](https://github.com/Mottie/tablesorter/issues/1085).
+  * Clean up pager widget code.
+* Print
+  * Add `print_now` option. See [issue #1081](https://github.com/Mottie/tablesorter/issues/1081).
+  * Fix print &amp; close button actions.
+* SortTbodies
+  * Use config parameter for numeric sorting. See [issue #1082](https://github.com/Mottie/tablesorter/issues/1082).
+* Parsers:
+  * Update `parser-input-select.js`. See [issue #971](https://github.com/Mottie/tablesorter/issues/971).
+  * `parser-date-month.js` no longer removes other language data.
+  * Add alternate date range parser &amp; update filter insideRange filter type.
+  * Don't use `$.extend` for simple additions.
+* Misc
+  * Update grunt dependencies.
+
 #### <a name="v2.24.5">Version 2.24.5</a> (11/10/2015)
 
 * Pager: Fix javascript error in pager addon when using ajax.
