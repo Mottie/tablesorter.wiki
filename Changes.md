@@ -4,6 +4,19 @@
 
 ## <a name="m2.25">Version 2.25</a>
 
+#### <a name="v2.25.2">Version 2.25.2</a> (1/15/2016)
+
+* Docs:
+  * Update main demo & test to use jQuery 3.0.0-beta.
+* Core:
+  * Revert extra header class name updating. See [issue #1116](https://github.com/Mottie/tablesorter/issues/1116).
+* Filter:
+  * Add `filter_resetOnEsc` option. See [issue #1126](https://github.com/Mottie/tablesorter/issues/1126).
+* Output:
+  * `output_saveRows` now accpets a [filter callback function](http://api.jquery.com/filter/#filter-function).
+* Parsers:
+  * checkbox value should no longer change. Fixes [issue #1125](https://github.com/Mottie/tablesorter/issues/1125).
+
 #### <a name="v2.25.1">Version 2.25.1</a> (1/10/2016)
 
 * Docs:

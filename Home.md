@@ -93,7 +93,8 @@ Use these demos to try out the available options.
   * Pager widget + [simplePagination.js](https://github.com/flaviusmatis/simplePagination.js); see [demo](http://jsfiddle.net/Mottie/yfwwzvL8/1/) & [Stackoverflow](http://stackoverflow.com/q/28950624/145346).
 
 * Scroller
-  * [scroller with dynamic height](http://jsfiddle.net/Mottie/txLp4xuk/2/)
+  * [scroller with dynamic height](http://jsfiddle.net/Mottie/txLp4xuk/2/).
+  * [scroller to set row](http://jsfiddle.net/Mottie/mqv16pd4/43/); see [Stackoverflow](http://stackoverflow.com/q/34905537/145346).
 
 * Sticky Headers
   * [CssStickyHeaders widget inside of a Magnific popup window](http://jsfiddle.net/abkNM/4615/); See [Stackoverflow](http://stackoverflow.com/q/26889280/145346).
