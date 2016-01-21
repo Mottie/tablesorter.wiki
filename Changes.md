@@ -4,6 +4,16 @@
 
 ## <a name="m2.25">Version 2.25</a>
 
+#### <a name="v2.25.3">Version 2.25.3</a> (1/21/2016)
+
+* Filter:
+  * Check that filter is not undefined before encoding/decoding it & treat null and undefined filters the same. See [pull #1130](https://github.com/Mottie/tablesorter/pull/1130); thanks [tim-schilling](https://github.com/tim-schilling)!
+  * Search delay now works properly. Fixes [issue #1134](https://github.com/Mottie/tablesorter/issues/1134).
+* Docs:
+  * Add clarification about hiding columns. See [issue #1133](https://github.com/Mottie/tablesorter/issues/1133).
+* Build:
+  * Update dependencies.
+
 #### <a name="v2.25.2">Version 2.25.2</a> (1/15/2016)
 
 * Docs:
