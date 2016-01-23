@@ -64,9 +64,11 @@ Use these demos to try out the available options.
 * Dragtable
   * [Dragtable widget](http://akottr.github.io/dragtable/) (jQuery UI sortable widget required).
   * [Dragtable plugin](http://jsfiddle.net/Mottie/abkNM/4870/) (original demo before the widget was made)
+
 * Editable
   * [Editable widget + jQuery UI Autocomplete](http://codepen.io/TheSin/pen/kFrBj) - thanks @[TheSin-](https://github.com/TheSin-)!
   * Using [jQuery Tabledit](https://github.com/markcell/jQuery-Tabledit) plugin - [demo](http://jsfiddle.net/Mottie/856bzzeL/851/); see [Stackoverflow](http://stackoverflow.com/q/34965057/145346).
+
 * Filter Widget
   * [External Control of filter widget select](http://jsfiddle.net/Mottie/abkNM/11/).
   * [External multi-select](http://jsfiddle.net/abkNM/3935/); see [issue #717](https://github.com/Mottie/tablesorter/issues/717).
