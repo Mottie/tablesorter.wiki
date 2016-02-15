@@ -4,6 +4,30 @@
 
 ## <a name="m2.25">Version 2.25</a>
 
+#### <a name="v2.25.4">Version 2.25.4</a> (2/15/2016)
+
+* Core:
+  * Remove id from widgets option prior to remove function. See [issue #1155](https://github.com/Mottie/tablesorter/issues/1155).
+  * `applyWidgetsId` properly accepts jQuery table element.
+* ColumnSelector:
+  * Clear column container when refreshing. See [pull #1145](https://github.com/Mottie/tablesorter/pull/1145); thanks [eltharin](https://github.com/eltharin)!
+  * Prevent refresh error. See [pull #1145](https://github.com/Mottie/tablesorter/pull/1145).
+* Editable:
+  * Use `execCommand` to select all text, if supported.
+* Filter:
+  * Select defaults to exact match again. Fixes [issue #1136](https://github.com/Mottie/tablesorter/issues/1136).
+  * Fix disable of live search. See [issue #1152](https://github.com/Mottie/tablesorter/issues/1152).
+* Grouping:
+  * Reapply zebra after collapsed group opens. Fixes [issue #1156](https://github.com/Mottie/tablesorter/issues/1156).
+* Pager:
+  * Add `initialRows` option; use when `processAjaxOnInit` set to `false`. See [Stackoverflow](See http://stackoverflow.com/q/34972532/145346).
+  * Prevent js error on successive removal calls. Fixes [issue #1155](https://github.com/Mottie/tablesorter/issues/1155).
+* Docs:
+  * Add `ignoreRow` class to pager row.
+  * Show actual theme names; to use in the `themes` option.
+* Build: Update dependencies.
+* Testing: re-align code.
+
 #### <a name="v2.25.3">Version 2.25.3</a> (1/21/2016)
 
 * Filter:
