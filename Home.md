@@ -18,7 +18,9 @@ Use these demos to try out the available options.
 * [columnSelector](https://jsfiddle.net/Mottie/mcn8o3yu/) (toggle viewed columns).
 * [dragtable](http://jsfiddle.net/u29ofxhk/).
 * [editable](http://jsfiddle.net/xxmha2Ly/) (make columns contenteditable).
+* [formatter](http://jsfiddle.net/Mottie/svfry8vh/).
 * [grouping](http://jsfiddle.net/Mottie/4ac5kr3o/).
+* [lazyload](http://jsfiddle.net/Mottie/m7vozo1x/).
 * [output](http://jsfiddle.net/Mottie/abkNM/2617/).
 * [pager](http://jsfiddle.net/yfwwzvL8/).
 * [print](https://jsfiddle.net/Mottie/bdddtbts/).
