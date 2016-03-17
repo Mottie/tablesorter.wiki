@@ -121,6 +121,7 @@ Use these demos to try out the available options.
 * [Make sort arrows separate](http://jsfiddle.net/abkNM/2658/) - See [issue #601](https://github.com/Mottie/tablesorter/issues/601).
 * [Dynamic `sortAppend`](http://jsfiddle.net/Mottie/abkNM/3267/) - see [issue #3](https://github.com/Mottie/tablesorter/issues/3).
 * Sort column content two different ways (by name or percentage); two methods: [method 1](http://jsfiddle.net/Mottie/abkNM/3393/) and [method 2](http://jsfiddle.net/Mottie/abkNM/3394/) (by [Banana](http://stackoverflow.com/users/2801037/banana)) - see [this Stackoverflow](http://stackoverflow.com/q/24636761/145346) question.
+* Sort column using [3+ data sets](http://jsfiddle.net/abkNM/7862/) (text separator required) - See this [Stackoverflow](http://stackoverflow.com/q/36060289/145346) question.
 * Sort column content using one set of data for ascending sort &amp; different data for descending sort ([demo](http://jsfiddle.net/Mottie/abkNM/4971/)) - from [this Stackoverflow](http://stackoverflow.com/q/27850608/145346) question.
 * [Sort column on Double click](http://jsfiddle.net/Mottie/856bzzeL/903/) (dblclick).
 
