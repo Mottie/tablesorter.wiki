@@ -4,6 +4,14 @@
 
 ## <a name="m2.25">Version 2.25</a>
 
+#### <a name="v2.25.7">Version 2.25.7</a> (4/1/2016)
+
+* Filter: Check match on both internal & external filters. See [issue #1177](https://github.com/Mottie/tablesorter/issues/1177).
+* Lazyload: Trigger window scroll after update. See [issue #1169](https://github.com/Mottie/tablesorter/issues/1169).
+* Scroller: Throttle scroll event. Fixes [issue #1186](https://github.com/Mottie/tablesorter/issues/1186).
+* StickyHeaders: Update on table resize for Firefox. Fixes [issue #1183](https://github.com/Mottie/tablesorter/issues/1183).
+* Grunt: Update dependencies.
+
 #### <a name="v2.25.6">Version 2.25.6</a> (3/18/2016)
 
 * Core:
