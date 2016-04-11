@@ -4,6 +4,18 @@
 
 ## <a name="m2.25">Version 2.25</a>
 
+#### <a name="v2.25.8">Version 2.25.8</a> (4/11/2016)
+
+* Core: `duplicateSpan` set to `false` now uses `textExtraction` instead of setting the data to an empty string; see [Stackoverflow](See http://stackoverflow.com/q/36449711/145346).
+* Docs:
+  * Update jQuery.
+  * Various fixes.
+* Theme: Bootstrap: default cursor for sorter-false. Fixes [issue #1189](https://github.com/Mottie/tablesorter/issues/1189).
+* Print: Process lazyload images before printing. See [issue #1169](https://github.com/Mottie/tablesorter/issues/1169).
+* Grunt:
+  * Update dependencies.
+  * Update Qunit.
+
 #### <a name="v2.25.7">Version 2.25.7</a> (4/1/2016)
 
 * Filter: Check match on both internal & external filters. See [issue #1177](https://github.com/Mottie/tablesorter/issues/1177).
