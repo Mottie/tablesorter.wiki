@@ -4,11 +4,11 @@ Use these demos to try out the available options.
 *NOTE* some of these demos will not work over an **HTTPS** protocol!
 
 ### Basic demos
-* [tablesorter basic](http://jsfiddle.net/856bzzeL/) - test all options & widgets (except the uitheme widget).
-* [tablesorter UI theme](http://jsfiddle.net/jp7z62ok/) - test out the jQuery UI theme widget; separate because of the different stylesheets.
-* [tablesorter Bootstrap with pager](http://jsfiddle.net/njj5b5vc/) - test out Bootstrap with the pager plugin
-* [tablesorter + pager addon](http://jsfiddle.net/1a5yu8yq/) - test tablesorter with the pager addon
-* [tablesorter + pager addon (ajax)](http://jsfiddle.net/Mottie/uwZc2/) - this demo uses filltext.com, so there is no sorting or filtering.
+* [tablesorter basic](http://jsfiddle.net/Mottie/bbxxomhx/) - test all options & widgets (except the uitheme widget).
+* [tablesorter UI theme](http://jsfiddle.net/Mottie/dn1r0cy7/) - test out the jQuery UI theme widget; separate because of the different stylesheets.
+* [tablesorter Bootstrap with pager](http://jsfiddle.net/Mottie/z8Lacguz/) - test out Bootstrap with the pager plugin
+* [tablesorter + pager addon](http://jsfiddle.net/Mottie/wty134u7/) - test tablesorter with the pager addon
+* [tablesorter + pager addon (ajax)](http://jsfiddle.net/Mottie/1xdy78qv/) - this demo uses filltext.com, so there is no sorting or filtering.
 
 ### Basic Widget Demos
 * [alignChar](http://jsfiddle.net/6w3d7r17/) (vertically align text by a specified character).
@@ -98,7 +98,7 @@ Use these demos to try out the available options.
   * Pager widget + [simplePagination.js](https://github.com/flaviusmatis/simplePagination.js); see [demo](http://jsfiddle.net/Mottie/yfwwzvL8/1/) & [Stackoverflow](http://stackoverflow.com/q/28950624/145346).
 
 * Scroller
-  * [scroller with dynamic height](http://jsfiddle.net/Mottie/txLp4xuk/2/).
+  * scroller with dynamic height: [version 1](http://jsfiddle.net/Mottie/txLp4xuk/2/), [version 2](http://jsfiddle.net/Mottie/abkNM/8037/) (see [issue #1212](https://github.com/Mottie/tablesorter/issues/1212).
   * [scroller to set row](http://jsfiddle.net/Mottie/mqv16pd4/43/); see [Stackoverflow](http://stackoverflow.com/q/34905537/145346).
 
 * Sticky Headers
