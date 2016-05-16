@@ -21,6 +21,7 @@ Use these demos to try out the available options.
 * [formatter](http://jsfiddle.net/Mottie/svfry8vh/).
 * [grouping](http://jsfiddle.net/Mottie/4ac5kr3o/).
 * [lazyload](http://jsfiddle.net/Mottie/m7vozo1x/).
+* [math](http://jsfiddle.net/Mottie/uke86wLw/).
 * [output](http://jsfiddle.net/Mottie/abkNM/2617/).
 * [pager](http://jsfiddle.net/yfwwzvL8/).
 * [print](https://jsfiddle.net/Mottie/bdddtbts/).
