@@ -4,6 +4,17 @@
 
 ## <a name="m2.26">Version 2.26</a>
 
+#### <a name="v2.26.2">Version 2.26.2</a> (5/28/2016)
+
+* Docs:
+  * Add missing "tablesorter-ignoreRow" class. See [issue #1218](https://github.com/Mottie/tablesorter/issues/1218).
+  * Update jQuery to 1.12.3 & add migrate for v3.0.
+  * Correct grouping & resizable last update.
+* Filter:
+  * Remove not any match limitation. See [updated demo](https://mottie.github.io/tablesorter/docs/example-widget-filter-any-match.html).
+  * Fix select2 v3 filter extension. See [issue #1216](https://github.com/Mottie/tablesorter/issues/1216); this code does not work with select2 v4.
+* Testing: `setFilters` last parameter now `true` by default.
+
 #### <a name="v2.26.1">Version 2.26.1</a> (5/16/2016)
 
 * Docs:
