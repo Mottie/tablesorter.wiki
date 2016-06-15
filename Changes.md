@@ -4,6 +4,21 @@
 
 ## <a name="m2.26">Version 2.26</a>
 
+#### <a name="v2.26.4">Version 2.26.4</a> (6/15/2016)
+
+* Version bump due to merging issues.
+
+#### <a name="v2.26.3">Version 2.26.3</a> (6/15/2016)
+
+* Distribution: Provide source css & js files on CDNJS. Fixes [issue #1222](https://github.com/Mottie/tablesorter/issues/1222).
+* Readme:
+  * Make changelog link clickable. See [pull #1221](https://github.com/Mottie/tablesorter/pull/1221); thanks [@aried3r](https://github.com/aried3r)!
+  * Update badge for ZenHub.
+* Docs: Update main page to use jQuery 3.0.0-rc1 & add migrate.
+* Filter: Fix select2 lint issue.
+* Scroller: Hide `<col>` with hidden columns. Fixes [issue #1229](https://github.com/Mottie/tablesorter/issues/1229).
+* Grunt: Update dependencies & fix pager indentation.
+
 #### <a name="v2.26.2">Version 2.26.2</a> (5/28/2016)
 
 * Docs:
