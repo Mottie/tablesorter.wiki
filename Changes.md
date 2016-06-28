@@ -4,6 +4,24 @@
 
 ## <a name="m2.26">Version 2.26</a>
 
+#### <a name="v2.26.5">Version 2.26.5</a> (6/28/2016)
+
+* Docs:
+  * Optimize png images using using zopflipng; see [pull #1230](https://github.com/Mottie/tablesorter/pull/1230) thanks [@PeterDaveHello](https://github.com/PeterDaveHello)!
+  * Add [`showProcessing`](https://mottie.github.io/tablesorter/docs/example-option-show-processing.html#display) toggle button.
+  * Add demo link for css3 animated `showProcessing` icons that actually works!
+  * Update to use jQuery v3.0.0.
+* Readme: Update for previous version bump.
+* Filter: Do not return altered filters variable. Fixes [issue #1237](https://github.com/Mottie/tablesorter/issues/1237).
+* Grouping:
+  * Use correct pager row indexing. Fixes [issue #1232](https://github.com/Mottie/tablesorter/issues/1232).
+  * Prevent JS error with ajax & filtering. Fixes [issue #1232](https://github.com/Mottie/tablesorter/issues/1232).
+  * Fix lint issue.
+* Resizable: Adjust handles on pager complete.
+* Pager:
+  * Fix code alignment.
+  * Fix filtered regular expression definition.
+
 #### <a name="v2.26.4">Version 2.26.4</a> (6/15/2016)
 
 * Version bump due to merging issues.
