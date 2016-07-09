@@ -7,8 +7,8 @@ Use these demos to try out the available options.
 * [tablesorter basic](http://jsfiddle.net/Mottie/bbxxomhx/) - test all options & widgets (except the uitheme widget).
 * [tablesorter UI theme](http://jsfiddle.net/Mottie/dn1r0cy7/) - test out the jQuery UI theme widget; separate because of the different stylesheets.
 * [tablesorter Bootstrap with pager](http://jsfiddle.net/Mottie/z8Lacguz/) - test out Bootstrap with the pager plugin
-* [tablesorter + pager addon](http://jsfiddle.net/Mottie/wty134u7/) - test tablesorter with the pager addon
-* [tablesorter + pager addon (ajax)](http://jsfiddle.net/Mottie/1xdy78qv/) - this demo uses filltext.com, so there is no sorting or filtering.
+* tablesorter + pager ([addon](https://jsfiddle.net/Mottie/wty134u7/)/[widget](https://jsfiddle.net/Mottie/Lr6p93xu/)) - test tablesorter with the pager addon or widget
+* tablesorter + pager ajax ([addon](http://jsfiddle.net/Mottie/9nfu2ja5/)/[widget](http://jsfiddle.net/Mottie/ns6xhf5m/)) - this demo uses filltext.com, so there is no sorting or filtering.
 
 ### Basic Widget Demos
 * [alignChar](http://jsfiddle.net/6w3d7r17/) (vertically align text by a specified character).
