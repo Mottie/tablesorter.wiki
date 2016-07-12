@@ -4,31 +4,31 @@ Use these demos to try out the available options.
 *NOTE* some of these demos will not work over an **HTTPS** protocol!
 
 ### Basic demos
-* [tablesorter basic](http://jsfiddle.net/Mottie/bbxxomhx/) - test all options & widgets (except the uitheme widget).
-* [tablesorter UI theme](http://jsfiddle.net/Mottie/dn1r0cy7/) - test out the jQuery UI theme widget; separate because of the different stylesheets.
-* [tablesorter Bootstrap with pager](http://jsfiddle.net/Mottie/z8Lacguz/) - test out Bootstrap with the pager plugin
+* [tablesorter basic](https://jsfiddle.net/Mottie/bbxxomhx/) - test all options & widgets (except the uitheme widget).
+* [tablesorter UI theme](https://jsfiddle.net/Mottie/dn1r0cy7/) - test out the jQuery UI theme widget; separate because of the different stylesheets.
+* [tablesorter Bootstrap with pager](https://jsfiddle.net/Mottie/z8Lacguz/) - test out Bootstrap with the pager plugin
 * tablesorter + pager ([addon](https://jsfiddle.net/Mottie/wty134u7/)/[widget](https://jsfiddle.net/Mottie/Lr6p93xu/)) - test tablesorter with the pager addon or widget
 * tablesorter + pager ajax ([addon](http://jsfiddle.net/Mottie/9nfu2ja5/)/[widget](http://jsfiddle.net/Mottie/ns6xhf5m/)) - this demo uses filltext.com, so there is no sorting or filtering.
 
 ### Basic Widget Demos
-* [alignChar](http://jsfiddle.net/6w3d7r17/) (vertically align text by a specified character).
-* [build-table](http://jsfiddle.net/hnzph5us/) (build table from csv, json, etc).
-* [chart](http://jsfiddle.net/w6yw39s9/) (chart data using Google, Highcharts or FusionCharts).
-* [columns](http://jsfiddle.net/1wxxgynh/) (highlight sorted columns).
+* [alignChar](https://jsfiddle.net/Mottie/1243bLxd/) (vertically align text by a specified character).
+* [build-table](https://jsfiddle.net/Mottie/gzysy10p/) (build table from csv, json, etc).
+* [chart](https://jsfiddle.net/Mottie/bfwyhr98/) (chart data using Google, Highcharts or FusionCharts).
+* [columns](https://jsfiddle.net/Mottie/a4e0jnu8/) (highlight sorted columns).
 * [columnSelector](https://jsfiddle.net/Mottie/mcn8o3yu/) (toggle viewed columns).
-* [dragtable](http://jsfiddle.net/u29ofxhk/).
-* [editable](http://jsfiddle.net/xxmha2Ly/) (make columns contenteditable).
-* [formatter](http://jsfiddle.net/Mottie/svfry8vh/).
-* [grouping](http://jsfiddle.net/Mottie/4ac5kr3o/).
-* [lazyload](http://jsfiddle.net/Mottie/m7vozo1x/).
-* [math](http://jsfiddle.net/Mottie/uke86wLw/).
-* [output](http://jsfiddle.net/Mottie/abkNM/2617/).
-* [pager](http://jsfiddle.net/yfwwzvL8/).
+* [dragtable](https://jsfiddle.net/Mottie/xq3b6zcr/).
+* [editable](https://jsfiddle.net/Mottie/s6nj8pcu/) (make columns contenteditable).
+* [formatter](https://jsfiddle.net/Mottie/svfry8vh/).
+* [grouping](https://jsfiddle.net/Mottie/4ac5kr3o/).
+* [lazyload](https://jsfiddle.net/Mottie/m7vozo1x/).
+* [math](https://jsfiddle.net/Mottie/uke86wLw/).
+* [output](https://jsfiddle.net/Mottie/yL1qon7e/).
+* [pager](https://jsfiddle.net/Mottie/Lr6p93xu/).
 * [print](https://jsfiddle.net/Mottie/bdddtbts/).
-* [resizable](http://jsfiddle.net/Mottie/em87cupL/).
-* [scroller](http://jsfiddle.net/Mottie/mqv16pd4/).
-* [staticRow](http://jsfiddle.net/Mottie/3s60epzt/).
-* [stickyHeaders](http://jsfiddle.net/Mottie/f36416oy/).
+* [resizable](https://jsfiddle.net/Mottie/3yuz57w6/).
+* [scroller](https://jsfiddle.net/Mottie/ft3qyjns/).
+* [staticRow](https://jsfiddle.net/Mottie/3s60epzt/).
+* [stickyHeaders](https://jsfiddle.net/Mottie/f36416oy/).
 
 ### LESS Themes
 * tablesorter [LESS theme](http://codepen.io/Mottie/pen/eqBbn) -  modify the colors dynamically in this LESS theme demo!
