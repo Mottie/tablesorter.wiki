@@ -35,6 +35,8 @@ Use these demos to try out the available options.
 * tablesorter [Bootstrap LESS theme](http://codepen.io/Mottie/pen/Ltzpi/) - modify the colors dynamically.
 * tablesorter [Metro LESS theme](http://codepen.io/Mottie/details/gCslk/) - inspired by the [jTable.org](http://www.jtable.org/) metro styles.
 
+* [Materialize theme](http://jsfiddle.net/Mottie/7m44r1bv/) (not LESS)
+
 ## More demos
 
 ### Parsers
