@@ -146,6 +146,7 @@ Use these demos to try out the available options.
 * [Make child rows manually sortable within a parent](http://jsfiddle.net/Mottie/abkNM/2987/) - see [issue #636](https://github.com/Mottie/tablesorter/issues/636#issuecomment-45022019) for limitations.
 * [Dialog with ajax loaded table](http://jsfiddle.net/uwZc2/42/) - from [this Stackoverflow question](http://stackoverflow.com/q/30320216/145346).
 * Use with [Mark.js](https://github.com/julmot/mark.js/) - [basic](http://jsfiddle.net/Mottie/bbxxomhx/72/) & [per column](http://jsfiddle.net/Mottie/bbxxomhx/74/) - see [issue #1243](https://github.com/Mottie/tablesorter/issues/1243).
+* [Hide wide content; click cell to show](http://jsfiddle.net/Mottie/mstoa6cm/).
 
 ### Plugins (3rd party)
 * No longer supported: <del>[quicksearch](https://github.com/riklomas/quicksearch) plugin - [with pager](http://jsfiddle.net/Mottie/ZFZNF/16/) &amp; [without pager](http://jsfiddle.net/Mottie/ZFZNF/15/)</del>.

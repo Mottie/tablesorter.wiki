@@ -1,9 +1,59 @@
 **Wiki**: [[Home]] | [[FAQ]] | [[Customize]] | [[Snippets]] | [[Search]] | [[Language]] | [[Changes]] | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 #**List of FAQ**
 
+* <a href="#new-content">Why is my new content disappearing?</a>
+* <a href="#no-sort">Why isn't my table sorting new content?</a>
 * <a href="#sort-once">Why does my column only sort once?</a>
 * <a href="#zebra">Why doesn't the zebra widget work in tabs, popups or dialog boxes?</a>
 * <a href="#slow">Why is this fork slower than the original on very large tables?</a>
+
+\* NOTE \* If your problem isn't listed in these FAQ, be sure to enable the [`debug` option](https://mottie.github.io/tablesorter/docs/#debug) to see if that gives you a hint as to why tablesorter is misbehaving.
+
+##**<a name="new-content">Why is my new content disappearing?</a>
+
+The most common reason why new content disappears is because the internal cache wasn't updated.
+
+Make sure to trigger an ["update" event](https://mottie.github.io/tablesorter/docs/#update) on the table to tell tablesorter that content was either added or removed so it can update its own internal cache.
+
+```js
+$("#myTable tbody")
+  .append("<tr>...</tr>")
+  // the "update" event bubbles up to the table element
+  .trigger("update");
+```
+
+##**<a name="no-sort">Why isn't my table sorting the content?</a>
+
+If you add new content to a table, depending on the browser, sometimes that new content is added into a separate tbody instead of the same `tbody` that all the other rows are inside.
+
+```js
+// not all browsers add the new row to the main tbody;
+$("table")
+  .append("<tr>...</tr>")
+  .trigger("update");
+```
+
+There have also been multiple issues where loops that build content unintentionally add each row into a separate `tbody`:
+
+```js
+// assuming data is an array of arrays containing rows & cell content
+var columnIndex, columns, rowIndex,
+  rows = data.length,
+  html = "<table><thead><tr>...</tr></thead>";
+for (rowIndex = 0; rowIndex < rows; rowIndex++) {
+  html += "<tbody>"; // NO! Do this outside the loop!
+  columns = data[rowIndex].length;
+  html += "<tr>";
+  for (columnIndex = 0; columnIndex < columns; columnIndex++) {
+    html += "<td>" + data[rowIndex][columnIndex] + "</td>";
+  }
+  html += "</tr>";
+}
+$("#tableWrapper")
+  .html(html)
+  .find("table")
+  .tablesorter();
+```
 
 ##**<a name="sort-once">Why does my column only sort once?</a>**
 
