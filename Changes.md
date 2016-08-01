@@ -1,6 +1,68 @@
 **Wiki**: [[Home]] | [[FAQ]] | [[Customize]] | [[Snippets]] | [[Search]] | [[Language]] | [[Changes]] | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 
-**Milestones**: <a href="#m2.26">2.26</a> | <a href="#m2.25">2.25</a> | <a href="#m2.24">2.24</a> | <a href="#m2.23">2.23</a> | <a href="#m2.22">2.22</a> | <a href="#m2.21">2.21</a> | <a href="#m2.20">2.20</a> | <a href="#m2.19">2.19</a> | <a href="#m2.18">2.18</a> | <a href="#m2.17">2.17</a> | <a href="#m2.16">2.16</a> | <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2.13">2.13</a> | <a href="#m2.12">2.12</a> | <a href="#m2.11">2.11</a> | <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.3">2.3</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0.6">2.0.6+ (fork created)</a> | <a href="#m2.0.5">2.0.5 (original)</a>
+**Milestones**: <a href="#m2.27">2.27</a> | <a href="#m2.26">2.26</a> | <a href="#m2.25">2.25</a> | <a href="#m2.24">2.24</a> | <a href="#m2.23">2.23</a> | <a href="#m2.22">2.22</a> | <a href="#m2.21">2.21</a> | <a href="#m2.20">2.20</a> | <a href="#m2.19">2.19</a> | <a href="#m2.18">2.18</a> | <a href="#m2.17">2.17</a> | <a href="#m2.16">2.16</a> | <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2.13">2.13</a> | <a href="#m2.12">2.12</a> | <a href="#m2.11">2.11</a> | <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.3">2.3</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0.6">2.0.6+ (fork created)</a> | <a href="#m2.0.5">2.0.5 (original)</a>
+
+## <a name="m2.27">Version 2.27</a>
+
+#### <a name="v2.27.1">Version 2.27.1</a> (7/31/2016)
+
+* ColumnSelector: Fix undefined variable.
+* Mark: Fix linting issues.
+
+#### <a name="v2.27.0">Version 2.27.0</a> (7/31/2016)
+
+* Core:
+  * `updateCache` now ignores "remove-me" rows.
+  * Add column count to debug log.
+  * Tweak internal sortVars & sortReset. Fixes [#1137](https://github.com/Mottie/tablesorter/issues/1137).
+* ColumnSelector:
+  * Add max/min visible columns settings.
+  * Set state to `null` for disabled columns - Fixes JSON issues with not storing `undefined` values.
+  * Fix null comparison & incorrect option.
+* CurrentSort: Add `currentSort` widget. Fixes [issue #1208](https://github.com/Mottie/tablesorter/issues/1208).
+* Filter:
+  * `getFilters` will now always return an array. Fixes [issue #1250](https://github.com/Mottie/tablesorter/issues/1250). **API change**
+  * Allow ES6 regex flags.
+  * Add rowIndex to filter data.
+  * Trigger filter formatters after update. See [issue #1237](https://github.com/Mottie/tablesorter/issues/1237).
+  * Selected column query works again. Fixes [issue #1267](https://github.com/Mottie/tablesorter/issues/1267); broken since [a6b25ae](https://github.com/Mottie/tablesorter/commit/a6b25ae4c0cc44dcf935568b2f100ae65117ea74).
+* Grouping: Prevent js errors on non-string values.
+* Mark: Add mark widget. Fixes [issue #1243](https://github.com/Mottie/tablesorter/issues/1243).
+* Math:
+  * Add `data-math-target` attribute.
+  * Add `math-debug` option.
+* Output:
+  * Automatically ignore widget added rows.
+  * Add "url" parameter to output_callback function.
+* Scroller: Update when `applyWidgets` is used. See [issue #1261](https://github.com/Mottie/tablesorter/issues/1261).
+* StickyHeaders: Add `appendTo` option.
+* UITheme: jQuery v1.12.0 renamed "carat" to "caret". Fixes [issue #1257](https://github.com/Mottie/tablesorter/issues/1257).
+* Parsers: Url parser now ignores "www" & removed parsed flag. The filter widget finds "http" querys.
+* Docs:
+  * Fix docs javascript; some demos still using jQuery < 1.7.
+  * Add scroller widget RTL details. See [issue #906](https://github.com/Mottie/tablesorter/issues/906).
+  * Clarify & expand grouping widget usage.
+  * Include ajax type.
+  * Add ajax type example to main docs.
+  * Update jQuery UI & fix uitheme docs.
+  * Remove old syntax highlighter.
+  * Update theme switcher.
+  * Switch to use jQuery <3.0.0 for Bootstrap demos; later reverted this change after updating to Bootstrap v3.3.7.
+  * Add link to `cssIgnoreRow` example.
+  * Clarify column selector initial state.
+  * Fix HTML issues.
+  * Add filter event function parameter examples.
+* Themes:
+  * Hide icon when column is disabled.
+  * Optimize PNGs in data URLs using ZopfliPNG as well.
+  * Compress PNG images further. See [pull #1251](https://github.com/Mottie/tablesorter/pull/1251); thanks [@Herst](https://github.com/Herst)!
+  * Add Materialize theme style. Fixes [issue #1242](https://github.com/Mottie/tablesorter/issues/1242).
+* Meta:
+  * Grunt: Fix IIFE jQuery reference. Fixes [issue #1255](https://github.com/Mottie/tablesorter/issues/1255).
+  * Grunt: Update dependencies.
+  * Testing: Add filter anyMatch queries; Sadly unrelated to [issue #1267](https://github.com/Mottie/tablesorter/issues/1267).
+  * Bower: Oust meta warnings. Fixes [issue #1264](https://github.com/Mottie/tablesorter/issues/1264).
+  * Bower: Add recommending settings. Fixes [issue #1265](https://github.com/Mottie/tablesorter/issues/1265).
 
 ## <a name="m2.26">Version 2.26</a>
 
