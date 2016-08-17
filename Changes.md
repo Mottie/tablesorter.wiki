@@ -4,6 +4,16 @@
 
 ## <a name="m2.27">Version 2.27</a>
 
+#### <a name="v2.27.3">Version 2.27.3</a> (8/17/2016)
+
+* Core: `getColumnData` now allows falsy values.
+* Filter:
+  * Add delay to "filterFormatterUpdate". See [issue #1237](https://github.com/Mottie/tablesorter/issues/1237).
+  * `filter_liveSearch` now accepts an object.
+* Pager: use ajax flag when calculating filtered rows.
+* Readme: Fix date of last release.
+* Testing: Update QUnit.
+
 #### <a name="v2.27.2">Version 2.27.2</a> (8/2/2016)
 
 * Docs: Update versions.
