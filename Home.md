@@ -133,6 +133,7 @@ Use these demos to try out the available options.
   * [3+ data sets](http://jsfiddle.net/Mottie/abkNM/8415/) with a select, then click header to sort - see [issue #1263](https://github.com/Mottie/tablesorter/issues/1263).
   * Using one set of data for ascending sort &amp; a different data for descending sort ([demo](http://jsfiddle.net/Mottie/abkNM/4971/)) - from [this Stackoverflow](http://stackoverflow.com/q/27850608/145346) question.
 * [Sort column on Double click](http://jsfiddle.net/Mottie/856bzzeL/903/) (dblclick).
+* Set a [custom `textSorter` by header class name](http://jsfiddle.net/Mottie/v3e771cc/) - from [this Stackoverflow](http://stackoverflow.com/q/39259954/145346) question.
 
 ### Misc
 * [A basic demo](http://jsfiddle.net/Mottie/vCTHw/729/) that totals up columns and rows - it utilizes multiple tbodies in the table
