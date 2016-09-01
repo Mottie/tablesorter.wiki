@@ -4,6 +4,27 @@
 
 ## <a name="m2.27">Version 2.27</a>
 
+#### <a name="v2.27.6">Version 2.27.6</a> (9/1/2016)
+
+* Core: `textSorter` option now accepts class names. See [Stackoverflow](http://stackoverflow.com/q/39259954/145346).
+* Docs:
+  * Update `emptyTo` demo. See [issue #1278](https://github.com/Mottie/tablesorter/issues/1278).
+  * Add `$.tablesorter.defaults` variable.
+* Grouping: Add `"group-date-hour"` group type; added to demo.
+* Mark:
+  * Apply marks after pager completes. See [issue #1243](https://github.com/Mottie/tablesorter/issues/1243).
+  * Add `mark_tsIgnore` option. See [issue #1243](https://github.com/Mottie/tablesorter/issues/1243).
+* Parser: Header checkbox remains unchecked when table is hidden. Fixes [issue #1090](https://github.com/Mottie/tablesorter/issues/1090).
+* Pager Custom Controls (beta)
+  * Prevent out-of-range page numbers. Fixes [issue #1276](https://github.com/Mottie/tablesorter/issues/1276).
+  * Allow settings `ends` and/or `aroundCurrent` to zero. See [issue #1276](https://github.com/Mottie/tablesorter/issues/1276).
+  * Spacer settings now include wrapper element (a `<span>` by default).
+  * Keyboard use changes.
+    * A pager element must now be focused before keyboard keys work.
+    * Keyboard keys now include left, right, up, down, pageUp, pageDown,
+      home, or end.
+    * `pageKeyStep` option added. Number of pages to skip with pageUp or pageDown.
+
 #### <a name="v2.27.5">Version 2.27.5</a> (8/22/2016)
 
 * Readme: Update IRC link to a free client.
