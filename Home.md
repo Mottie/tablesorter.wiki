@@ -1,4 +1,5 @@
 **Wiki**: [[Home]] | [[FAQ]] | [[Customize]] | [[Snippets]] | [[Search]] | [[Language]] | [[Changes]] | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
+
 ## Tablesorter Playgrounds
 Use these demos to try out the available options.
 *NOTE* some of these demos will not work over an **HTTPS** protocol!
@@ -6,8 +7,8 @@ Use these demos to try out the available options.
 ### Basic demos
 * [tablesorter basic](https://jsfiddle.net/Mottie/bbxxomhx/) - test all options & widgets (except the uitheme widget).
 * [tablesorter UI theme](https://jsfiddle.net/Mottie/dn1r0cy7/) - test out the jQuery UI theme widget; separate because of the different stylesheets.
-* [tablesorter Bootstrap with pager](https://jsfiddle.net/Mottie/z8Lacguz/) - test out Bootstrap with the pager plugin
-* tablesorter + pager ([addon](https://jsfiddle.net/Mottie/wty134u7/)/[widget](https://jsfiddle.net/Mottie/Lr6p93xu/)) - test tablesorter with the pager addon or widget
+* [tablesorter Bootstrap with pager](https://jsfiddle.net/Mottie/z8Lacguz/) - test out Bootstrap with the pager plugin.
+* tablesorter + pager ([addon](https://jsfiddle.net/Mottie/wty134u7/)/[widget](https://jsfiddle.net/Mottie/Lr6p93xu/)) - test tablesorter with the pager addon or widget.
 * tablesorter + pager ajax ([addon](http://jsfiddle.net/Mottie/9nfu2ja5/)/[widget](http://jsfiddle.net/Mottie/ns6xhf5m/)) - this demo uses filltext.com, so there is no sorting or filtering.
 
 ### Basic Widget Demos
@@ -25,8 +26,10 @@ Use these demos to try out the available options.
 * [output](https://jsfiddle.net/Mottie/yL1qon7e/).
 * [pager](https://jsfiddle.net/Mottie/Lr6p93xu/).
 * [print](https://jsfiddle.net/Mottie/bdddtbts/).
+* [reflow](https://jsfiddle.net/Mottie/h60apuz5/).
 * [resizable](https://jsfiddle.net/Mottie/3yuz57w6/).
 * [scroller](https://jsfiddle.net/Mottie/ft3qyjns/).
+* [sortTbodies](https://jsfiddle.net/Mottie/254udgka/).
 * [staticRow](https://jsfiddle.net/Mottie/3s60epzt/).
 * [stickyHeaders](https://jsfiddle.net/Mottie/f36416oy/).
 
@@ -35,7 +38,7 @@ Use these demos to try out the available options.
 * tablesorter [Bootstrap LESS theme](http://codepen.io/Mottie/pen/Ltzpi/) - modify the colors dynamically.
 * tablesorter [Metro LESS theme](http://codepen.io/Mottie/details/gCslk/) - inspired by the [jTable.org](http://www.jtable.org/) metro styles.
 
-* [Materialize theme](http://jsfiddle.net/Mottie/7m44r1bv/) (not LESS)
+* [Materialize theme](http://jsfiddle.net/Mottie/7m44r1bv/) (not LESS).
 
 ## More demos
 
@@ -54,10 +57,10 @@ Use these demos to try out the available options.
   * [Parse counter times](http://jsfiddle.net/abkNM/4630/) (e.g. `10:30:40` 10 hours 30 minutes & 40 seconds); see this [Stackoverflow question](http://stackoverflow.com/questions/27021789/sorting-time-hhmmss-with-tablesorter-plugin).
 
 * Other
-  * [Currency Number (php) format](http://jsfiddle.net/Mottie/abkNM/8/) (updated 6/2/2012) - currency symbol follows the value (thanks to [locationRoura](http://wowmotty.blogspot.com/2011/06/jquery-tablesorter-missing-docs.html#bc_0_34B))
+  * [Currency Number (php) format](http://jsfiddle.net/Mottie/abkNM/8/) (updated 6/2/2012) - currency symbol follows the value (thanks to [locationRoura](http://wowmotty.blogspot.com/2011/06/jquery-tablesorter-missing-docs.html#bc_0_34B)).
   * Feet/inches &amp; fractions - [basic demo](http://jsfiddle.net/Mottie/abkNM/6/) &amp; [full demo](http://jsfiddle.net/Mottie/abkNM/154/) - these demos were made to answer this [Stackoverflow question](http://stackoverflow.com/questions/9451777/jquery-tablesorter-parser-for-height-and-fractions).
-  * [File types](http://jsfiddle.net/Mottie/abkNM/1542/)
-  * [Metric numbers](http://jsfiddle.net/Mottie/abkNM/382/) (including binary sizes, e.g. 1 Mb)
+  * [File types](http://jsfiddle.net/Mottie/abkNM/1542/).
+  * [Metric numbers](http://jsfiddle.net/Mottie/abkNM/382/) (including binary sizes, e.g. 1 Mb).
   * Title parser: ([basic](http://jsfiddle.net/Mottie/abkNM/5/) &amp; [extendable language support](http://mottie.github.io/tablesorter/docs/example-parsers-ignore-articles.html)) version - Ignore "The", "A" and "An" in book and movie titles.
   * [Generic version parser](http://jsfiddle.net/Mottie/abkNM/3156/) - see [Stackoverflow](http://stackoverflow.com/q/24329707/145346).
 
@@ -68,7 +71,7 @@ Use these demos to try out the available options.
 
 * Dragtable
   * [Dragtable widget](http://akottr.github.io/dragtable/) (jQuery UI sortable widget required).
-  * [Dragtable plugin](http://jsfiddle.net/Mottie/abkNM/4870/) (original demo before the widget was made)
+  * [Dragtable plugin](http://jsfiddle.net/Mottie/abkNM/4870/) (original demo before the widget was made).
 
 * Editable
   * [Editable widget + jQuery UI Autocomplete](http://codepen.io/TheSin/pen/kFrBj) - thanks @[TheSin-](https://github.com/TheSin-)!
