@@ -4,6 +4,18 @@
 
 ## <a name="m2.28">Version 2.28</a>
 
+#### <a name="v2.28.1">Version 2.28.1</a> (11/27/2016)
+
+* Core:
+  * Update dist files. Fixes [issue #1331](https://github.com/Mottie/tablesorter/issues/1331).
+* Filter:
+  * Fix searchDelay & minimum character count. See [issue #1299](https://github.com/Mottie/tablesorter/issues/1299).
+  * Fix liveSearch ignoring searchDelay. See [issue #1299](https://github.com/Mottie/tablesorter/issues/1299).
+* Print
+  * Use `hasWidget` function.
+* UI-theme:
+  * Use `hasWidget` function. Fixes [issue #1327](https://github.com/Mottie/tablesorter/issues/1327).
+
 #### <a name="v2.28.0">Version 2.28.0</a> (11/27/2016)
 
 * Core:
