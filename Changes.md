@@ -4,7 +4,7 @@
 
 ## <a name="m2.28">Version 2.28</a>
 
-#### <a name="v2.28.1">Version 2.28.1</a> (11/27/2016)
+#### <a name="v2.28.1">Version 2.28.1</a> (12/08/2016)
 
 * Core:
   * Update dist files. Fixes [issue #1331](https://github.com/Mottie/tablesorter/issues/1331).
