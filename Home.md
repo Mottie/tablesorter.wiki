@@ -33,12 +33,12 @@ Use these demos to try out the available options.
 * [staticRow](https://jsfiddle.net/Mottie/3s60epzt/).
 * [stickyHeaders](https://jsfiddle.net/Mottie/f36416oy/).
 
-### LESS Themes
+### Themes (LESS &amp; others)
 * tablesorter [LESS theme](http://codepen.io/Mottie/pen/eqBbn) -  modify the colors dynamically in this LESS theme demo!
 * tablesorter [Bootstrap LESS theme](http://codepen.io/Mottie/pen/Ltzpi/) - modify the colors dynamically.
 * tablesorter [Metro LESS theme](http://codepen.io/Mottie/details/gCslk/) - inspired by the [jTable.org](http://www.jtable.org/) metro styles.
-
-* [Materialize theme](http://jsfiddle.net/Mottie/7m44r1bv/) (not LESS).
+* [Materialize theme](http://jsfiddle.net/Mottie/7m44r1bv/) - using [Materialize](http://materializecss.com) theme.
+* High specificity [blue theme](https://jsfiddle.net/Mottie/k9uasLc7/) - applied to an outer table containing a nested table with a different theme; see [Stack Overflow](http://stackoverflow.com/q/41472634/145346).
 
 ## More demos
 
@@ -93,6 +93,7 @@ Use these demos to try out the available options.
   * [Add jQuery selectmenu widget](http://jsfiddle.net/Mottie/abkNM/4406/) - apply a jQuery selectmenu widget to the filter row.
   * [Filter empty cells](http://jsfiddle.net/Mottie/856bzzeL/117/) - uses `filter_selectSource` along with `filter_functions`; see [Stackoverflow](http://stackoverflow.com/q/29482927/145346).
   * [Always display a particular filter result](http://jsfiddle.net/Mottie/856bzzeL/1085/) - uses `filter_defaultFilter` and a `filter-match` header class; see [Stackoverflow](http://stackoverflow.com/q/40899404/145346).
+  * [Select2 v3.4.6](https://jsfiddle.net/Mottie/bbxxomhx/260/) - uses the `filter_formatter` option and the [`widget-filter-formatter-select2.js`](https://github.com/Mottie/tablesorter/blob/master/js/widgets/widget-filter-formatter-select2.js) file.
 * Date Pickers
   * [Date range select](http://jsfiddle.net/Mottie/abkNM/12/) - using `filter_functions`.
   * [Bootstrap-daterangepicker](http://jsfiddle.net/abkNM/2188/) - uses [dangrossman/bootstrap-daterangepicker](https://github.com/dangrossman/bootstrap-daterangepicker) plugin.
