@@ -4,6 +4,18 @@
 
 ## <a name="m2.28">Version 2.28</a>
 
+#### <a name="v2.28.5">Version 2.28.5</a> (1/28/2017)
+
+* Docs: Fix "update" labels.
+* Output:
+  * Prevent multiple popups/download with dblClick (i.e. triggering "outputTable" multiple times).
+  * Remove extraneous console log.
+* Resizable:
+  * Add "resizableUpdate" & "resizableReset" methods.
+* Scroller:
+  * Add `scrollerComplete` event. Fixes [issue #1351](https://github.com/Mottie/tablesorter/issues/1351).
+* Readme: Add related project, tablesorter-pagercontrols
+
 #### <a name="v2.28.4">Version 2.28.4</a> (1/6/2017)
 
 * Docs:
