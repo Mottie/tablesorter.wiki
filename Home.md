@@ -37,7 +37,7 @@ Use these demos to try out the available options.
 * tablesorter [LESS theme](http://codepen.io/Mottie/pen/eqBbn) -  modify the colors dynamically in this LESS theme demo!
 * tablesorter [Bootstrap LESS theme](http://codepen.io/Mottie/pen/Ltzpi/) - modify the colors dynamically.
 * tablesorter [Metro LESS theme](http://codepen.io/Mottie/details/gCslk/) - inspired by the [jTable.org](http://www.jtable.org/) metro styles.
-* Materialize theme - ([background images](http://jsfiddle.net/Mottie/7m44r1bv/) or [Material icons widget](http://jsfiddle.net/Mottie/emuu5nkm/) - using [Materialize](http://materializecss.com) theme; see issues [#1242](https://github.com/Mottie/tablesorter/issues/1242) &amp; [#1352](https://github.com/Mottie/tablesorter/pull/1352).
+* Materialize theme - using header [background images](http://jsfiddle.net/Mottie/7m44r1bv/) or [material icons widget](http://jsfiddle.net/Mottie/emuu5nkm/); also include the [Materialize](http://materializecss.com) overall theme; see issues [#1242](https://github.com/Mottie/tablesorter/issues/1242) &amp; [#1352](https://github.com/Mottie/tablesorter/pull/1352).
 * High specificity [blue theme](https://jsfiddle.net/Mottie/k9uasLc7/) - applied to an outer table containing a nested table with a different theme; see [Stack Overflow](http://stackoverflow.com/q/41472634/145346).
 
 ## More demos
