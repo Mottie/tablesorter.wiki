@@ -63,6 +63,7 @@ Use these demos to try out the available options.
   * [Metric numbers](http://jsfiddle.net/Mottie/abkNM/382/) (including binary sizes, e.g. 1 Mb).
   * Title parser: ([basic](http://jsfiddle.net/Mottie/abkNM/5/) &amp; [extendable language support](http://mottie.github.io/tablesorter/docs/example-parsers-ignore-articles.html)) version - Ignore "The", "A" and "An" in book and movie titles.
   * [Generic version parser](http://jsfiddle.net/Mottie/abkNM/3156/) - see [Stackoverflow](http://stackoverflow.com/q/24329707/145346).
+  * Sort [leading zeros](https://jsfiddle.net/Mottie/ewjg8mob/3/) - see [Stackoverflow](http://stackoverflow.com/q/42774883/145346).
 
 ### Widgets
 
@@ -106,6 +107,7 @@ Use these demos to try out the available options.
   * Combine [Filter, Grouping & Ouput](https://jsfiddle.net/Mottie/4ac5kr3o/33/).
 
 * Pager
+  * Custom pager controls: [beta-testing](http://jsfiddle.net/Mottie/pj1bb2ao/) &amp; [original](http://jsfiddle.net/Mottie/4mVfu/411/) from [Stackoverflow](http://stackoverflow.com/q/16841861/145346).
   * [Custom Pager with Progress bar](http://codepen.io/TheSin/pen/vGnAa) by [TheSin-](https://github.com/TheSin-).
   * Pager widget + [simplePagination.js](https://github.com/flaviusmatis/simplePagination.js); see [demo](http://jsfiddle.net/Mottie/yfwwzvL8/1/) & [Stackoverflow](http://stackoverflow.com/q/28950624/145346).
 
@@ -124,35 +126,36 @@ Use these demos to try out the available options.
 ### Sorting
 * Block sort (set sorter false) on a variable number of columns by [setting header class name](http://stackoverflow.com/a/9592289/145346) or [setting the `headers` option](http://jsfiddle.net/Mottie/abkNM/13/); see [issue #205](https://github.com/Mottie/tablesorter/issues/205).
 * [External links that toggle sort direction](http://jsfiddle.net/Mottie/abkNM/109/)
-* [Sort table using a dropdown list](http://jsfiddle.net/Mottie/abkNM/166/) - from [this Stackoverflow](http://stackoverflow.com/a/9440400/145346) question; but updated to allow toggling of the sort.
+* [Sort table using a dropdown list](http://jsfiddle.net/Mottie/abkNM/166/) - see [Stackoverflow](http://stackoverflow.com/a/9440400/145346); but updated to allow toggling of the sort.
 * [Disable sorting when less than a minimum number of rows are present](http://jsfiddle.net/Mottie/abkNM/179/) and [remove ALL styling](http://jsfiddle.net/Mottie/abkNM/180/); see [issue #209](https://github.com/Mottie/tablesorter/issues/209).
 * Change sorter to emulate [sugar.js' sort](http://sugarjs.com/sorting) ([demo](http://jsfiddle.net/Mottie/abkNM/189/); see [issue #212](https://github.com/Mottie/tablesorter/issues/212#issuecomment-12081478)).
 * [Sort and filter multiple tables at once](http://jsfiddle.net/Mottie/abkNM/2485/).
-* [Sort a column containing a range of numbers](http://jsfiddle.net/Mottie/abkNM/901/) -  from [this Stackoverflow](http://stackoverflow.com/questions/16852837/range-of-numbers-in-a-column-with-tablesorter) question.
-* [Move checked rows into a non-sortable tbody](http://jsbin.com/igijer/2/edit?js,output) - from [this Stackoverflow](http://stackoverflow.com/q/16365368/145346) question.
+* [Sort a column containing a range of numbers](http://jsfiddle.net/Mottie/abkNM/901/) -  see [Stackoverflow](http://stackoverflow.com/questions/16852837/range-of-numbers-in-a-column-with-tablesorter).
+* [Move checked rows into a non-sortable tbody](http://jsbin.com/igijer/2/edit?js,output) - see [Stackoverflow](http://stackoverflow.com/q/16365368/145346).
 * [Make sort arrows separate](http://jsfiddle.net/abkNM/2658/) - See [issue #601](https://github.com/Mottie/tablesorter/issues/601).
 * [Dynamic `sortAppend`](http://jsfiddle.net/Mottie/abkNM/3267/) - see [issue #3](https://github.com/Mottie/tablesorter/issues/3).
 * Sort column content:
-  * Two different ways (by name or percentage); two methods: [method 1](http://jsfiddle.net/Mottie/abkNM/3393/) and [method 2](http://jsfiddle.net/Mottie/abkNM/3394/) (by [Banana](http://stackoverflow.com/users/2801037/banana)) - see [this Stackoverflow](http://stackoverflow.com/q/24636761/145346) question.
+  * Two different ways (by name or percentage); two methods: [method 1](http://jsfiddle.net/Mottie/abkNM/3393/) and [method 2](http://jsfiddle.net/Mottie/abkNM/3394/) (by [Banana](http://stackoverflow.com/users/2801037/banana)) - see [Stackoverflow](http://stackoverflow.com/q/24636761/145346).
   * [3+ data sets](http://jsfiddle.net/abkNM/7862/) with a link to sort (text separator required) - See this [Stackoverflow](http://stackoverflow.com/q/36060289/145346) question.
   * [3+ data sets](http://jsfiddle.net/Mottie/abkNM/8415/) with a select, then click header to sort - see [issue #1263](https://github.com/Mottie/tablesorter/issues/1263).
-  * Using one set of data for ascending sort &amp; a different data for descending sort ([demo](http://jsfiddle.net/Mottie/abkNM/4971/)) - from [this Stackoverflow](http://stackoverflow.com/q/27850608/145346) question.
+  * Using one set of data for ascending sort &amp; a different data for descending sort ([demo](http://jsfiddle.net/Mottie/abkNM/4971/)) - see [Stackoverflow](http://stackoverflow.com/q/27850608/145346).
 * [Sort column on Double click](http://jsfiddle.net/Mottie/856bzzeL/903/) (dblclick).
-* Set a [custom `textSorter` by header class name](http://jsfiddle.net/Mottie/v3e771cc/) - from [this Stackoverflow](http://stackoverflow.com/q/39259954/145346) question.
+* Set a [custom `textSorter` by header class name](http://jsfiddle.net/Mottie/v3e771cc/) - see [Stackoverflow](http://stackoverflow.com/q/39259954/145346).
 
 ### Misc
 * [A basic demo](http://jsfiddle.net/Mottie/vCTHw/729/) that totals up columns and rows - it utilizes multiple tbodies in the table
 * [Handling rowspans](http://jsfiddle.net/Mottie/abkNM/14/) in the data area of the table by replacing them with single cells
 * Dealing with [anchors inside of a table with stickyHeaders](http://jsfiddle.net/Mottie/abkNM/896/) (Updated for version 2.4).
 * Initializing & applying zebra widget [within jQuery UI tabs](http://jsfiddle.net/Mottie/abkNM/794/).
-* [Custom pager controls](http://jsfiddle.net/Mottie/4mVfu/411/) - from [this Stackoverflow question](http://stackoverflow.com/q/16841861/145346).
-* [Tablesorter in jQuery UI tabs](http://jsfiddle.net/Mottie/abkNM/786/) - from [this Stackoverflow question](http://stackoverflow.com/q/16677472/145346).
+* [Tablesorter in jQuery UI tabs](http://jsfiddle.net/Mottie/abkNM/786/) - see [Stackoverflow](http://stackoverflow.com/q/16677472/145346).
 * [Scroll to id with sticky headers](http://jsfiddle.net/abkNM/2178/)
 * [Save child row state on page refresh](http://jsfiddle.net/Mottie/abkNM/2624/) - see [issue #595](https://github.com/Mottie/tablesorter/issues/595).
 * [Make child rows manually sortable within a parent](http://jsfiddle.net/Mottie/abkNM/2987/) - see [issue #636](https://github.com/Mottie/tablesorter/issues/636#issuecomment-45022019) for limitations.
-* [Dialog with ajax loaded table](http://jsfiddle.net/uwZc2/42/) - from [this Stackoverflow question](http://stackoverflow.com/q/30320216/145346).
+* [Dialog with ajax loaded table](http://jsfiddle.net/uwZc2/42/) - see [Stackoverflow](http://stackoverflow.com/q/30320216/145346).
 * Use with [Mark.js](https://github.com/julmot/mark.js/) - [basic](http://jsfiddle.net/Mottie/bbxxomhx/72/) & [per column](http://jsfiddle.net/Mottie/bbxxomhx/74/) - see [issue #1243](https://github.com/Mottie/tablesorter/issues/1243).
 * [Hide wide content; click cell to show](http://jsfiddle.net/Mottie/mstoa6cm/).
+* [Rotate Header Text](https://jsfiddle.net/Mottie/1xwa7oud/).
+* [Handling parent &amp; child row checkboxes](https://jsfiddle.net/Mottie/tfhnh5d4/) where the parent row checkbox updates based on the child row checkbox state - see [Stackoverflow](http://stackoverflow.com/q/42842217/145346).
 
 ### Plugins (3rd party)
 * No longer supported: <del>[quicksearch](https://github.com/riklomas/quicksearch) plugin - [with pager](http://jsfiddle.net/Mottie/ZFZNF/16/) &amp; [without pager](http://jsfiddle.net/Mottie/ZFZNF/15/)</del>.
