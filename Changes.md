@@ -4,6 +4,16 @@
 
 ## <a name="m2.28">Version 2.28</a>
 
+#### <a name="v2.28.7">Version 2.28.7</a> (4/4/2017)
+
+* Editable:
+  * Remove "blur" event listeners. See [issue #1360](https://github.com/Mottie/tablesorter/issues/1360).
+* Filter:
+  * Add "filterAndSortReset" method. See [issue #1361](https://github.com/Mottie/tablesorter/issues/1361).
+  * Prevent JS error added from last update. Fixes [issue #1377](https://github.com/Mottie/tablesorter/issues/1377).
+* Meta:
+  * Fix composer.json license.
+
 #### <a name="v2.28.6">Version 2.28.6</a> (4/2/2017)
 
 * Core:
