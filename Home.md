@@ -10,6 +10,7 @@ Use these demos to try out the available options.
 * [tablesorter Bootstrap with pager](https://jsfiddle.net/Mottie/z8Lacguz/) - test out Bootstrap with the pager plugin.
 * tablesorter + pager ([addon](https://jsfiddle.net/Mottie/wty134u7/)/[widget](https://jsfiddle.net/Mottie/Lr6p93xu/)) - test tablesorter with the pager addon or widget.
 * tablesorter + pager ajax ([addon](http://jsfiddle.net/Mottie/9nfu2ja5/)/[widget](http://jsfiddle.net/Mottie/ns6xhf5m/)) - this demo uses filltext.com, so there is no sorting or filtering.
+* [tablesorter with child rows](http://jsfiddle.net/Mottie/sdsobvp9/)
 
 ### Basic Widget Demos
 * [alignChar](https://jsfiddle.net/Mottie/1243bLxd/) (vertically align text by a specified character).
@@ -117,6 +118,7 @@ Use these demos to try out the available options.
 
 * Sticky Headers
   * [CssStickyHeaders widget inside of a Magnific popup window](http://jsfiddle.net/abkNM/4615/); See [Stackoverflow](http://stackoverflow.com/q/26889280/145346).
+  * [CssStickyHeaders with Bootstrap navbar](https://jsfiddle.net/Mottie/w8byx84o/); see [issue #1371](https://github.com/Mottie/tablesorter/issues/1371).
 
 * Other
   * Automatic Row numbering ([with pager](http://jsfiddle.net/Mottie/4mVfu/1162/) &amp; [without pager](http://jsfiddle.net/Mottie/abkNM/9/)); see [Stackoverflow](http://stackoverflow.com/questions/18763027/jquery-tablesorter-index-column-insert).
