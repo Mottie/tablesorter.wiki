@@ -4,6 +4,17 @@
 
 ## <a name="m2.28">Version 2.28</a>
 
+#### <a name="v2.28.9">Version 2.28.9</a> (5/3/2017)
+
+* Core:
+  * Fix widget option changes across multiple tables; seen in the second table of the math page demo with the `math_ignore` option.
+* Docs:
+  * Add page header section to Math docs. See #1392.
+  * Fix misspelling.
+  * update jQuery.
+* Math:
+  * Include noop `math_complete` in defaults; prevents option not recognized warning
+
 #### <a name="v2.28.8">Version 2.28.8</a> (4/18/2017)
 
 * Docs:
