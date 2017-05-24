@@ -4,6 +4,27 @@
 
 ## <a name="m2.28">Version 2.28</a>
 
+#### <a name="v2.28.11">Version 2.28.11</a> (5/24/2017)
+
+* Docs:
+  * Reword `sortReset` method description. See [issue #1404](https://github.com/Mottie/tablesorter/issues/1404).
+* Columns:
+  * Initialize after pager widget.
+* CssStickyHeaders:
+  * Fix captioned tables in Safari. See [issue #1405](https://github.com/Mottie/tablesorter/issues/1405); thanks [@TheSin-](https://github.com/TheSin-)!
+  * Fix in Edge browser.
+* Filter:
+  * Attempt to fix [issue #1152](https://github.com/Mottie/tablesorter/issues/1152) (`liveSearch`).
+  * Second attempt at [issue #1152](https://github.com/Mottie/tablesorter/issues/1152).
+  * Trigger `liveSearch` on blur & cleanup.
+* Pager (widget only):
+  * Allow ajax processing on init.
+  * Ensure ajax is called after filter widget initializes.
+* Parsers:
+  * Update links to sugarjs/datejs demos.
+* Meta:
+  * Update dependencies.
+
 #### <a name="v2.28.10">Version 2.28.10</a> (5/16/2017)
 
 * Core:
