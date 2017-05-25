@@ -65,6 +65,7 @@ Use these demos to try out the available options.
   * Title parser: ([basic](http://jsfiddle.net/Mottie/abkNM/5/) &amp; [extendable language support](http://mottie.github.io/tablesorter/docs/example-parsers-ignore-articles.html)) version - Ignore "The", "A" and "An" in book and movie titles.
   * [Generic version parser](http://jsfiddle.net/Mottie/abkNM/3156/) - see [Stackoverflow](http://stackoverflow.com/q/24329707/145346).
   * Sort [leading zeros](https://jsfiddle.net/Mottie/ewjg8mob/3/) - see [Stackoverflow](http://stackoverflow.com/q/42774883/145346).
+  * [Sort grades](https://jsfiddle.net/w8qy26w0/) - see [issue #1407](https://github.com/Mottie/tablesorter/issues/1407).
 
 ### Widgets
 
