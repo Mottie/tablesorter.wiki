@@ -4,6 +4,18 @@
 
 ## <a name="m2.28">Version 2.28</a>
 
+#### <a name="v2.28.13">Version 2.28.13</a> (6/2/2017)
+
+* Core:
+  * Add cssIconDisabled option. See [issue #1409](https://github.com/Mottie/tablesorter/issues/1409).
+  * Coerce sort natural elements into strings. See [issue #1415](https://github.com/Mottie/tablesorter/issues/1415).
+* StickyHeaders:
+  * Fix dynamic updating of offset. Fixes [issue #1412](https://github.com/Mottie/tablesorter/issues/1412).
+  * Init with visible headers on partial scroll
+* Meta:
+  * Set jQuery dependency back to >=1.2.6. Fixes [issue #1411](https://github.com/Mottie/tablesorter/issues/1411).
+  * Add `package-lock.json` file.
+
 #### <a name="v2.28.12">Version 2.28.12</a> (5/26/2017)
 
 * ColumnSelector:
