@@ -4,6 +4,18 @@
 
 ## <a name="m2.28">Version 2.28</a>
 
+#### <a name="v2.28.14">Version 2.28.14</a> (6/8/2017)
+
+* Core:
+  * Show console error for mismatched column count. See [issue #1415](https://github.com/Mottie/tablesorter/issues/1415).
+* Pager:
+  * (addon) Ensure ajax is called after filter widget init. Fixes [issue #1389](https://github.com/Mottie/tablesorter/issues/1389).
+  * (addon) Fix height issues for certain browsers (border-spacing). See [pull #1418](https://github.com/Mottie/tablesorter/pull/1418); thanks [@DoctorWhite](https://github.com/DoctorWhite)
+  * (widget) Apply height adjustment code to pager widget.
+  * Use selectorRemove to remove error rows. Removes error rows with dynamically changed class names.
+* Meta:
+  * Added [AUTHORS](https://github.com/Mottie/tablesorter/blob/master/AUTHORS) file.
+
 #### <a name="v2.28.13">Version 2.28.13</a> (6/2/2017)
 
 * Core:
