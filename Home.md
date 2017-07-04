@@ -27,7 +27,7 @@ Use these demos to try out the available options.
 * [output](https://jsfiddle.net/Mottie/yL1qon7e/).
 * [pager](https://jsfiddle.net/Mottie/Lr6p93xu/).
 * [print](https://jsfiddle.net/Mottie/bdddtbts/).
-* [reflow](https://jsfiddle.net/Mottie/h60apuz5/).
+* [reflow](https://jsfiddle.net/Mottie/h60apuz5/) ([reflow + columnSelector](https://jsfiddle.net/k8qjkL9p/)).
 * [resizable](https://jsfiddle.net/Mottie/3yuz57w6/).
 * [scroller](https://jsfiddle.net/Mottie/ft3qyjns/).
 * [sortTbodies](https://jsfiddle.net/Mottie/254udgka/).

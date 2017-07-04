@@ -4,6 +4,28 @@
 
 ## <a name="m2.28">Version 2.28</a>
 
+#### <a name="v2.28.15">Version 2.28.15</a> (7/4/2017)
+
+* Core:
+  * Use calculated index instead of DOM index. See [pull #1424](https://github.com/Mottie/tablesorter/pull/1424); thanks [@ced-b](https://github.com/ced-b)!
+  * Fix check count cell indexing.
+* ColumnSelector:
+  * Remove colspan adjustments when widget removed.
+  * Include tbody colspan updates on removal.
+* Filter:
+  * Add namespacing to filter-formatter listeners. Needed to prevent JS error when a "resetToLoadState" is triggered and the "filterFomatterUpdate" bindings are still firing.
+  * Fix namespacing of events.
+* Sort2Hash:
+  * Prevent filter update if unchanged & compare (with) hash filter.
+  * Fix p's (reference to pager object).
+* Docs
+  * CSS fixed to comply with editable_wrapContent : `<div>`. See [pull #1420](https://github.com/Mottie/tablesorter/pull/1420); thanks [@LaurentBarbareau](https://github.com/LaurentBarbareau)!
+  * Remove note on contenteditable wrapping. See [pull #1420](https://github.com/Mottie/tablesorter/pull/1420).
+  * Update pager widget options in demo code.
+  * Use src files in filter formatter demo for testing.
+* Meta:
+  * Include `js` & `css` folders with bower installs.
+
 #### <a name="v2.28.14">Version 2.28.14</a> (6/8/2017)
 
 * Core:
