@@ -154,7 +154,7 @@ Use these demos to try out the available options.
 * [Scroll to id with sticky headers](http://jsfiddle.net/abkNM/2178/)
 * [Save child row state on page refresh](http://jsfiddle.net/Mottie/abkNM/2624/) - see [issue #595](https://github.com/Mottie/tablesorter/issues/595).
 * [Make child rows manually sortable within a parent](http://jsfiddle.net/Mottie/abkNM/2987/) - see [issue #636](https://github.com/Mottie/tablesorter/issues/636#issuecomment-45022019) for limitations.
-* [Dialog with ajax loaded table](http://jsfiddle.net/uwZc2/42/) - see [Stackoverflow](http://stackoverflow.com/q/30320216/145346).
+* [Dialog with ajax loaded table](http://jsfiddle.net/Mottie/fg85fzqj/) - see [Stackoverflow](http://stackoverflow.com/q/30320216/145346).
 * Use with [Mark.js](https://github.com/julmot/mark.js/) - [basic](http://jsfiddle.net/Mottie/bbxxomhx/72/) & [per column](http://jsfiddle.net/Mottie/bbxxomhx/74/) - see [issue #1243](https://github.com/Mottie/tablesorter/issues/1243).
 * [Hide wide content; click cell to show](http://jsfiddle.net/Mottie/mstoa6cm/).
 * [Rotate Header Text](https://jsfiddle.net/Mottie/1xwa7oud/).
