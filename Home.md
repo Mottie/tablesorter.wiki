@@ -79,6 +79,7 @@ Use these demos to try out the available options.
 * Editable
   * [Editable widget + jQuery UI Autocomplete](http://codepen.io/TheSin/pen/kFrBj) - thanks @[TheSin-](https://github.com/TheSin-)!
   * Using [jQuery Tabledit](https://github.com/markcell/jQuery-Tabledit) plugin - [demo](http://jsfiddle.net/Mottie/856bzzeL/851/); see [Stackoverflow](http://stackoverflow.com/q/34965057/145346).
+  * [Use up and down arrows to navigate cells](https://jsfiddle.net/s6nj8pcu/2/) - see [issue #1463](https://github.com/Mottie/tablesorter/issues/1463).
 
 * Filter Widget
   * [External Control of filter widget select](http://jsfiddle.net/Mottie/abkNM/11/).
