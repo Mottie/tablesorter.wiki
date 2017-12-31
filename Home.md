@@ -93,7 +93,7 @@ Use these demos to try out the available options.
   * [Populate select from a LIST in the cell](http://jsfiddle.net/Mottie/abkNM/3080/) - see [Stackoverflow](http://stackoverflow.com/questions/24193481/tablesorter-select-box-with-a-custom-match-function).
   * [Populate select from a TABLE within the cell](http://jsfiddle.net/Mottie/abkNM/3081/).
   * [Show/hide rows from the filter](http://jsfiddle.net/Mottie/abkNM/3155/) - see [Stackoverflow](http://stackoverflow.com/q/24316468/145346).
-  * [Add custom filters](http://jsfiddle.net/Mottie/abkNM/3825/) - add custom filter types to search from beginning or end of the content.
+  * [Add custom filters](http://jsfiddle.net/Mottie/43yh5kuf/) - add custom filter types to search from beginning or end of the content.
   * [Add jQuery selectmenu widget](http://jsfiddle.net/Mottie/abkNM/4406/) - apply a jQuery selectmenu widget to the filter row.
   * [Filter empty cells](http://jsfiddle.net/Mottie/856bzzeL/117/) - uses `filter_selectSource` along with `filter_functions`; see [Stackoverflow](http://stackoverflow.com/q/29482927/145346).
   * [Always display a particular filter result](http://jsfiddle.net/Mottie/856bzzeL/1085/) - uses `filter_defaultFilter` and a `filter-match` header class; see [Stackoverflow](http://stackoverflow.com/q/40899404/145346).
