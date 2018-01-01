@@ -96,7 +96,9 @@ Use these demos to try out the available options.
   * [Add custom filters](http://jsfiddle.net/Mottie/43yh5kuf/) - add custom filter types to search from beginning or end of the content.
   * [Add jQuery selectmenu widget](http://jsfiddle.net/Mottie/abkNM/4406/) - apply a jQuery selectmenu widget to the filter row.
   * [Filter empty cells](http://jsfiddle.net/Mottie/856bzzeL/117/) - uses `filter_selectSource` along with `filter_functions`; see [Stackoverflow](http://stackoverflow.com/q/29482927/145346).
-  * [Always display a particular filter result](http://jsfiddle.net/Mottie/856bzzeL/1085/) - uses `filter_defaultFilter` and a `filter-match` header class; see [Stackoverflow](http://stackoverflow.com/q/40899404/145346).
+  * Always display a particular filter result; uses `filter_defaultFilter` and a `filter-match` header class:
+    * [Example 1](http://jsfiddle.net/Mottie/856bzzeL/1085/) - see [Stackoverflow](http://stackoverflow.com/q/40899404/145346).
+    * [Example 2](https://jsfiddle.net/Mottie/z3fh8woo/) - see [issue #1490](https://github.com/Mottie/tablesorter/issues/1490).
   * [Select2 v3.4.6](https://jsfiddle.net/Mottie/bbxxomhx/260/) - uses the `filter_formatter` option and the [`widget-filter-formatter-select2.js`](https://github.com/Mottie/tablesorter/blob/master/js/widgets/widget-filter-formatter-select2.js) file.
 * Date Pickers
   * [Date range select](http://jsfiddle.net/Mottie/abkNM/12/) - using `filter_functions`.
