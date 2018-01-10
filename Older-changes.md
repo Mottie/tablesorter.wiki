@@ -1,6 +1,960 @@
 **Wiki**: [[Home]] | [[FAQ]] | [[Customize]] | [[Snippets]] | [[Search]] | [[Language]] | [[Changes]] | [[Older-changes]] | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 
-**Milestones**: <a href="#m2.19">2.19</a> | <a href="#m2.18">2.18</a> | <a href="#m2.17">2.17</a> | <a href="#m2.16">2.16</a> | <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2.13">2.13</a> | <a href="#m2.12">2.12</a> | <a href="#m2.11">2.11</a> | <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.3">2.3</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0.6">2.0.6+ (fork created)</a> | <a href="#m2.0.5">2.0.5 (original)</a>
+**Milestones**: <a href="#m2.25">2.25</a> | <a href="#m2.24">2.24</a> | <a href="#m2.23">2.23</a> | <a href="#m2.22">2.22</a> | <a href="#m2.21">2.21</a> | <a href="#m2.20">2.20</a> | <a href="#m2.19">2.19</a> | <a href="#m2.18">2.18</a> | <a href="#m2.17">2.17</a> | <a href="#m2.16">2.16</a> | <a href="#m2.15">2.15</a> | <a href="#m2.14">2.14</a> | <a href="#m2.13">2.13</a> | <a href="#m2.12">2.12</a> | <a href="#m2.11">2.11</a> | <a href="#m2.10">2.10</a> | <a href="#m2.9">2.9</a> | <a href="#m2.8">2.8</a> | <a href="#m2.7">2.7</a> | <a href="#m2.6">2.6</a> | <a href="#m2.5">2.5</a> | <a href="#m2.4">2.4</a> | <a href="#m2.3">2.3</a> | <a href="#m2.2">2.2</a> | <a href="#m2.1">2.1</a> | <a href="#m2.0.6">2.0.6+ (fork created)</a> | <a href="#m2.0.5">2.0.5 (original)</a>
+
+## <a name="m2.25">Version 2.25</a>
+
+#### <a name="v2.25.9">Version 2.25.9</a> (4/29/2016)
+
+* Docs:
+  * Fix search for next/previous result positioning.
+  * Add `sortMultiSortKey` alternative settings. See [issue #1200](https://github.com/Mottie/tablesorter/issues/1200).
+* ColumnSelector:
+  * Refresh method properly saves changes. Fixes [issue #1198](https://github.com/Mottie/tablesorter/issues/1198).
+  * Fix missing class name; fallback to "filtered" when the `filter_filteredRows` widget option is undefined.
+  * Add `columnSelector_maxPriorities`. Fixes [issue #1204](https://github.com/Mottie/tablesorter/issues/1204).
+* Filter:
+  * Include milliseconds in formatter date comparison. See [issue #1191](https://github.com/Mottie/tablesorter/issues/1191).
+  * Properly initialize after using `applyWidgetId`. Fixes [issue #1197](https://github.com/Mottie/tablesorter/issues/1197).
+* Scroller:
+  * Add multi-line caption height support in fixed column. Fixes [issue #1202](https://github.com/Mottie/tablesorter/issues/1202).
+* Parser (checkbox):
+  * Header checkbox properly updates row class names.
+  * Fix indeterminate checkbox issue in IE.
+  * Fix indeterminate checkbox state checked state in IE.
+  * See [issue #1199](https://github.com/Mottie/tablesorter/issues/1199).
+
+#### <a name="v2.25.8">Version 2.25.8</a> (4/11/2016)
+
+* Core: `duplicateSpan` set to `false` now uses `textExtraction` instead of setting the data to an empty string; see [Stackoverflow](See http://stackoverflow.com/q/36449711/145346).
+* Docs:
+  * Update jQuery.
+  * Various fixes.
+* Theme: Bootstrap: default cursor for sorter-false. Fixes [issue #1189](https://github.com/Mottie/tablesorter/issues/1189).
+* Print: Process lazyload images before printing. See [issue #1169](https://github.com/Mottie/tablesorter/issues/1169).
+* Grunt:
+  * Update dependencies.
+  * Update Qunit.
+
+#### <a name="v2.25.7">Version 2.25.7</a> (4/1/2016)
+
+* Filter: Check match on both internal & external filters. See [issue #1177](https://github.com/Mottie/tablesorter/issues/1177).
+* Lazyload: Trigger window scroll after update. See [issue #1169](https://github.com/Mottie/tablesorter/issues/1169).
+* Scroller: Throttle scroll event. Fixes [issue #1186](https://github.com/Mottie/tablesorter/issues/1186).
+* StickyHeaders: Update on table resize for Firefox. Fixes [issue #1183](https://github.com/Mottie/tablesorter/issues/1183).
+* Grunt: Update dependencies.
+
+#### <a name="v2.25.6">Version 2.25.6</a> (3/18/2016)
+
+* Core:
+  * Add debug warning when widget not found.
+  * Add debug warning when widget is added more than once.
+* Docs:
+  * More notes added about including `.filter { display: none; }` in custom themes. See [issue #1172](https://github.com/Mottie/tablesorter/issues/1172).
+  * Add support badges to readme.
+* Filter:
+  * Add `filterResetSaved` method. See [issue #1173](https://github.com/Mottie/tablesorter/issues/1173).
+  * Update cache when `delayInit` set. Fixes [issue #1180](https://github.com/Mottie/tablesorter/issues/1180).
+* Lazyload:
+  * Trigger lazyload after filtering. Fixes [issue #1169](https://github.com/Mottie/tablesorter/issues/1169).
+  * Change `skip_invisible` option default to `true`.
+* Grunt:
+  * Update dependencies.
+
+#### <a name="v2.25.5">Version 2.25.5</a> (3/1/2016)
+
+* Global:
+  * Replace array push functions in main loops.
+* Docs:
+  * Update storage widget changes.
+  * Various corrections.
+* Editable:
+  * Fix lint issue.
+  * Replace pasted content with plain text. Fixes [issue #994](https://github.com/Mottie/tablesorter/issues/994).
+* Filter:
+  * Correctly use parsed data when set. Fixes [issue #502](https://github.com/Mottie/tablesorter/issues/502).
+  * Add `filter_matchType` option. Fixes [issue #1170](https://github.com/Mottie/tablesorter/issues/1170).
+* Group:
+  * Use non-cached variables when added after core init. Fixes [issue #1158](https://github.com/Mottie/tablesorter/issues/1158).
+* Math:
+  * General cleanup & optimization.
+  * Leave table in place or filter input lost. Fixes [issue #903](https://github.com/Mottie/tablesorter/issues/903).
+* Print:
+  * Stop print event propagation from nested tables. Fixes [issue #1160](https://github.com/Mottie/tablesorter/issues/1160).
+* Scroller:
+  * Move caption to cloned `thead`. Fixes [issue #1141](https://github.com/Mottie/tablesorter/issues/1141).
+  * Update to remove vertical scroll. See [pull #1165](https://github.com/Mottie/tablesorter/pull/1165); thanks [jasongabel](https://github.com/jasongabel)!
+  * Fix js error when no caption exists, oops! See [issue #1141](https://github.com/Mottie/tablesorter/issues/1141).
+  * Tweak code from [pull #1165](https://github.com/Mottie/tablesorter/pull/1165) to allow setting `scroller_height` to zero. Fixes [issue #907](https://github.com/Mottie/tablesorter/issues/907).
+* StickyHeaders:
+  * Fixed memory leak in StickyHeaders. See [pull #1162](https://github.com/Mottie/tablesorter/pull/1162); thanks [Drumsticks1](https://github.com/Drumsticks1)!
+  * Modified StickyHeader widget for better performance. See [pull #1164](https://github.com/Mottie/tablesorter/pull/1164); thanks [Drumsticks1](https://github.com/Drumsticks1)!
+* Storage:
+  * Allow setting a falsy value. Fixes [issue #1163](https://github.com/Mottie/tablesorter/issues/1163).
+* Parser:
+  * Add huge number parser. See [issue #1161](https://github.com/Mottie/tablesorter/issues/1161).
+  * Huge number correction (make JSCS happy).
+* Build:
+  * Update dependencies. Several times!
+
+#### <a name="v2.25.4">Version 2.25.4</a> (2/15/2016)
+
+* Core:
+  * Remove id from widgets option prior to remove function. See [issue #1155](https://github.com/Mottie/tablesorter/issues/1155).
+  * `applyWidgetsId` properly accepts jQuery table element.
+* ColumnSelector:
+  * Clear column container when refreshing. See [pull #1145](https://github.com/Mottie/tablesorter/pull/1145); thanks [eltharin](https://github.com/eltharin)!
+  * Prevent refresh error. See [pull #1145](https://github.com/Mottie/tablesorter/pull/1145).
+* Editable:
+  * Use `execCommand` to select all text, if supported.
+* Filter:
+  * Select defaults to exact match again. Fixes [issue #1136](https://github.com/Mottie/tablesorter/issues/1136).
+  * Fix disable of live search. See [issue #1152](https://github.com/Mottie/tablesorter/issues/1152).
+* Grouping:
+  * Reapply zebra after collapsed group opens. Fixes [issue #1156](https://github.com/Mottie/tablesorter/issues/1156).
+* Pager:
+  * Add `initialRows` option; use when `processAjaxOnInit` set to `false`. See [Stackoverflow](See http://stackoverflow.com/q/34972532/145346).
+  * Prevent js error on successive removal calls. Fixes [issue #1155](https://github.com/Mottie/tablesorter/issues/1155).
+* Docs:
+  * Add `ignoreRow` class to pager row.
+  * Show actual theme names; to use in the `themes` option.
+* Build: Update dependencies.
+* Testing: re-align code.
+
+#### <a name="v2.25.3">Version 2.25.3</a> (1/21/2016)
+
+* Filter:
+  * Check that filter is not undefined before encoding/decoding it & treat null and undefined filters the same. See [pull #1130](https://github.com/Mottie/tablesorter/pull/1130); thanks [tim-schilling](https://github.com/tim-schilling)!
+  * Search delay now works properly. Fixes [issue #1134](https://github.com/Mottie/tablesorter/issues/1134).
+* Docs:
+  * Add clarification about hiding columns. See [issue #1133](https://github.com/Mottie/tablesorter/issues/1133).
+* Build:
+  * Update dependencies.
+
+#### <a name="v2.25.2">Version 2.25.2</a> (1/15/2016)
+
+* Docs:
+  * Update main demo & test to use jQuery 3.0.0-beta.
+* Core:
+  * Revert extra header class name updating. See [issue #1116](https://github.com/Mottie/tablesorter/issues/1116).
+* Filter:
+  * Add `filter_resetOnEsc` option. See [issue #1126](https://github.com/Mottie/tablesorter/issues/1126).
+* Output:
+  * `output_saveRows` now accpets a [filter callback function](http://api.jquery.com/filter/#filter-function).
+* Parsers:
+  * checkbox value should no longer change. Fixes [issue #1125](https://github.com/Mottie/tablesorter/issues/1125).
+
+#### <a name="v2.25.1">Version 2.25.1</a> (1/10/2016)
+
+* Docs:
+  * Update to jQuery v1.12.0.
+  * Fix HTML hint issues.
+* Core:
+  * Fix time parser detection. See [issue #1107](https://github.com/Mottie/tablesorter/issues/1107).
+  * Add multiple widgets from table class. Fixes [issue #1109](https://github.com/Mottie/tablesorter/issues/1109).
+  * Fix extra header class name updating. See [issue #1116](https://github.com/Mottie/tablesorter/issues/1116).
+  * Fix typo in comments.
+* ColumnSelector:
+  * Prevent remove widget js error. Fixes [issue #1106](https://github.com/Mottie/tablesorter/issues/1106).
+  * Add `tbody` colspan support. See [issue #1120](https://github.com/Mottie/tablesorter/issues/1120).
+  * Add child row colspan support. See [issue #1120](https://github.com/Mottie/tablesorter/issues/1120).
+* Filter:
+  * Use replacement character instead of null (for IE).
+  * Fix "or" test regex. Fixes [issue #1117](https://github.com/Mottie/tablesorter/issues/1117).
+  * Restore `return false` to fix unit tests.
+  * Functions now get exact data, ignoring parsed flag. Fixes [issue #1107](https://github.com/Mottie/tablesorter/issues/1107).
+  * Parsed flag now all set `true` if `filter_useParsedData` is `true` &amp; stop using `config.$headers`.
+* Output:
+  * `output_callback` can now return modified data. See [issue #1121](https://github.com/Mottie/tablesorter/issues/1121).
+* Grunt:
+  * Add HTML hint.
+
+#### <a name="v2.25.0">Version 2.25.0</a> (12/13/2015)
+
+* Global
+  * Use `triggerHandler` instead of `trigger` to prevent event bubble to any outer table. See [issue #1090](https://github.com/Mottie/tablesorter/issues/1090).
+* Core
+  * Add `duplicateSpan` option (default is `true`) with unit tests ([demo](http://mottie.github.io/tablesorter/docs/example-colspan.html)).
+  * Add triggered "removeWidget" method & update docs.
+  * `applyWidgetId` now properly initializes a widget, if needed.
+  * `applyWidgetId` now adds widget name to `widgets` option.
+  * Show parsed data in debug log. See [issue #1084](https://github.com/Mottie/tablesorter/issues/1084).
+  * Prevent js error - calling "applyWidgetId" on non-existant widget.
+  * Prevent js error - trying to apply a non-existent widget.
+  * Fix "updateCell" issue. If "updateCell" is triggered on a `thead` cell, or bubbles to an outer table, tablesorter no longer gets stuck in an "isUpdating" loop.
+  * Ensure table has initialized before allowing use of "updateCell". See [issue #1099](https://github.com/Mottie/tablesorter/issues/1099).
+  * Fix cache debug log for multiple tbodies.
+  * After init, `computeColumnIndex` now only adds "data-column" attribute to mismatched indexes - lessens DOM interaction on tbody (e.g. math widget).
+  * Add "sortBeforeEnd" event for internal widget binding.
+  * Renamed `$.tablesorter.formatSortingOrder` to `$.tablesorter.getOrder`.
+  * Include `table` in console.error if an issue is encountered during initialization.
+  * Clean up warning when no parser is found for given data.
+  * Fix `config.sortVars` js error for non-existent header cells (makes second column of [this demo](http://mottie.github.io/tablesorter/docs/example-colspan.html) sortable using "sorton").
+* Docs
+  * Add reference to datejs parser. See [issue #1084](https://github.com/Mottie/tablesorter/issues/1084).
+  * Add note that reflow widget only works with HTML5.
+  * Add note in filter localization about escaping special characters in regular expressions. See [issue #1101](https://github.com/Mottie/tablesorter/issues/1101).
+  * Update &amp; add all options in math widget demo.
+  * Fix search tooltip not hiding on side menu close.
+  * Update to Bootstrap v3.3.6.
+* Editable
+  * Ensure table has initialized before allowing use of "updateCell". See [issue #1099](https://github.com/Mottie/tablesorter/issues/1099).
+* Filter
+  * Prevent js error when `columnFilters` are `false`. Fixes [issue #1091](https://github.com/Mottie/tablesorter/issues/1091).
+  * Restore column specific default filters. Fixes [issue #1088](https://github.com/Mottie/tablesorter/issues/1088).
+  * Prevent `insideRange` filter type (`widget-filter-type-insideRange.js`) searches on "all" columns.
+  * Prevent edge case js error.
+  * Add "filterBeforeEnd" event for internal widget binding.
+  * Filters that span multiple columns now have the correct "data-column" value set.
+  * Consolidated code that parsed "data-column" ranges into a `findRange` function (e.g. external filters with `data-column="1-3,4-6,8"`).
+* Math
+  * Add `"data-math-filter"` cell override of `math_rowFilter` option. See [issue #1083](https://github.com/Mottie/tablesorter/issues/1083).
+  * Limit tbody cell processing &amp; use `cellIndex` whenever possible. See [issue #1048](https://github.com/Mottie/tablesorter/issues/1048).
+  * Use core `textExtraction` on cells. See [issue #1098](https://github.com/Mottie/tablesorter/issues/1098).
+  * Initial calculation performed once - changed binding to either "filterEnd" or "pagerComplete", not both.
+  * Added change flag so a cache update is only performed when cell content inside of a sortable tbody was modified.
+  * Fix "data-math-filter" on "all" cell calculation with fixes to getRow & getColumn functions so that filters get priority over the "filtered" row check. See [issue #1083](https://github.com/Mottie/tablesorter/issues/1083).
+  * Another "data-math-filter" fix and change flag fix. See [issue #1083](https://github.com/Mottie/tablesorter/issues/1083); thanks to [@lindonb](https://github.com/lindonb) for all the feedback!
+  * `math_none` can now be set to an empty string.
+* Print
+  * Popup made resizable & scrollable. See [issue #1081](https://github.com/Mottie/tablesorter/issues/1081).
+* Parsers
+  * Checkbox row class &amp; header now work with `sorter-false` set. See [issue #1090](https://github.com/Mottie/tablesorter/issues/1090).
+  * Return `true` for header checkbox to work in IE8. See [issue #1090](https://github.com/Mottie/tablesorter/issues/1090).
+* Misc
+  * gitignore file - ignore "idea" demos used for testing.
+
+## <a name="m2.24">Version 2.24</a>
+
+#### <a name="v2.24.6">Version 2.24.6</a> (11/22/2015)
+
+* Core
+  * Prevent "tablesorter-ready" event from firing multiple times in a row.
+  * While detecting parsers, use `cssIgnoreRow` &amp; stop after 50 rows.
+* Docs
+  * Update utility options section.
+* Math
+  * Add `math_rowFilter` option. See [issue #1083](https://github.com/Mottie/tablesorter/issues/1083).
+  * Spelling corrections to `math_rowFilter` option.
+  * Ensure internal updating flag gets cleared. Fixes [issue #1083](https://github.com/Mottie/tablesorter/issues/1083).
+* Pager
+  * Initial page no longer ignored (no filter widget). Fixes [issue #1085](https://github.com/Mottie/tablesorter/issues/1085).
+  * Fix other page set issues (no filter widget). Fixes [issue #1085](https://github.com/Mottie/tablesorter/issues/1085).
+  * Fix page set issues (with filter widget). Fixes [issue #1085](https://github.com/Mottie/tablesorter/issues/1085).
+  * Clean up pager widget code.
+* Print
+  * Add `print_now` option. See [issue #1081](https://github.com/Mottie/tablesorter/issues/1081).
+  * Fix print &amp; close button actions.
+* SortTbodies
+  * Use config parameter for numeric sorting. See [issue #1082](https://github.com/Mottie/tablesorter/issues/1082).
+* Parsers:
+  * Update `parser-input-select.js`. See [issue #971](https://github.com/Mottie/tablesorter/issues/971).
+  * `parser-date-month.js` no longer removes other language data.
+  * Add alternate date range parser &amp; update filter insideRange filter type.
+  * Don't use `$.extend` for simple additions.
+* Misc
+  * Update grunt dependencies.
+
+#### <a name="v2.24.5">Version 2.24.5</a> (11/10/2015)
+
+* Pager: Fix javascript error in pager addon when using ajax.
+
+#### <a name="v2.24.4">Version 2.24.4</a> (11/10/2015)
+
+* Core
+  * `sortRestart` works again with multi-row headers. Fixes [issue #1074](https://github.com/Mottie/tablesorter/issues/1074).
+  * Add `sortDisabled` language setting; used in aria-labels.
+* Docs
+  * Update `group_formatter` docs. See [issue #1077](https://github.com/Mottie/tablesorter/issues/1077).
+  * Add clarification & missing possible values. See [issue #1070](https://github.com/Mottie/tablesorter/issues/1070).
+  * Fixed mixed content issue, broken links (beta-testing demos) & other stuff.
+  * Add [filter + jQuery UI Selectmenu demo](http://mottie.github.io/tablesorter/docs/example-widget-filter-selectmenu.html). See [issue #1060](https://github.com/Mottie/tablesorter/issues/1060)
+  * Misc updates.
+* Filter
+  * Convert filters to strings using conventional methods.
+  * Prevent "OR" filter type from splitting up regex string. See [issue #1070]https://github.com/Mottie/tablesorter/issues/1070).
+  * `filter_selectSource` option now accepts an array of objects ([demo](http://mottie.github.io/tablesorter/docs/example-widget-filter-selectmenu.html)).
+* Group
+  * Include group & row data parameters in `group_formatter`. Fixes [issue #1077](https://github.com/Mottie/tablesorter/issues/1077).
+* HeaderTitles
+  * Update aria-label usage.
+* Math
+  * Avoid nested table math cells. See [Stackoverflow](http://stackoverflow.com/q/33631298/145346).
+* Pager
+  * Clear `tbody` prior to calling `ajaxProcessing`. This again allows the developer to add the HTML to the table instead of needing to return it.
+* Sort2Hash
+  * Make widget functions accessible.
+  * Add 2 utility functions to simplify hash processing.
+* Toggle
+  * Add new widget to enable/disable sort & filter. See [issue #1075](https://github.com/Mottie/tablesorter/issues/1075).
+* Parser
+  * Add "file-extension" parser.
+* Misc
+  * Grunt: Fix uglify comment removal & update dist folder.
+
+#### <a name="v2.24.3">Version 2.24.3</a> (11/4/2015)
+
+* Core
+  * jQuery filter element parameter not defined in v1.2.6.
+  * Fix `sortRestart` preventing sort. Fixes [issue #1072](https://github.com/Mottie/tablesorter/issues/1072).
+* Filter
+  * Convert filter array to include all strings. Fixes [issue #1070](https://github.com/Mottie/tablesorter/issues/1070).
+  * `setFilter` "apply" parameter now defaults to `true`. See [issue #1071](https://github.com/Mottie/tablesorter/issues/1071).
+* Resizable
+  * Fix widget bindings after tablesorter "updateAll" event. See [pull #1073](https://github.com/Mottie/tablesorter/pull/1073); thanks [scr34m](https://github.com/scr34m)!
+* Misc
+  * One more attempt at setting `ignore` in bower.json. See [pull #1063](https://github.com/Mottie/tablesorter/pull/1063).
+
+#### <a name="v2.24.2">Version 2.24.2</a> (11/2/2015)
+
+* Misc
+  * Restory empty bower.json ignore setting... bower is installing an empty dist folder.
+
+#### <a name="v2.24.1">Version 2.24.1</a> (11/2/2015)
+
+* Core
+  * Cache "shortDate" parser & time parser now extracts the time.
+* Group
+  * Add optimizations from [pull #830](https://github.com/Mottie/tablesorter/pull/830); thanks to [VorontsovIE](https://github.com/VorontsovIE)!
+  * Update [demo](http://mottie.github.io/tablesorter/docs/example-widget-grouping.html) to use new "weekday-index" parser when "group-date-week" is set, and updated "time" parser when "group-date-time" is set.
+* Print
+  * Rows option now accepts custom css selectors.
+* Sort2Hash
+  * Remove history push state as it ignored other tables on the page.
+* Parsers
+  * Globalization parser now caches the `Globalize` object in a same named option.
+  * Convert month & weekday parsers to utilize globalization data.
+  * Add "weekday-index" parser - this parser ignores the actual date but saves the weekday from a date object
+* Misc
+  * Revert bower.json changes in [pull #1063](https://github.com/Mottie/tablesorter/pull/1063); Fixes [issue #1068](https://github.com/Mottie/tablesorter/issues/1068).
+
+#### <a name="v2.24.0">Version 2.24.0</a> (10/31/2015)
+
+* Docs
+  * Fix mixed content using GitHub buttons on main page. See [pull #1029](https://github.com/Mottie/tablesorter/pull/1029); thanks [OmgImAlexis](https://github.com/OmgImAlexis)!
+  * Clarify use of pager `ajaxUrl` option.
+  * Add theme class to tables to prevent FOUC.
+  * Fix left menu push. The body no longer squeezes the content.
+  * Update stickyHeaders after menu close.
+  * Include horizontal scroll while jumping to search result.
+  * Add some examples (`filter_cssFilter`).
+* Global
+  * Call internal functions directly; stop using triggered events.
+* Core
+  * Use plain javascript to set index attribute & remove unused variable. See [issue #1048](https://github.com/Mottie/tablesorter/issues/1048).
+  * Add "entire column `colspan`" support. See issues [#485](https://github.com/Mottie/tablesorter/issues/485), [#746](https://github.com/Mottie/tablesorter/issues/746) & [#1047](https://github.com/Mottie/tablesorter/issues/1047).
+  * Fix parser detect & sortVars on columns that don't exist due to colspan. See issues [#485](https://github.com/Mottie/tablesorter/issues/485), [#746](https://github.com/Mottie/tablesorter/issues/746) & [#1047](https://github.com/Mottie/tablesorter/issues/1047).
+  * Reformat structure & expand variable names.
+  * Add `rowFilter` parameter to `getColumnText` function.
+  * Fix multisort indicators. Fixes [issue #1005](https://github.com/Mottie/tablesorter/issues/1005), again.
+  * `sortAppend` now accepts an object of column references; see [Stackoverflow](http://stackoverflow.com/q/33177910/145346).
+  * Internalize sort counter & fix spanned sorts.
+  * Add `"tablesorter-ready"` event.
+  * Add widget from class before adding widget options.
+  * Maintaining support for IE7-8 until 1/12/16.
+* Chart
+  * Fix `chart_layout` column indexing.
+* ColumnSelector
+  * Add `mediaqueryHidden` option. Resolves [issue #964](https://github.com/Mottie/tablesorter/issues/964).
+  * Extra rows & colspans now supported in `thead` & `tfoot`. Fixes [issue #501](https://github.com/Mottie/tablesorter/issues/501).
+  * Fix jscs reported issues.
+* Filter
+  * Encode/decode filters in case they end up in cookies. See [issue #1026](https://github.com/Mottie/tablesorter/issues/1026).
+  * Add "entire column `colspan`" support. See issues [#485](https://github.com/Mottie/tablesorter/issues/485), [#746](https://github.com/Mottie/tablesorter/issues/746) & [#1047](https://github.com/Mottie/tablesorter/issues/1047).
+  * `hideFilters` applies to stickyHeaders again. Fixes [issue #1050](https://github.com/Mottie/tablesorter/issues/1050).
+  * Prevent error in `formatterUpdated`. Fixes [issue #1056](https://github.com/Mottie/tablesorter/issues/1056).
+* Grouping
+  * Prevent error if `group_forceColumn` is improperly defined. See [issue #1030](https://github.com/Mottie/tablesorter/issues/1030).
+  * Improve compatibility with [jQuery Globalize](https://github.com/jquery/globalize); Find [more details here](http://mottie.github.io/tablesorter/docs/example-widget-grouping.html#globalization).
+  * Update header in pager with `removeRows:true`. Fixes [issue #1035](https://github.com/Mottie/tablesorter/issues/1035).
+* HeaderTitles
+  * Switch to use internalized sort counter.
+* Lazyload
+  * Add new widget. [Demo](http://mottie.github.io/tablesorter/docs/example-widget-lazyload.html)
+* Math
+  * Created new calculation type "below". It works just like "above" except in other direction starting from top to bottom. See [pull #1027](https://github.com/Mottie/tablesorter/pull/1027); thanks [LvLynx](https://github.com/LvLynx)!
+  * Tweak changes & more tweaks for better compression.
+  * Detach table prior to indexing all cells. See [issue #1048](https://github.com/Mottie/tablesorter/issues/1048).
+  * Add `math_none` option.
+  * Include `config` parameter in math equations - needed for `math_none` option.
+* Output
+  * Correct `formatContent` function comment (missing widgetOptions variable)
+  * Do not include nested table headers with parent. Fixes [issue #1040](https://github.com/Mottie/tablesorter/issues/1040).
+* Pager
+  * Clear tbody if no data returned by ajax. See [issue #1032](https://github.com/Mottie/tablesorter/issues/1032).
+  * Add "all" setting for page size methods; includes select option & all methods. See [issue #1055](https://github.com/Mottie/tablesorter/issues/1055).
+  * Fix pager widget demo destroy method.
+  * destroyPager again reveals all rows. Fixes [issue #1055](https://github.com/Mottie/tablesorter/issues/1055).
+  * Parse page numbers to prevent user seeing `NaN`.
+  * Parse page size updates.
+* Print
+  * Internal variable tweaks.
+  * Include css to hide filter rows. Fixes [issue #1046](https://github.com/Mottie/tablesorter/issues/1046).
+  * Add print delay; allows browsers to render print preview.
+* Scroller
+  * Fix `scroller_barWidth` issue in iOS. See [pull #1062](https://github.com/Mottie/tablesorter/pull/1062); thanks [fire-wally](https://github.com/fire-wally)!
+* Sort2Hash
+  * Update to include pager (page & size) and filter parameters.
+* SortTbodies
+  * Moved config string defaults to `$.tablesorter.strings` to match core reformatting.
+* StickyHeaders
+  * `hideFilters` applies to stickyHeaders again. Fixes [issue #1050](https://github.com/Mottie/tablesorter/issues/1050).
+* View
+  * Add new widget. [Demo](http://mottie.github.io/tablesorter/docs/example-widget-view.html).
+  * Fix jscs reported issues.
+* Parsers
+  * Globalize parser now allows a different language per column.
+  * Fix jscs reported issues.
+* Misc
+  * Bower: use correct theme name. Fixes [issue #1028](https://github.com/Mottie/tablesorter/issues/1028).
+  * Readme: Add link to [UserFrosting](https://github.com/alexweissman/UserFrosting) by [alexweissman](https://github.com/alexweissman)
+  * Updated build dependencies x2.
+  * Added development files & directories to bower ignore. See [pull #1063](https://github.com/Mottie/tablesorter/pull/1063); thanks [jdufresne](https://github.com/jdufresne)!
+
+## <a name="m2.23">Version 2.23</a>
+
+#### <a name="v2.23.5">Version 2.23.5</a> (10/4/2015)
+
+* Core:
+  * Remove `tabindex` when sort is disabled. See [Stackoverflow](http://stackoverflow.com/a/16827628/145346).
+* Docs:
+  * Add instructions on how to use the new filter option ([`filter_childWithSibs`](http://mottie.github.io/tablesorter/docs/example-widget-filter-childrows.html)).
+  * Include filter reset in above demo.
+  * Fixed spelling mistake x2. See pull [#1024](https://github.com/Mottie/tablesorter/pull/1024) & [#1025](https://github.com/Mottie/tablesorter/pull/1025); thanks [OmgImAlexis](https://github.com/OmgImAlexis)!
+  * Add note data-attribute values added to both parsed & raw data. Closes [issue #983](https://github.com/Mottie/tablesorter/issues/983).
+  * Move all javascript to page bottom.
+* Filter:
+  * Keep parent match when no child rows match. See [issue #1020](https://github.com/Mottie/tablesorter/issues/1020).
+  * Ignore `filter_childWithSibs` when `filter_childByColumn` is `false`. See [issue #1020](https://github.com/Mottie/tablesorter/issues/1020).
+  * Select includes child rows when `filter_childByColumn` is set.
+* Pager
+  * Prevent hiding child rows when disabling or destroying the pager. See [issue #1020](https://github.com/Mottie/tablesorter/issues/1020).
+
+#### <a name="v2.23.4">Version 2.23.4</a> (9/23/2015)
+
+* Core:
+  * Ensure widgets don't get cached options. Fixes [issue #946](https://github.com/Mottie/tablesorter/issues/946).
+  * Update natural sort regular expression for chunking data.
+  * Use `window.console` check to prevent IE9 error. Fixes [issue #1019](https://github.com/Mottie/tablesorter/issues/1019).
+* Filter:
+  * Modified internal variable.
+  * Add internal processOptions function & code cleanup.
+  * Fix external filters not allowing columns > 9. See [pull #1021](https://github.com/Mottie/tablesorter/pull/1021); thanks [a-mair](https://github.com/a-mair)!
+  * Add `filter_childWithSIbs` option. Fixes [issue #1020](https://github.com/Mottie/tablesorter/issues/1020).
+* Build
+  * Update dependencies.
+
+#### <a name="v2.23.3">Version 2.23.3</a> (9/1/2015)
+
+* Docs:
+  * Correction to `dateFormat` demo.
+* Core:
+  * Corrected sorting of col/rowspan in `thead`. Fixes [issue #1005](https://github.com/Mottie/tablesorter/issues/1005).
+  * Correct header sort indicators in row/colspans. Fixes [issue #1005](https://github.com/Mottie/tablesorter/issues/1005).
+* Filter:
+  * Use namespacing when binding reset. Fixes [issue #1001](https://github.com/Mottie/tablesorter/issues/1001).
+  * Restore triggered change namespace & prevent search before init. Fixes [issue #1002](https://github.com/Mottie/tablesorter/issues/1002).
+* Group:
+  * Remove unused variable.
+  * Add `group_forceColumn` & `group_enforceSort` options. Fixes [issue #1000](https://github.com/Mottie/tablesorter/issues/1000).
+
+#### <a name="v2.23.2">Version 2.23.2</a> (8/23/2015)
+
+* Readme
+  * Corrections for last update
+* Docs
+  * Add parsed values function no longer wraps empty content.
+* Core
+  * Cache regular expressions.
+* ColumnSelector
+  * Add `columnSelector_updated` option (triggered event name).
+* Filter
+  * Allow dynamically changing the "any match" filter. Fixes [issue #998](https://github.com/Mottie/tablesorter/issues/998).
+  * Cache regular expressions.
+  * Add reference to widget code to make the file more compressible.
+
+#### <a name="v2.23.1">Version 2.23.1</a> (8/19/2015)
+
+* Core
+  * Prevent js error when `$.tablesorter.showError` is called without a string. Fixes [issue #997](https://github.com/Mottie/tablesorter/issues/997).
+  * Updated `$.tablesorter.showError` function by including a `settings` parameter; a parameter passed by jQuery's `.ajaxError()` method, but was previously omitted.
+
+    ```js
+    $.tablesorter.showError( table, xhr, settings, exception );
+    ```
+
+    I didn't bump the minor version as this is somewhat on the edge of calling this a breaking change.
+
+* Pager
+  * Include `settings` parameter from ajaxError method, between the `xhr` and `exception` parameters to match the order of parameters returned by jQuery [`.ajaxError()` method](http://api.jquery.com/ajaxError/).
+
+    ```js
+    ajaxError: function( config, xhr, settings, exception ){ return exception; };
+    ```
+
+#### <a name="v2.23.0">Version 2.23.0</a> (8/17/2015)
+
+* Core:
+  * Prevent `addRows` error. See [issue #979](https://github.com/Mottie/tablesorter/issues/979).
+  * Make all updating methods public
+    * Call a function instead of triggering an event on the table. Changes include:
+      * `$.tablesorter.addRows` - called by `addRows` method.
+      * `$.tablesorter.appendCache` - renamed from `appendToTable`; appends cache
+          to DOM, called by `appendCache` method.
+      * `$.tablesorter.isEmptyObject` - clone of `$.isEmptyObject` (jQuery v1.4).
+      * `$.tablesorter.sortOn` - called by `sortOn` method.
+      * `$.tablesorter.sortReset` - called by `sortReset` method.
+      * `$.tablesorter.updateAll` - called by `updateAll` method.
+      * `$.tablesorter.updateCache` - called by `updateCache` method.
+      * `$.tablesorter.updateCell` - called by `updateCell` method.
+      * `$.tablesorter.update` - called by `update` and `updateRows` method.
+  * `addRows` now accepts a row string *if only one tbody exists* in the table.
+    * The one tbody does not include information only tbodies (which have a class name from `cssInfoBlock`).
+    * Previously, you had to make a jQuery object, append it to the table, then pass a reference containing the new rows.
+    * This method doesn't work if a table has multiple tbodies, because the plugin doesn't know where you want to add the rows.
+    * Also, updated the debug message for this method.
+  * Use header cells instead of references to prevent IE8 error. Fixes [issue #987](https://github.com/Mottie/tablesorter/issues/987).
+  * Fix above header cell targetting causing a javascript error in jQuery v1.2.6. Fixes [issue #995](https://github.com/Mottie/tablesorter/issues/995).
+  * Add `updateHeaders` method
+    * Triggered event & public api function.
+    * `$.tablesorter.updateHeaders` - called by `updateHeaders` method.
+    * Fixes [issue #989](https://github.com/Mottie/tablesorter/issues/989).
+* Docs:
+  * Update jQuery UI theme switcher URLs.
+* ColumnSelector:
+  * Modify `refreshColumnSelector` method so it also updates the contents of the container in case of changes to the header text, column priorities, etc.
+  * See examples of these changes in the column selector [methods section](http://mottie.github.io/tablesorter/docs/example-widget-column-selector.html#methods).
+  * Fixes [issue #985](https://github.com/Mottie/tablesorter/issues/985).
+* Editable:
+  * Improve column option parsing. Fixes issues [#982](https://github.com/Mottie/tablesorter/issues/982) & [#979](https://github.com/Mottie/tablesorter/issues/979).
+* Filter:
+  * Fix js error caused when limiting search columns - external "any" filter targeting specific columns; see [Stackoverflow](http://stackoverflow.com/q/32052986/145346).
+* Pager:
+  * Widget only: No more javascript error in widget ajax error message.
+  * Addon only: replace use of `$.isEmptyObject` which was not available in jQuery v1.2.6.
+  * Change enable, disable & destroy trigger methods.
+    * Previously, these methods had to include a `.pager` namespace: `enable.pager`, `disable.pager` & `destroy.pager`.
+    * These methods stopped working when unique pager namespaces were added.
+    * New trigger methods are named as follows: `enablePager`, `disablePager` & `destroyPager`.
+    * Fixes [issue #980](https://github.com/Mottie/tablesorter/issues/980).
+  * Unbind pager controls on destroy. Fixes [issue #981](https://github.com/Mottie/tablesorter/issues/981).
+  * Add `ajaxError` callback function. Fixes [issue #992](https://github.com/Mottie/tablesorter/issues/992).
+* Parsers:
+  * parser-input-select: fix javascript error when no rows returned.
+* Misc & Testing
+  * Miscellaneous cleanup of testing code.
+  * Add empty `ignore` entry to bower.json. Fixes [issue #991](https://github.com/Mottie/tablesorter/issues/991).
+  * Fix license in package.json to match the new spdx license expression syntax.
+
+## <a name="m2.22">Version 2.22</a>
+
+#### <a name="v2.22.5">Version 2.22.5</a> (7/28/2015)
+
+* Overall:
+ * Set JSHint "undef" & "unused" options. Fixed issues.
+ * The math widget was throwing a javascript error after missing a changed variable name & JSHint wasn't catching it, until now.
+
+#### <a name="v2.22.4">Version 2.22.4</a> (7/28/2015)
+
+* Overall
+  * update debug logging. `console` is now called directly & includes grouping, tables, warning & errors.
+* Core
+  * Replace `tbody` placeholder use of a `<span>` with a `<colgroup>`. Attempt to resolve IE error reported in [issue #938](https://github.com/Mottie/tablesorter/issues/938).
+  * Fix `$.tablesorter.hasWidget` error introduced when fixing jscs issues.
+  * Fix `$.tablesorter.isProcessing` error introduced when fixing jscs issues.
+  * Update `isValueInArray` function to prevent js errors with invalid input.
+* Docs
+  * Remove duplicate section in math widget docs.
+  * Add resizable widget note about leaving `widthFixed` set to `false`. See [issue #958](https://github.com/Mottie/tablesorter/issues/958).
+  * Update to use jQuery v1.11.3.
+  * Change deprecated window load function.
+  * Improve [two-digit year parser demo](http://mottie.github.io/tablesorter/docs/example-parsers-dates.html).
+  * Minor updates.
+* Filter
+  * Prevent invalid RegExp errors which occur while typing in an incomplete query.
+* Math
+  * Ignored rows are now properly ignored in columns. Fixes [issue #976](https://github.com/Mottie/tablesorter/issues/976).
+* Output
+  * Add `output_formatContent` callback - see [Stackoverflow](http://stackoverflow.com/q/31457323/145346).
+  * Make compatible with the scroller widget when it hides columns. See [pull #970](https://github.com/Mottie/tablesorter/pull/970), thanks [VictorT83](https://github.com/VictorT83)!
+* Pager
+  * Bind using unique event namespace. See [issue #961](https://github.com/Mottie/tablesorter/issues/961).
+* Scroller
+  * Prevent error on destroy when not applied. See [issue #965](https://github.com/Mottie/tablesorter/issues/965).
+  * Fix js error in old IE.
+  * Delay resize after updateAll.
+  * Include `sortEnd` in fixed column updates. See [issue #977](https://github.com/Mottie/tablesorter/issues/977).
+* Sort2Hash
+  * This widget updates the location hash based on the table sort, and sets the table sort on initialization. [demo](http://mottie.github.io/tablesorter/docs/example-widget-sort-to-hash.html).
+  * A user can share a link with others and have the table in the same sorted order.
+  * The hash can be set to use header text and any text to indicate an ascending or descending sort.
+  * Add text & saveSort override options. Fixes [issue #962](https://github.com/Mottie/tablesorter/issues/962).
+  * Other minor revisions.
+* Parsers
+  * Checkbox in multiple columns now toggles the row class correctly.
+* Grunt build: Add jscs checking & fix reported style issues.
+* Testing
+  * Update QUnit to 1.18.0.
+  * Add `removeWidget` test.
+  * Add `isValueInArray` tests.
+  * Add `isProcessing` tests.
+* Extras - dropping support for [quicksearch](https://github.com/riklomas/quicksearch) plugin.
+
+#### <a name="v2.22.3">Version 2.22.3</a> (6/30/2015)
+
+* Scroller: fix javascript error `scroller_$fixedColumns` is undefined.
+
+#### <a name="v2.22.2">Version 2.22.2</a> (6/30/2015)
+
+* Core
+  * Only use `preventDefault` in specific jQuery versions (v1.3.2 & older). Fixes [issue #911](https://github.com/Mottie/tablesorter/issues/911).
+  * The `"updateCache"` method now accepts a `tbody` object.
+  * Make `getParsedText` a public function.
+  * Allow empty string in textExtraction data-attribute. Fixes [issue #954](https://github.com/Mottie/tablesorter/issues/954).
+* Docs
+  * Update trigger sort method documentation.
+  * Update information about `cssIgnoreRow`. See [issue #911](https://github.com/Mottie/tablesorter/issues/911).
+  * Add requirement to include `.filter { display: none }` in custom themes.
+  * Improve Bootstrap example in column selector docs. See [pull #935](https://github.com/Mottie/tablesorter/pull/935), thanks [@Herst](https://github.com/Herst)!
+  * Clean up & corrections:
+    * Code examples in math & editing demos.
+    * Corrected comments in "Skip the parsing of column content" demo.
+    * Fix HTML validation issues.
+  * Add contributing.md link to [JSCS formatting file](https://gist.github.com/Herst/39263a478046a48f1860) by [@Herst](https://github.com/Herst).
+  * Update to Bootstrap v3.3.5.
+* Parsers
+  * Checkbox: add checkbox parser class name option (`config.checkboxClass`).
+  * Metric: Support metric base unit case insensitivity.
+* Editable
+  * Allow <kbd>Shift</kbd>+<kbd>Enter</kbd> to create a new line (even with `editable_enterToAccept` set as `true`).
+  * Update cache without requiring a hover over the `thead`; cache order now properly maintained on touch devices.
+* Filter
+  * Target last used filter properly. See [issue #920](https://github.com/Mottie/tablesorter/issues/920).
+  * `filter_selectSource` now ignores parsers, if none are set (empty or ajax tables). See [issue #934](https://github.com/Mottie/tablesorter/issues/934).
+  * Add support for nesting of "AND" & "OR" searches. Fixes issues [#891](https://github.com/Mottie/tablesorter/issues/891) & [#918](https://github.com/Mottie/tablesorter/issues/918).
+  * Filter row remains visible after focused when `filter_hideFilters` is set.
+  * Remove trailing comma in [pull #948](https://github.com/Mottie/tablesorter/pull/948), thanks [@Herst](https://github.com/Herst)!
+* Output
+  * Allow empty string data-attributes. See [issue #923](https://github.com/Mottie/tablesorter/issues/923).
+  * `output_saveRows` now accepts jQuery filter selectors. See [issue #923](https://github.com/Mottie/tablesorter/issues/923).
+  * Fix `hiddenColumns` option causing an empty output. Fixes [issue #923](https://github.com/Mottie/tablesorter/issues/923).
+  * Prevent javascript error when no row data is passed. See [issue #923](https://github.com/Mottie/tablesorter/issues/923).
+  * Remove `tfoot` clone, instead concat data to the end.
+  * Fix `colspan`s and hidden columns.
+  * Stop `outputTable` method propagation. Fixes [issue #944](https://github.com/Mottie/tablesorter/issues/944).
+* Pager
+  * Make `hasWidget` think the pager addon is a widget.
+  * Prevent adding a row if ajax returned JSON `totalrows` is zero. See [Stackoverflow](http://stackoverflow.com/q/30875583/145346).
+* RepeatHeaders
+  * use `selectorRemove` option setting.
+* Resizable
+  * Replace window resize trigger. See [issue #912](https://github.com/Mottie/tablesorter/issues/912).
+  * Resizing now works with overflow wrapped tables. Fixes [issue #953](https://github.com/Mottie/tablesorter/issues/953).
+* Scroller
+  * Fix added stylesheet error using "," instead of ";".
+  * Remove `colgroup` & hidden elements in fixed columns.
+  * Fix slow fixed column scrolling in Firefox. See [issue #135](https://github.com/Mottie/tablesorter/issues/135).
+  * Multiple `tbody` fix. See issues [#906](https://github.com/Mottie/tablesorter/issues/906) & [#913](https://github.com/Mottie/tablesorter/issues/913).
+  * Limit horizontal scrollbar to scrolling section.
+  * Removed `widthFixed` requirement.
+  * Update RTL support.
+  * Fix column alignment. Fixes [issue #913](https://github.com/Mottie/tablesorter/issues/913).
+  * Fix filter return zero to few rows.
+  * Reduce init lag & correct no fixed column tbody width. See [issue #906](https://github.com/Mottie/tablesorter/issues/906).
+  * Fix mousewheel scrolling on fixed columns.
+  * Cleanup & old IE fix.
+  * Fix column alignment issues [#940](https://github.com/Mottie/tablesorter/issues/940), [#937](https://github.com/Mottie/tablesorter/issues/937), [#931](https://github.com/Mottie/tablesorter/issues/931) & [#927](https://github.com/Mottie/tablesorter/issues/927).
+  * Throttle IE scrolling. Partially fixes [issue #928](https://github.com/Mottie/tablesorter/issues/928).
+  * Save scroll positioning. Fixes issues [#926](https://github.com/Mottie/tablesorter/issues/926) & [#932](https://github.com/Mottie/tablesorter/issues/932).
+  * Integrate with:
+    * pager. Fixes [issue #884](https://github.com/Mottie/tablesorter/issues/884).
+    * columnSelector. Fixes [issue #905](https://github.com/Mottie/tablesorter/issues/905).
+* SortTbodies (beta)
+  * Add new widget to allow the sorting of tbodies based on a primary row.
+  * Fixes [pull #195](https://github.com/Mottie/tablesorter/pull/195) & [issue #833](https://github.com/Mottie/tablesorter/issues/833).
+  * Documentation & demo page added: http://mottie.github.io/tablesorter/docs/example-widget-sort-tbodies.html
+* StickyHeaders
+  * Replace window resize trigger. See [issue #912](https://github.com/Mottie/tablesorter/issues/912).
+  * Fix javascript error. See [issue #920](https://github.com/Mottie/tablesorter/issues/920).
+* Zebra
+  * Target non-info block tbodies in extra tables.
+* Grunt
+  * Update grunt modules.
+  * Remove moot "version" property from bower.json. See [pull #941](https://github.com/Mottie/tablesorter/pull/941), thanks [@kkirsche](https://github.com/kkirsche)!
+  * Don't update bower.json in Gruntfile.js.
+  * Check for old IE issue in [pull #949](https://github.com/Mottie/tablesorter/pull/949), thanks [@Herst](https://github.com/Herst)!
+
+#### <a name="v2.22.1">Version 2.22.1</a> (5/17/2015)
+
+* Filter: fix issue with searches always looking for parsed content in numeric columns.
+
+#### <a name="v2.22.0">Version 2.22.0</a> (5/17/2015)
+
+* Docs
+  * Lots of minor version updates, spelling corrections & clarifications in wording.
+  * Update box-sizing styles ([ref](http://www.paulirish.com/2012/box-sizing-border-box-ftw/)).
+  * Update `characterEquivalents` cross-reference to correctly match the code of the plugin.
+  * Add Build table widget example resulting HTML for the json example.
+* Grunt build
+  * `package.json` files now points to the entire "dist" folder. See [issue #881](https://github.com/Mottie/tablesorter/issues/881).
+  * Add `grunt quick` build to only update widget & parser files; it skips updating the dates in the widgets & combined files.
+* Core
+  * The `isDigit` function now reports `false` on empty strings. See [issue #865](https://github.com/Mottie/tablesorter/issues/865).
+  * Add pointer events options (`pointerClick`, `pointerDown` and `pointerUp`). Fixes [issue #885](https://github.com/Mottie/tablesorter/issues/885).
+  * Prevent js error when using the `computeColumnIndex` function on empty tables (used by the math widget). Fixes [issue #889](https://github.com/Mottie/tablesorter/issues/889).
+  * Prevent js error when `sortList` includes an out-of-bounds column. Fixes [issue #908](https://github.com/Mottie/tablesorter/issues/908).
+  * Centralize extractor & parser code; this code is used by the main build cache loop and the "addRows" & "updateCell" methods.
+  * Child row content is now properly stored in row data as an array of arrays.
+  * Add "o" to `sortLocaleCompare` replacement table & update docs.
+  * Replace all instances of using jQuery each with plain javascript. Fixes [issue #827](https://github.com/Mottie/tablesorter/issues/827).
+* Editable
+  * Modify `trimContent` option & use HTML to modify text. Fixes [issue #886](https://github.com/Mottie/tablesorter/issues/886).
+  * Fix `selectAll` & change `tbody` mouseleave to complete editing to `thead` mouseenter. Fixes [issue #848](https://github.com/Mottie/tablesorter/issues/848).
+  * Only make table cell child div/span contenteditable. See [issue #900](https://github.com/Mottie/tablesorter/issues/900).
+  * Add remove widget code & allow dynamic updating if the "no-edit" class changes. Fixes [issue #900](https://github.com/Mottie/tablesorter/issues/900).
+* Filter
+  * Regex filter searches now cache the created regex object for each query to optimize speed & a regex search now properly uses case-sensitive content
+  * Add `data` parameter to `filter_functions`. This is the same data used by the filter search type functions. See [issue #891](https://github.com/Mottie/tablesorter/issues/891).
+  * Any match searches which target specific columns will no longer save each filter to its respective column; see ["AnyMatch Searches"](http://mottie.github.io/tablesorter/docs/example-widget-filter-any-match.html#anymatch_searches) documentation.
+  * Operator filter searchs now ignore empty strings (because `"" < 10` is `true`).
+  * Clean up `parseFilter` function.
+  * Add `filter_childByColumn` option.
+    * Setting this to `true` allows searching through the child rows by column.
+    * When `false`, the search behaves as before and all child row content is included in the search of every column.
+    * See a [demo here](http://mottie.github.io/tablesorter/docs/example-child-rows-filtered.html#child-by-column).
+    * Fixes issues [#396](https://github.com/Mottie/tablesorter/issues/396) &amp; [#574](https://github.com/Mottie/tablesorter/issues/574).
+  * Code cleanup - added a bunch of whitespace & forced line wraps at around 120.
+  * Prevent setFilter function from setting the same filters after an update. Fixes issues [#903](https://github.com/Mottie/tablesorter/issues/903) &amp; [#733](https://github.com/Mottie/tablesorter/issues/733).
+* Grouping
+  * Add keyboard accessibility to group headers. See [issue #260](https://github.com/Mottie/tablesorter/issues/260).
+* Math
+  * Fix issues with `isNaN('') // false`. See [issue #873](https://github.com/Mottie/tablesorter/issues/873).
+  * Reapply column indexing after updates & prevent js error on empty tables. Fixes [issue #889](https://github.com/Mottie/tablesorter/issues/889).
+  * Reduce update time to 20ms. See [issue #898](https://github.com/Mottie/tablesorter/issues/898).
+  * Exclude ignored cells even if `math_ignore` is empty. Fixes [issue #896](https://github.com/Mottie/tablesorter/issues/896).
+* Output
+  * Add BOM back to downloaded file. Fixes [issue #862](https://github.com/Mottie/tablesorter/issues/862).
+  * Add `output_hiddenColumns` option. Fixes [issue #869](https://github.com/Mottie/tablesorter/issues/869).
+  * Add known issues section about downloading in Safari.
+* Pager (addon & widget)
+  * Replace all instances of using jQuery each with plain javascript. Fixes [issue #827](https://github.com/Mottie/tablesorter/issues/827).
+* Resizable
+  * Refreshing the widget will now preserve the storage. See [issue #874](https://github.com/Mottie/tablesorter/issues/874).
+* Scroller
+  * Set `overflow-x` auto & apply border-box to scroller. See [issue #135](https://github.com/Mottie/tablesorter/issues/135).
+  * Remove `pointer-events: none` from fixed column. See [issue #878](https://github.com/Mottie/tablesorter/issues/878).
+  * Hide fixed column scrollbar in IE9 & older. See [issue #135](https://github.com/Mottie/tablesorter/issues/135).
+  * Update `pointer-events` and tabbing accessibility. See [issue #135](https://github.com/Mottie/tablesorter/issues/135).
+  * `setFixedColumnSize` now properly updates with no set size.
+  * Add `scroller_addFixedOverlay`
+    * When `true`, a fixed column overlay is added for additional styling. See [issue #887](https://github.com/Mottie/tablesorter/issues/887).
+    * It includes css [`pointer-events`](http://caniuse.com/#search=pointer-events) set to `none` to allow interaction with elements underneath; make sure your browser supports it!
+  * Fix selector issue in the remove function.
+  * Properly refresh column size after an update. Fixes the third part of [issue #906](https://github.com/Mottie/tablesorter/issues/906).
+* Parsers
+  * Add "inputs-numeric" parser. Fixes [issue #888](https://github.com/Mottie/tablesorter/issues/888).
+  * Add [jQuery Globalize](https://github.com/jquery/globalize) [date](http://jsfiddle.net/Mottie/0j18Lw8r/) & [number](http://jsfiddle.net/Mottie/0j18Lw8r/) parsers.
+  * "namedNumbers" parser: ignores adjacent puncutation. Fixes [issue #890](https://github.com/Mottie/tablesorter/issues/890).
+  * input-select parsers:
+    * Clean up & add event namespaces.
+    * Now return an empty string if the value is empty; previously, it would return the cell text when the value was empty.
+  * Network "MAC" parser:
+    * Return the original string if the address is grossly invalid. Fixes [issue #895](https://github.com/Mottie/tablesorter/issues/895).
+    * No longer auto-detect as iPv6. See [issue #895](https://github.com/Mottie/tablesorter/issues/895).
+* Themes
+  * Declare font-weight separately. Thanks [nikolas](https://github.com/nikolas) ([pull #866](https://github.com/Mottie/tablesorter/pull/868))!
+  * Update Boostrap v2.x theme, and add a [Bootstrap v2.x demo](http://mottie.github.io/tablesorter/docs/example-widget-bootstrap-theme-v2.html).
+
+## <a name="m2.21">Version 2.21</a>
+
+#### <a name="v2.21.5">Version 2.21.5</a> (4/8/2015)
+
+* Filter
+  * Cache main loop variables - speed enhancement.
+  * Allow setting `filter_selectSource` along with `filter_functions` ([demo](http://jsfiddle.net/Mottie/856bzzeL/117/)).
+* Resizable
+  * Integrate with columnSelector. See [issue #859](https://github.com/Mottie/tablesorter/issues/859).
+  * Prevent javascript error.
+  * Resizable handles now properly align when the table is within a layout with margins. Fixes [issue #864](https://github.com/Mottie/tablesorter/issues/864).
+* Scroller
+  * Apply on initialization. Fixes [issue #860](https://github.com/Mottie/tablesorter/issues/860).
+
+#### <a name="v2.21.4">Version 2.21.4</a> (3/28/2015)
+
+* Core
+  * Add a utility [`$.tablesorter.getColumnText()` function](http://mottie.github.io/tablesorter/docs/#function-getcolumntext).
+    * This function will provide a centralized method of obtaining column data (raw & parsed text from cells) and allow processing cells.
+    * I plan to update all widgets that need to interact or obtain column data to use this function in v2.22.0.
+* Build
+  * The build process now includes selected parsers (added `parsers` option to build json).
+  * A new `jquery.tablesorter.combined.js` file is created which will contain the core plugin along with all selected widgets & parsers; a default build does not have any selected parsers.
+  * This will work around, but not resolve, [issue #855](https://github.com/Mottie/tablesorter/issues/855).
+* Extras
+  * Update `semver.js` & `semver-mod.js` to v4.3.3.
+
+#### <a name="v2.21.3">Version 2.21.3</a> (3/26/2015)
+
+* Core
+  * Fix icon targeting for class names
+  * Modified sort initiation method. A "click" event can now be triggered on a header to initiate a sort - [issue #849](https://github.com/Mottie/tablesorter/pull/849). Thanks [johnjameswhitman](https://github.com/johnjameswhitman).
+  * General code cleanup; mostly changing `tagName` to `nodeName`.
+  * Modified, then removed all references to `config.$extraTables` and `config.$extraHeaders` as it was causing a memory leak.
+* Docs
+  * Update jQuery to v1.11.2.
+  * Update Bootstrap to v3.3.4.
+* Grunt Build
+  * Add custom build file name. See [issue #829](https://github.com/Mottie/tablesorter/issues/829).
+  * The default custom build file name is now "jquery.tablesorter.custom-widgets.js".
+  * See the [Customize wiki page](https://github.com/Mottie/tablesorter/wiki/Customize#custom-build) for more details.
+* Filter
+  * Make "disabled" a modifiable class name - modify it in `$.tablesorter.css.filterDisabled`.
+  * Select2 filter formatter now escapes forward slashes.
+* Output:
+  * Minor code tweak.
+* Pager:
+  * Make `pagerUpdate` method page parameter optional. It was previously required or the page would reset to `0`.
+  * Remove "refreshComplete" bind on destroy. Fixes [issue #854](https://github.com/Mottie/tablesorter/issues/854).
+* Resizable:
+  * Major overhaul of this widget to now make it compatible with the stickyHeaders widget.
+  * Sadly, it still doesn't work properly with the updated scroller widget; it's on my to-do list!
+* Scroller:
+  * Added fixed column support! Fixes issues [#135](https://github.com/Mottie/tablesorter/issues/135), [#689](https://github.com/Mottie/tablesorter/issues/689), [#763](https://github.com/Mottie/tablesorter/issues/763) and [https://github.com/Mottie/tablesorter/issues/804](#804).
+  * Check out the third table in the [scroller widget demo](http://mottie.github.io/tablesorter/docs/example-widget-scroller.html#group) - change the slider to adjust the number of fixed columns.
+* Storage:
+  * Add option (`widgetOptions.storage_useSessionStorage`) to allow switching from local to session storage. Fixes [#851](https://github.com/Mottie/tablesorter/issues/851).
+  * Add a bunch of other storage widget options including `storage_tableId`, `storage_group`, `storage_fixedUrl` and `storage_page`. See the [documentation on how they might be useful](http://mottie.github.io/tablesorter/docs/#widget-storage-fixed-url).
+  * Deprecated `config.fixedUrl` in favor of the `widgetOptions.storage_fixedUrl` option.
+* Themes
+  * Add "hover" class to all hover definitions (for the scroller widget mostly).
+  * Remove filter element offsetting margins.
+  * Target `background-color` instead of `background`. Fixes [issue #853](https://github.com/Mottie/tablesorter/issues/853).
+
+#### <a name="v2.21.2">Version 2.21.2</a> (3/13/2015)
+
+* Core: get accurate column count. Fixes [issue #840](https://github.com/Mottie/tablesorter/issues/840).
+* Docs
+  * Update to use jQuery UI v1.11.4.
+  * Add note about resizable widget needing a non-breaking space in an empty cell. Fixes [issue #844](https://github.com/Mottie/tablesorter/issues/844).
+* Editable: fix editable not updating properly on update/pager complete.
+* Filter: prevent error if `parseFilter` returns `NaN` - this depends on what custom parsers return.
+* Output: change carriage returns & tabs to unicode equivalent so it works in Excel. Fixes [issue #845](https://github.com/Mottie/tablesorter/issues/845).
+* Pager
+  * Don't recalculate total rows/pages if using ajax.
+  * Remove outdated pager.min file in the `addons` folder; it is now available in the `dist/js/extras` folder.
+* Uitheme: add icon classes while using stickyHeaders. See [issue #842](https://github.com/Mottie/tablesorter/issues/842).
+
+#### <a name="v2.21.1">Version 2.21.1</a> (3/10/2015)
+
+* Core:
+  * Optimize `getColumnData` function.
+  * Use `:last` instead of `.last()` to maintain jQuery v1.2.6 compatibility.
+  * Allow multiple icon class names in the `cssIcon` definition.
+* Docs
+  * Remove initial sort on first table to avoid confusion.
+  * Miscellaneous tweaks.
+* Build
+  * Add UMD wrapper to built "jquery.tablesorter.widgets.js" file. Thanks to [nburlett](https://github.com/nburlett) ([pull #837](https://github.com/Mottie/tablesorter/pull/837))!
+* Scroller
+  * Properly adjust column widths; fixes [issue #836](https://github.com/Mottie/tablesorter/issues/836).
+
+#### <a name="v2.21.0">Version 2.21.0</a> (3/5/2015)
+
+* Core
+  * Plan to manually update vesion number.
+  * Optimizations: replace arrays using `$.each` with for loops. Fixes [issue #827](https://github.com/Mottie/tablesorter/issues/827).
+  * Add `$.tablesorter.addInstanceMethods` function.
+    * This allows one to define config object instance methods ([docs](http://mottie.github.io/tablesorter/docs/#variable-instanceMethods)).
+    * Thanks to [prijutme4ty](https://github.com/prijutme4ty) for contributing!
+  * Add `config.$headerIndexed` option ([docs](http://mottie.github.io/tablesorter/docs/#variable-header-indexed)).
+* Docs
+  * Update link in readme.
+  * Add contributing information.
+  * Update download method information.
+* Build/Testing
+  * Move jshint to "grunt test" task.
+  * Attempt to make nested callbacks more stable.
+  * Clean up testing & made more stable, by [prijutme4ty](https://github.com/prijutme4ty).
+* ColumnSelector
+  * Add more debug logging.
+* Filter
+  * Add more debug logging.
+  * Add `config` parameter to `filter_functions`.
+  * Add "widget-filter-type-insideRange.js" filter type; this filter type allows searching for a value that is within a range ([demo](http://mottie.github.io/tablesorter/docs/example-parsers-date-range.html)).
+  * External filters can now set initial values; this includes match-any-column inputs.
+  * Extend filterFormatter functions - fixes an issue where HTML5 &amp; jQuery ui filterFormatters override the function definitions.
+* Output
+  * Add `output_includeFooter` option.
+* Pager
+  * Add more debug logging.
+* Scroller
+  * Add missing `tfoot` rows. Fixes [issue #825](https://github.com/Mottie/tablesorter/issues/825).
+* StickyHeaders
+  * Now works properly with a full-height wrapper. Fixes [issue #564](https://github.com/Mottie/tablesorter/issues/564).
+  * Add stickyHeader hidden class name & modal demo links. Fixes [issue #832](https://github.com/Mottie/tablesorter/issues/832).
+
+## <a name="m2.20">Version 2.20</a>
+
+#### <a name="v2.20.1">Version 2.20.1</a> (2/20/2015)
+
+* Filter: Fixed a major issue with the filter widget not working properly.
+
+#### <a name="v2.20.0">Version 2.20.0</a> (2/20/2015)
+
+* Grunt build process
+  * Added code to use npm & grunt to build a custom widget file.
+  * An `example.json` file has been added as an example of how to set up a custom build file; see the [[Customize]] wiki page for more details.
+  * With each build, the following occurs:
+    * `jquery.tablesorter.js` is copied to the `dist/js` folder.
+    * All `less` files are copied to the `dist/css/less` folder.
+    * All images, including the pager icons, is copied into the `dist/css/images` folder.
+    * A `jquery.tablesorter.widgets.js` file is created from the selected widgets into the `dist/js` folder, then copied back to the `js` folder to allow jsFiddle demos to continue working.
+    * A `.min.js` file is created for the core & widget file in the `dist/js` folder, then all parsers & widgets are compressed separately in the `dist/js/parsers` and `dist/js/widgets` folder, respectively.
+    * A `.min.css` file is created for all themes, dragtable, filter-formatter & pager styles.
+    * The black-ice theme within the distribution folder is renamed to `theme.blackice.min.css` (no dash). See [issue #785](https://github.com/Mottie/tablesorter/issues/785).
+  * Files - the following changes to files have been made for the Grunt build process (this might break a few jsFiddle demos):
+    * `jquery.metadata.js` has been moved into the `js/extras` folder.
+    * `jquery.tablesorter.widgets-filter-formatter.js`
+      * moved to the `js/widgets` folder
+      * Broken into two files, and renamed to `widget-filter-formatter-html5.js` and `widget-filter-formatter-jui.js`.
+    * `jquery.tablesorter.widgets-filter-formatter-select2.js`
+      * Moved into the `js/widgets` folder.
+      * Renamed to `widget-filter-formatter-select2.js`
+    * `jquery.tablesorter.widgets.js`
+      * Has been broken up into separate widget files: `widget-column.js`, `widget-filter.js`, `widget-resizable.js`, `widget-saveSort.js`, `widget-stickyHeaders.js`, `widget-storage.js` and `widget-uitheme.js`.
+      * A default build creates a file of the above widgets combined in the `dist/js` folder.
+      * A copy of this newly created combined widget file is then copied back to the `js/` folder to allow external demos (jsFiddle) to still work.
+* Resolve jQuery unbinding issue
+  * When unbinding events in jQuery versions 1.7 to 1.8, if an event list contains double spaces
+
+    ```js
+    $('table').unbind('a  b');
+    ```
+
+    all events will be removed from that element (see [this demo](http://jsfiddle.net/Mottie/zL6uory0/3/))!
+  * Unbinding of events updated in the Core plugin & pager addon, and the following widgets: cssStickHeaders, editable, filter, formatter, math, staticRow & stickyHeaders.
+* Modified `config.cache` to only include non-info only tbodies.
+  * This modification effects the core &amp; the following widgets: chart, filter, grouping, pager (widget &amp; addon).
+  * Thanks to [prijutme4ty](https://github.com/prijutme4ty) for working on this change.
+  * See [pull request #822](https://github.com/Mottie/tablesorter/pull/822) for more details.
+* Core
+  * Add `cssNoSort` option. Add the class name from that option to any element within a header will prevent a click on that element and any containing elements from causing a sort.
+  * Remove `cssAllowClicks` option. It wasn't working as intended and actually prevented sorting. It was replaced by it's opposite, the `cssNoSort` option.
+  * Make core work with jQuery v1.2.6, again.
+  * Make `getElementText` function public; with a bug fix from [prijutme4ty](https://github.com/prijutme4ty) in [pull](https://github.com/Mottie/tablesorter/pull/823).
+* Docs
+  * Add a [css column &amp; row highlighting demo](http://mottie.github.io/tablesorter/docs/example-css-highlighting.html).
+  * Update jQuery UI & remove "latest" from the file name.
+* Filter
+  * Prevent javascript error when empty rows (`<tr></tr>`) are included in the tbody. Fixes [issue #819](https://github.com/Mottie/tablesorter/issues/819).
+  * Prevent javascript error when performing an "any-match" search triggered on the table without an included external `data-column="all"` input.
+  * Ensure that an "any-match" search is a string value.
+  * Added "any-match" specific column search by using `#:{query}` where `#` is a one-based column index and `{query}` is the query. Thanks to [MaksimProgr](https://github.com/MaksimProgr) for providing the code in [pull request #817](https://github.com/Mottie/tablesorter/pull/817). This also fixes [issue #747](https://github.com/Mottie/tablesorter/issues/747).
+  * Added `filter_columnAnyMatch` option to allow disabling the "any-match" specific column search.
+* Pager
+  * Fix initial start page default for the widget only.
+  * Update pager `ajaxProcessing` code demo to prevent unordered JSON keys from adding content to incorrect columns. Fixes [issue #818](https://github.com/Mottie/tablesorter/issues/818).
+* Parsers
+  * Fix checkbox parser, in the `parser-input-select.js` file, so that it now properly updates when changed.
 
 ## <a name="m2.19">Version 2.19</a>
 
