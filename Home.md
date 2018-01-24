@@ -100,6 +100,7 @@ Use these demos to try out the available options.
     * [Example 1](http://jsfiddle.net/Mottie/856bzzeL/1085/) - see [Stackoverflow](http://stackoverflow.com/q/40899404/145346).
     * [Example 2](https://jsfiddle.net/Mottie/z3fh8woo/) - see [issue #1490](https://github.com/Mottie/tablesorter/issues/1490).
   * [Select2 v3.4.6](https://jsfiddle.net/Mottie/bbxxomhx/260/) - uses the `filter_formatter` option and the [`widget-filter-formatter-select2.js`](https://github.com/Mottie/tablesorter/blob/master/js/widgets/widget-filter-formatter-select2.js) file.
+  * [Custom filter row](https://jsfiddle.net/Mottie/729pgngw/) - see [issue #1499](https://github.com/Mottie/tablesorter/issues/1499).
 * Date Pickers
   * [Date range select](http://jsfiddle.net/Mottie/abkNM/12/) - using `filter_functions`.
   * [Bootstrap-daterangepicker](http://jsfiddle.net/abkNM/2188/) - uses [dangrossman/bootstrap-daterangepicker](https://github.com/dangrossman/bootstrap-daterangepicker) plugin.
