@@ -6,6 +6,30 @@
 
 ## <a name="m2.29">Version 2.29</a>
 
+#### <a name="v2.29.5">Version 2.29.5</a> (2018-01-30)
+
+* Docs:
+  * Update jQuery to v3.3.1.
+  * Add jQuery UI theme selector to scroller demo. See [issue #1506](https://github.com/Mottie/tablesorter/issues/1506).
+  * Minor fixes to links.
+* Filter:
+  * Clean up language settings & allow empty strings. See [issue #1505](https://github.com/Mottie/tablesorter/issues/1505).
+  * Fix linting issue.
+  * Fix version numbering.
+* Parser:
+  * Add radio parser. See [issue #1502(https://github.com/Mottie/tablesorter/issues/1502).
+
+#### <a name="v2.29.4">Version 2.29.4</a> (2018-01-18)
+
+* Docs:
+  * Downgrade Bootstrap JS (v3.3.7) in demos.
+* Filter:
+  * Add `filter_filterLabel` to support filter input ARIA labels. See [issue #1495](https://github.com/Mottie/tablesorter/issues/1495).
+  * Change filter row role from "row" to "search".
+  * Fix select2 issue. Closes [issue #1497](https://github.com/Mottie/tablesorter/issues/1497).
+* Meta:
+  * Change date format in file comments to "YYYY-MM-DD".
+
 #### <a name="v2.29.3">Version 2.29.3</a> (2018-01-10)
 
 * Docs:
