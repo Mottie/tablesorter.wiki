@@ -17,7 +17,7 @@
   * Fix linting issue.
   * Fix version numbering.
 * Parser:
-  * Add radio parser. See [issue #1502(https://github.com/Mottie/tablesorter/issues/1502).
+  * Add radio parser. See [issue #1502](https://github.com/Mottie/tablesorter/issues/1502).
 
 #### <a name="v2.29.4">Version 2.29.4</a> (2018-01-18)
 
