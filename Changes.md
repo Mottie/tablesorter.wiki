@@ -1,8 +1,27 @@
 **Wiki**: [[Home]] | [[FAQ]] | [[Customize]] | [[Snippets]] | [[Search]] | [[Language]] | [[Changes]] | [[Older-changes]] | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 
-**Milestones**: <a href="#m2.29">2.29</a> | <a href="#m2.28">2.28</a> | <a href="#m2.27">2.27</a> | <a href="#m2.26">2.26</a>
+**Milestones**: <a href="#m2.30">2.30</a> | <a href="#m2.29">2.29</a> | <a href="#m2.28">2.28</a> | <a href="#m2.27">2.27</a> | <a href="#m2.26">2.26</a>
 
 **See [[Older-changes]] for previous versions**
+
+## <a name="m2.30">Version 2.30</a>
+
+#### <a name="v2.30.0">Version 2.30.0</a> (2018-03-18)
+
+* Core:
+  * [Debug](https://mottie.github.io/tablesorter/docs/#debug) now allows you to debug components separately; set to `true` as usual, or set to `'core filter'` to only show the core and filter widget debug logs.
+  * Change pager `removeRows` check. Fixes issues [#1525](https://github.com/Mottie/tablesorter/issues/1525) &amp; [#1466](https://github.com/Mottie/tablesorter/issues/1466).
+* Filter:
+  * Make `onlyAvail` work with showProcessing. Fixes [issue #1518](https://github.com/Mottie/tablesorter/issues/1518).
+  * Escape quotes in select options. See [issue #1527](https://github.com/Mottie/tablesorter/issues/1527).
+* Pager:
+  * Change pager `removeRows` check. Fixes issues [#1525](https://github.com/Mottie/tablesorter/issues/1525) &amp; [#1466](https://github.com/Mottie/tablesorter/issues/1466).
+* Global:
+  * Add editor eslint &amp; fix issues. File versions were not updated for this change!
+* Docs:
+  * Update Bootstrap v4.0.0.
+  * Adjust (accordion) link position.
+  * Fix scroller fixed column border alignment.
 
 ## <a name="m2.29">Version 2.29</a>
 
@@ -648,4 +667,3 @@ See[issue #1206](https://github.com/Mottie/tablesorter/issues/1206).
   * Save pager size as "all" vs number. Fixes [issue #1196](https://github.com/Mottie/tablesorter/issues/1196).
   * CAUTION: This change will pass "all", if set, as a page size to the server for ajax requests. So, this may break current server methods on the number of pages to return.
 * StickyHeaders: Include caption height in calculations. Fixes [issue #1205](https://github.com/Mottie/tablesorter/issues/1205).
-
