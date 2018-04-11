@@ -1,5 +1,6 @@
 **Wiki**: [[Home]] | [[FAQ]] | [[Customize]] | [[Snippets]] | [[Search]] | [[Language]] | [[Changes]] | [[Older-changes]] | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
-# **List of FAQ**
+
+# List of FAQ
 
 * <a href="#new-content">Why is my new content disappearing?</a>
 * <a href="#no-sort">Why isn't my table sorting new content?</a>
@@ -9,7 +10,8 @@
 
 \* NOTE \* If your problem isn't listed in these FAQ, be sure to enable the [`debug` option](https://mottie.github.io/tablesorter/docs/#debug) to see if that gives you a hint as to why tablesorter is misbehaving.
 
-## **<a name="new-content">Why is my new content disappearing?</a>
+<a name="new-content"></a>
+## Why is my new content disappearing?
 
 The most common reason why new content disappears is because the internal cache wasn't updated.
 
@@ -22,7 +24,8 @@ $("#myTable tbody")
   .trigger("update");
 ```
 
-## **<a name="no-sort">Why isn't my table sorting the content?</a>
+<a name="no-sort"></a>
+## Why isn't my table sorting the content?
 
 If you add new content to a table, depending on the browser, sometimes that new content is added into a separate tbody instead of the same `tbody` that all the other rows are inside.
 
@@ -55,7 +58,8 @@ $("#tableWrapper")
   .tablesorter();
 ```
 
-## **<a name="sort-once">Why does my column only sort once?</a>**
+<a name="sort-once"></a>
+## Why does my column only sort once?
 
 There are various reasons why this could happen, but the most often it is due to an incorrect parser being set.
 
@@ -121,7 +125,8 @@ $('table').tablesorter({
 
 If your issue doesn't seem related to this, then please check the development console (Press F12 in the browser, while on the problematic page), then
 
-## **<a name="zebra">Why doesn't the zebra widget work in tabs, popups or dialog boxes?</a>**
+<a name="zebra"></a>
+## Why doesn't the zebra widget work in tabs, popups or dialog boxes?
 
 The zebra widget only alternates class names on every *visible* row. So when tablesorter is inside of a tab, popup or dialog that isn't visible when the zebra widget is applied (tablesorter initialization), the table and all of its rows are hidden. So that means the zebra widget find any visible rows and ends up not adding any class names.
 
@@ -149,7 +154,8 @@ $('#dialog')
   });
 ```
 
-## **<a name="slow">Why is this fork slower than the original on very large tables?</a>**
+<a name="slow"></a>
+## Why is this fork slower than the original on very large tables?
 
 Well, to be fair, this fork does do a lot more stuff during initialization.
 
