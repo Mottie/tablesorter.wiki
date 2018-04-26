@@ -6,6 +6,28 @@
 
 ## <a name="m2.30">Version 2.30</a>
 
+#### <a name="v2.30.2">Version 2.30.2</a> (2018-03-26)
+
+* Core:
+  * Allow passing headers from multiple rows. See [issue #1116](https://github.com/Mottie/tablesorter/issues/1116).
+  * Use local `$` inside of IIFE. Fixes [issue #1542](https://github.com/Mottie/tablesorter/issues/1542).
+* Build:
+  * Use local `$` inside of IIFE. Fixes [issue #1542](https://github.com/Mottie/tablesorter/issues/1542).
+* Pager:
+  * Use local `$` inside of IIFE. Fixes [issue #1542](https://github.com/Mottie/tablesorter/issues/1542).
+* Resizable:
+  * Adjust handle position for jQuery v3.3.0+. Fixes [issue #1544](https://github.com/Mottie/tablesorter/issues/1544).
+* Vertical Group:
+  * Fix border css for last row.
+* Parser:
+  * Input-select: Fix TypeError `hasSticky` is undefined. See [issue #1534](https://github.com/Mottie/tablesorter/issues/1534) & [PR #1535](https://github.com/Mottie/tablesorter/pull/1535); thanks [@adamz01h](https://github.com/adamz01h).
+* Docs
+  * Improve load time.
+  * Update incorrect default. See [issue #1510](https://github.com/Mottie/tablesorter/issues/1510).
+  * Replace whitespace with symbols.
+* Meta:
+  * Update dependencies.
+
 #### <a name="v2.30.1">Version 2.30.1</a> (2018-03-19)
 
 * Core:
