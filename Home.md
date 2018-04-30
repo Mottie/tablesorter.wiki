@@ -166,6 +166,7 @@ Use these demos to try out the available options.
 * [Hide wide content; click cell to show](http://jsfiddle.net/Mottie/mstoa6cm/).
 * [Rotate Header Text](https://jsfiddle.net/Mottie/1xwa7oud/).
 * [Handling parent &amp; child row checkboxes](https://jsfiddle.net/Mottie/tfhnh5d4/) where the parent row checkbox updates based on the child row checkbox state - see [Stackoverflow](http://stackoverflow.com/q/42842217/145346).
+* [Heat map demo](https://jsfiddle.net/Mottie/wqs8u9bu/) modified from [this tutorial](http://www.designchemical.com/blog/index.php/jquery/jquery-tutorial-create-a-flexible-data-heat-map/).
 
 ### Plugins (3rd party)
 * No longer supported: <del>[quicksearch](https://github.com/riklomas/quicksearch) plugin - [with pager](http://jsfiddle.net/Mottie/ZFZNF/16/) &amp; [without pager](http://jsfiddle.net/Mottie/ZFZNF/15/)</del>.
