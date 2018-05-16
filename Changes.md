@@ -6,14 +6,23 @@
 
 ## <a name="m2.30">Version 2.30</a>
 
-#### <a name="v2.30.3">Version 2.30.3</a> (2018-03-30)
+#### <a name="v2.30.4">Version 2.30.4</a> (2018-05-16)
+
+* Core:
+  * Use table cell, not jQuery object to disable sort; Fixes issue introduced in v2.30.2.
+* Scroller:
+  * Set scrollLeft position after sort. Fixes [issue #1545](https://github.com/Mottie/tablesorter/issues/1545).
+* Docs:
+  * Add when not to use headers. See [issue #1524](https://github.com/Mottie/tablesorter/issues/1524).
+
+#### <a name="v2.30.3">Version 2.30.3</a> (2018-04-30)
 
 * Core:
   * Use indexed headers. Fixes [issue #1524](https://github.com/Mottie/tablesorter/issues/1524).
 * Docs:
   * Remove link preload because it isn't supported in Firefox.
 
-#### <a name="v2.30.2">Version 2.30.2</a> (2018-03-26)
+#### <a name="v2.30.2">Version 2.30.2</a> (2018-04-26)
 
 * Core:
   * Allow passing headers from multiple rows. See [issue #1116](https://github.com/Mottie/tablesorter/issues/1116).
