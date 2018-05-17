@@ -1,4 +1,4 @@
-**Wiki**: [[Home]] | [[FAQ]] | [[Customize]] | [[Snippets]] | [[Search]] | [[Language]] | [[Changes]] | [[Older-changes]] | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
+**Wiki**: [[Home]] | [[FAQ]] | [[Customize]] | [[Snippets]] | [[Search]] | Language | [[Changes]] | [[Older-changes-2.25.0]] | [[Older-changes-2.13.0]] | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 
 **Languages**: <a href="#czech">Czech</a> | <a href="#icelandic">Icelandic</a> | <a href="#polish">Polish</a>
 
