@@ -1,8 +1,8 @@
-**Wiki**: [[Home]] | [[FAQ]] | [[Customize]] | [[Snippets]] | [[Search]] | [[Language]] | [[Changes]] | [[Older-changes]] | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
+**Wiki**: [[Home]] | [[FAQ]] | [[Customize]] | [[Snippets]] | [[Search]] | [[Language]] | Changes | [[Older-changes-2.25.0]] | [[Older-changes-2.13.0]] | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 
 **Milestones**: <a href="#m2.30">2.30</a> | <a href="#m2.29">2.29</a> | <a href="#m2.28">2.28</a> | <a href="#m2.27">2.27</a> | <a href="#m2.26">2.26</a>
 
-**See [[Older-changes]] for previous versions**
+**See [[Older-changes-2.25.0]] and [[Older-changes-2.13.0]] for previous versions**
 
 ## <a name="m2.30">Version 2.30</a>
 
