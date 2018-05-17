@@ -1,4 +1,4 @@
-**Wiki**: [[Home]] | [[FAQ]] | [[Customize]] | [[Snippets]] | [[Search]] | [[Language]] | [[Changes]] | [[Older-changes]] | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
+**Wiki**: [[Home]] | [[FAQ]] | [[Customize]] | Snippets | [[Search]] | [[Language]] | [[Changes]] | [[Older-changes-2.25.0]] | [[Older-changes-2.13.0]] | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 ## Widgets
 
 ### General
