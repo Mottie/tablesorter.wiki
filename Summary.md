@@ -1,5 +1,6 @@
-**Wiki**: [[Home]] | [[FAQ]] | [[Customize]] | [[Snippets]] | [[Search]] | [[Language]] | [[Changes]] | [[Older-changes]] | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
-## Overall changes between v2.0.5 and the latest version (currently v2.7).
+**Wiki**: [[Home]] | [[FAQ]] | [[Customize]] | [[Snippets]] | [[Search]] | [[Language]] | [[Changes]] | [[Older-changes-2.25.0]] | [[Older-changes-2.13.0]] | Change summary
+
+## Overall changes between v2.0.5 and v2.7.0.
 
 #### Appearance:
 * Updated documents to include more detailed instructions, more examples and include missing documentation from v2.0.5.
