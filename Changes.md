@@ -6,6 +6,13 @@
 
 ## <a name="m2.30">Version 2.30</a>
 
+#### <a name="v2.30.5">Version 2.30.5</a> (2018-05-28)
+
+* Core:
+  * Ignore clicks on disabled colspan headers. Fixes [issue #1550](https://github.com/Mottie/tablesorter/issues/1550); Changes related to [issue #1524](https://github.com/Mottie/tablesorter/issues/1524).
+* Output:
+  * Add column index & parsed content to formatContent data parameter. See [issue #1547](https://github.com/Mottie/tablesorter/issues/1547).
+
 #### <a name="v2.30.4">Version 2.30.4</a> (2018-05-16)
 
 * Core:
