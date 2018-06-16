@@ -6,6 +6,15 @@
 
 ## <a name="m2.30">Version 2.30</a>
 
+#### <a name="v2.30.6">Version 2.30.6</a> (2018-06-16)
+
+* CssStickyHeaders:
+  * Reinitialize after update. Fixes [issue #1553](https://github.com/Mottie/tablesorter/issues/1553).
+* Parser:
+  * Prevent input-select error. Fixes [issue #1554](https://github.com/Mottie/tablesorter/issues/1554).
+* Docs:
+  * Add lazyload warnings. See [issue #1169](https://github.com/Mottie/tablesorter/issues/1169).
+
 #### <a name="v2.30.5">Version 2.30.5</a> (2018-05-28)
 
 * Core:
