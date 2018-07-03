@@ -114,6 +114,7 @@ Use these demos to try out the available options.
 
 * Output
   * [Export selected option in column](https://jsfiddle.net/Mottie/4oyko0aw/) - By using the [`output_formatContent` callback](https://mottie.github.io/tablesorter/docs/example-widget-output.html#output_formatcontent), user selected options will be output instead of all options.
+  * [Export parsed checkbox values](https://jsfiddle.net/Mottie/hsyw01m4/) in the `tbody` and include the column header text - see [issue #1565](https://github.com/Mottie/tablesorter/issues/1565).
 
 * Pager
   * Custom pager controls: [beta-testing](http://jsfiddle.net/Mottie/pj1bb2ao/) &amp; [original](http://jsfiddle.net/Mottie/4mVfu/411/) from [Stackoverflow](http://stackoverflow.com/q/16841861/145346).
