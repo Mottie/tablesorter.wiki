@@ -6,6 +6,16 @@
 
 ## <a name="m2.30">Version 2.30</a>
 
+#### <a name="v2.30.7">Version 2.30.7</a> (2018-07-10)
+
+* Core:
+  * Add `data-sortedBy` to headers; see [`config.sortVars`](https://mottie.github.io/tablesorter/docs/#variable-sort-vars). Closes [issue #1558](https://github.com/Mottie/tablesorter/issues/1558).
+  * Ensure sort parameters are defined. Fixes [issue #1566](https://github.com/Mottie/tablesorter/issues/1566).
+* Parser:
+  * input-select updates extra header checkboxes. Fixes [issue #1560](https://github.com/Mottie/tablesorter/issues/1560).
+* CSS:
+  * Style caption per table theme. Fixes [issue #1564](https://github.com/Mottie/tablesorter/issues/1564).
+
 #### <a name="v2.30.6">Version 2.30.6</a> (2018-06-16)
 
 * CssStickyHeaders:
