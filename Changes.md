@@ -1,8 +1,22 @@
 **Wiki**: [[Home]] | [[FAQ]] | [[Customize]] | [[Snippets]] | [[Search]] | [[Language]] | Changes | [[Older-changes-2.25.0]] | [[Older-changes-2.13.0]] | [Change summary](https://github.com/Mottie/tablesorter/wiki/Summary)
 
-**Milestones**: <a href="#m2.30">2.30</a> | <a href="#m2.29">2.29</a> | <a href="#m2.28">2.28</a> | <a href="#m2.27">2.27</a> | <a href="#m2.26">2.26</a>
+**Milestones**: <a href="#m2.31">2.31</a> | <a href="#m2.30">2.30</a> | <a href="#m2.29">2.29</a> | <a href="#m2.28">2.28</a> | <a href="#m2.27">2.27</a> | <a href="#m2.26">2.26</a>
 
 **See [[Older-changes-2.25.0]] and [[Older-changes-2.13.0]] for previous versions**
+
+## <a name="m2.31">Version 2.31</a>
+
+#### <a name="v2.31.0">Version 2.31.0</a> (2018-08-27)
+
+* Editable:
+  * Add nbsp to empty cells. Fixes [issue #1570](https://github.com/Mottie/tablesorter/issues/1570).
+* Docs:
+  * Add filter `getOptionSource` function. See [issue #671](https://github.com/Mottie/tablesorter/issues/671).
+  * Add built-in parsers demo. See [issue #1571](https://github.com/Mottie/tablesorter/issues/1571).
+* Pager:
+  * Change default ajaxProcessing function. See [issue #1580](https://github.com/Mottie/tablesorter/issues/1580).
+* Build:
+  * Update build to UMD wrap widgets, parsers & extras (necessitates a minor version bump).
 
 ## <a name="m2.30">Version 2.30</a>
 
