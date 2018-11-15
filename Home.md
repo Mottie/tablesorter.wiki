@@ -66,6 +66,7 @@ Use these demos to try out the available options.
   * [Generic version parser](http://jsfiddle.net/Mottie/abkNM/3156/) - see [Stackoverflow](http://stackoverflow.com/q/24329707/145346).
   * Sort [leading zeros](https://jsfiddle.net/Mottie/ewjg8mob/3/) - see [Stackoverflow](http://stackoverflow.com/q/42774883/145346).
   * [Sort grades](https://jsfiddle.net/w8qy26w0/) - see [issue #1407](https://github.com/Mottie/tablesorter/issues/1407).
+  * [Remove Diacritics](https://jsfiddle.net/Mottie/9hetryfm/) - Similar to setting the `sortLocaleCompare` option, but uses browser built-in methods.
 
 ### Widgets
 
