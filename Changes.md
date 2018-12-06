@@ -6,6 +6,17 @@
 
 ## <a name="m2.31">Version 2.31</a>
 
+#### <a name="v2.31.1">Version 2.31.1</a> (2018-11-20)
+
+* Core:
+  * Store sortList on init. Fixes [issue #1585](https://github.com/Mottie/tablesorter/issues/1585).
+* Math:
+  * Add math_textAttr. See [issue #1601](https://github.com/Mottie/tablesorter/issues/1601).
+* Readme:
+  * Remove bower, gitter & add Slack.
+* Meta:
+  * Update dependencies.
+
 #### <a name="v2.31.0">Version 2.31.0</a> (2018-08-27)
 
 * Editable:
