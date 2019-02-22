@@ -2,6 +2,7 @@
 
 # List of FAQ
 
+* <a href="#dashes-in-content">Why does the filter widget not work when my content contains a space-hyphen-space?</a>
 * <a href="#new-content">Why is my new content disappearing?</a>
 * <a href="#no-sort">Why isn't my table sorting new content?</a>
 * <a href="#sort-once">Why does my column only sort once?</a>
@@ -9,6 +10,28 @@
 * <a href="#slow">Why is this fork slower than the original on very large tables?</a>
 
 \* NOTE \* If your problem isn't listed in these FAQ, be sure to enable the [`debug` option](https://mottie.github.io/tablesorter/docs/#debug) to see if that gives you a hint as to why tablesorter is misbehaving.
+
+<a name="dashes-in-content"></a>
+## Why does the filter widget not work when my content contains a space-hyphen-space?
+
+The filter widget includes a range filter that looks for a " - " pattern (hyphen, dash or minus symbol surrounded by spaces). For example, if you want to find a range of numbers between 1 and 10, enter `1 - 10`; but if your data contains a `" - "` pattern, the range filter will miss that content because it modified the user search to find that range of numbers.
+
+To fix this, exclude the range filter for that column ([demo](http://jsfiddle.net/Mottie/wty134u7/3/)):
+
+```js
+$('table').tablesorter({
+  theme: 'blue',
+  widgets: ['zebra', 'filter'],
+  widgetOptions: {
+    filter_excludeFilter: {
+      // zero-based column index, or use a jQuery selector
+      0: 'range'
+    }
+  }
+});
+```
+
+Now, if your data contains ranges (e.g. `5 - 10`) and you *want* to find if a value is within that range, or search for a range `4 - 7` that includes a value from the range, then try the ["insideRange" custom filter](https://mottie.github.io/tablesorter/docs/example-widget-filter-custom-search2.html).
 
 <a name="new-content"></a>
 ## Why is my new content disappearing?
