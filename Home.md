@@ -33,6 +33,7 @@ Use these demos to try out the available options.
 * [sortTbodies](https://jsfiddle.net/Mottie/254udgka/).
 * [staticRow](https://jsfiddle.net/Mottie/3s60epzt/).
 * [stickyHeaders](https://jsfiddle.net/Mottie/f36416oy/).
+* [stickyHeaders (css3)](https://jsfiddle.net/Mottie/ask5oudx/).
 
 ### Themes (LESS &amp; others)
 * tablesorter [LESS theme](http://codepen.io/Mottie/pen/eqBbn) -  modify the colors dynamically in this LESS theme demo!
