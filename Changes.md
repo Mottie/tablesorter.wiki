@@ -6,6 +6,20 @@
 
 ## <a name="m2.31">Version 2.31</a>
 
+#### <a name="v2.31.2">Version 2.31.2</a> (2019-12-01)
+
+* Column selector:
+  * Fix scroller widget compatibility. See [issue #1682](https://github.com/Mottie/tablesorter/issues/1682).
+* Filter:
+  * Update select2 regexp. See [issue #1497](https://github.com/Mottie/tablesorter/issues/1497). Fixed in [PR #1677](https://github.com/Mottie/tablesorter/pull/1677); thanks [@cwisdo](https://github.com/cwisdo)!
+  * Prevent search on enter if filters are unchanged. See [issue #1631](https://github.com/Mottie/tablesorter/issues/1631). Fixed in [PR #1642](https://github.com/Mottie/tablesorter/pull/1642); thanks [@larsbonczek](https://github.com/larsbonczek)!
+* Math
+  * Add math ignore to cells; it was documented, but not added previously. See [issue #1526](https://github.com/Mottie/tablesorter/issues/1526).
+* Docs:
+  * Various fixes.
+  * Updated trigger sort page. See [issue #1641](https://github.com/Mottie/tablesorter/issues/1641).
+  * Remove invalid widget option. See [issue #1581](https://github.com/Mottie/tablesorter/issues/1581).
+
 #### <a name="v2.31.1">Version 2.31.1</a> (2018-11-20)
 
 * Core:
