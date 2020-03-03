@@ -6,6 +6,19 @@
 
 ## <a name="m2.31">Version 2.31</a>
 
+#### <a name="v2.31.3">Version 2.31.3</a> (2020-03-03)
+
+* Core:
+  * Cache parsed value in colspan. Fixes [issue #1708](https://github.com/Mottie/tablesorter/issues/1708).
+* AlignChar:
+  * Tweak demo css. See [isssue #1713](https://github.com/Mottie/tablesorter/issues/1713).
+* Pager:
+  * Restore first row in cacheIndex. Fixes issues [#1714](https://github.com/Mottie/tablesorter/issues/1714) & [#1710](https://github.com/Mottie/tablesorter/issues/1710).
+* Docs:
+  * Update to jQuery 3.4.1 & migrate 3.1.0.
+  * Update to Bootstrap 4.4.1.
+  * CSS cleanup - code font size was off.
+
 #### <a name="v2.31.2">Version 2.31.2</a> (2019-12-01)
 
 * Column selector:
