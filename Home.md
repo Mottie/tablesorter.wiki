@@ -15,7 +15,7 @@ Use these demos to try out the available options.
 ### Basic Widget Demos
 * [alignChar](https://jsfiddle.net/Mottie/1243bLxd/) (vertically align text by a specified character).
 * [build-table](https://jsfiddle.net/Mottie/gzysy10p/) (build table from csv, json, etc).
-* [chart](https://jsfiddle.net/Mottie/bfwyhr98/) (chart data using Google, Highcharts or FusionCharts).
+* chart data with [Google](https://jsfiddle.net/Mottie/bfwyhr98/), [Highcharts](https://jsfiddle.net/Mottie/rc9b4pkm/), or FusionCharts.
 * [columns](https://jsfiddle.net/Mottie/a4e0jnu8/) (highlight sorted columns).
 * [columnSelector](https://jsfiddle.net/Mottie/mcn8o3yu/) (toggle viewed columns).
 * [dragtable](https://jsfiddle.net/Mottie/xq3b6zcr/).
