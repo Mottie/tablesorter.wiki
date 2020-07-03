@@ -149,8 +149,8 @@ Use these demos to try out the available options.
 * [Dynamic `sortAppend`](http://jsfiddle.net/Mottie/abkNM/3267/) - see [issue #3](https://github.com/Mottie/tablesorter/issues/3).
 * Sort column content:
   * Two different ways (by name or percentage); two methods: [method 1](http://jsfiddle.net/Mottie/abkNM/3393/) and [method 2](http://jsfiddle.net/Mottie/abkNM/3394/) (by [Banana](http://stackoverflow.com/users/2801037/banana)) - see [Stackoverflow](http://stackoverflow.com/q/24636761/145346).
-  * [3+ data sets](http://jsfiddle.net/abkNM/7862/) with a link to sort (text separator required) - See this [Stackoverflow](http://stackoverflow.com/q/36060289/145346) question.
-  * [3+ data sets](http://jsfiddle.net/Mottie/abkNM/8415/) with a select, then click header to sort - see [issue #1263](https://github.com/Mottie/tablesorter/issues/1263).
+  * [3+ data sets](http://jsfiddle.net/Mottie/s72h56wn/) with a link to sort (text separator required) - See this [Stackoverflow](http://stackoverflow.com/q/36060289/145346) question.
+  * [3+ data sets](http://jsfiddle.net/Mottie/vk6frcyn/) with a select, then click header to sort - see [issue #1263](https://github.com/Mottie/tablesorter/issues/1263).
   * Using one set of data for ascending sort &amp; a different data for descending sort ([demo](http://jsfiddle.net/Mottie/abkNM/4971/)) - see [Stackoverflow](http://stackoverflow.com/q/27850608/145346).
 * [Sort column on Double click](http://jsfiddle.net/Mottie/856bzzeL/903/) (dblclick).
 * Set a [custom `textSorter` by header class name](http://jsfiddle.net/Mottie/v3e771cc/) - see [Stackoverflow](http://stackoverflow.com/q/39259954/145346).
